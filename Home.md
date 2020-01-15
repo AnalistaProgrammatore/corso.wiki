@@ -1,6 +1,6 @@
 # Programma svolto
 
-### 12/01/2020 con Marco Trognoni
+### 13/01/2020 con Marco Trognoni
 
 Presentazione del corso
 
