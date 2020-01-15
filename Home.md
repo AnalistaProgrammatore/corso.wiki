@@ -11,4 +11,6 @@ Introduzione al [Testo unico sulla sicurezza sul lavoro](https://it.wikipedia.or
 Organizzazione della prevenzione aziendale, organigramma della sicurezza aziendale, ruoli e mansioni:
 * Datore di lavoro
 * R.S.P.P.
-* Medico competente
+* Medico competente (introduzione)
+
+Dispense: https://t.me/c/1266188025/4
