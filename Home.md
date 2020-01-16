@@ -14,3 +14,10 @@ Organizzazione della prevenzione aziendale, organigramma della sicurezza azienda
 * Medico competente (introduzione)
 
 Dispense: https://t.me/c/1266188025/4
+
+### 16/01/2020 con Cecilia Caretti
+
+Inglese tecnico di settore
+
+Presentazione degli allievi al resto della classe in inglese
+Traduzione di Eloquent JavaScript
