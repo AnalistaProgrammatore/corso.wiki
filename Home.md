@@ -19,5 +19,5 @@ Dispense: https://t.me/c/1266188025/4
 
 Inglese tecnico di settore
 
-Presentazione degli allievi al resto della classe in inglese
+Presentazione degli allievi al resto della classe in inglese  
 Traduzione di Eloquent JavaScript
