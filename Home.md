@@ -21,3 +21,11 @@ Inglese tecnico di settore
 
 Presentazione degli allievi al resto della classe in inglese  
 Traduzione di Eloquent JavaScript
+
+### 20/01/2020 con Cecilia Caretti
+
+Inglese tecnico di settore
+
+Present simple
+Present continuos
+Traduzione Eloquent JavaScript
