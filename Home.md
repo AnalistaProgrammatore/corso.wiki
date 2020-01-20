@@ -26,6 +26,6 @@ Traduzione di Eloquent JavaScript
 
 Inglese tecnico di settore
 
-Present simple
-Present continuos
+Present simple  
+Present continuos  
 Traduzione Eloquent JavaScript
