@@ -12,8 +12,7 @@ Introduzione al [Testo unico sulla sicurezza sul lavoro](https://it.wikipedia.or
 
 Organizzazione della prevenzione aziendale, organigramma della sicurezza aziendale, ruoli e mansioni:
 * Datore di lavoro
-* R.S.P.P.
-* Medico competente (introduzione)
+* Responsabile Servizio Prevenzione e Protezione (R.S.P.P.)
 
 Dispense: https://t.me/c/1266188025/4
 
@@ -38,3 +37,6 @@ Norme e disposizioni a tutela della sicurezza dell’ambiente di lavoro, con rif
 
 Organizzazione della prevenzione aziendale, ruoli e mansioni:
 * Medico competente
+* Rappresentante dei Lavoratori per la Sicurezza (R.L.S.)
+* Preposto
+* Lavoratore
