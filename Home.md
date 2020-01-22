@@ -6,6 +6,8 @@ Presentazione del corso
 
 ### 15/01/2020 con Valter Minni
 
+Norme e disposizioni a tutela della sicurezza dell’ambiente di lavoro, con riferimento al lavoro d’ufficio – rischio basso
+
 Introduzione al [Testo unico sulla sicurezza sul lavoro](https://it.wikipedia.org/wiki/Testo_unico_sulla_sicurezza_sul_lavoro?wprov=sfla1) ([PDF](https://www.lavoro.gov.it/documenti-e-norme/studi-e-statistiche/Documents/Testo%20Unico%20sulla%20Salute%20e%20Sicurezza%20sul%20Lavoro/Testo-Unico-81-08-Edizione-Giugno%202016.pdf) del Ministero)
 
 Organizzazione della prevenzione aziendale, organigramma della sicurezza aziendale, ruoli e mansioni:
@@ -29,3 +31,10 @@ Inglese tecnico di settore
 Present simple  
 Present continuos  
 Traduzione Eloquent JavaScript
+
+### 22/01/2020 con Valter Minni
+
+Norme e disposizioni a tutela della sicurezza dell’ambiente di lavoro, con riferimento al lavoro d’ufficio
+
+Organizzazione della prevenzione aziendale, ruoli e mansioni:
+* Medico competente
