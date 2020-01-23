@@ -47,3 +47,5 @@ Inglese tecnico di settore
 
 Past simple  
 Present perfect
+
+Esercizi in classe
