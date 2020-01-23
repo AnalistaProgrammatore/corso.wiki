@@ -40,3 +40,10 @@ Organizzazione della prevenzione aziendale, ruoli e mansioni:
 * Rappresentante dei Lavoratori per la Sicurezza (R.L.S.)
 * Preposto
 * Lavoratore
+
+### 23/01/2020 con Cecilia Caretti
+
+Inglese tecnico di settore
+
+Past simple  
+Present perfect
