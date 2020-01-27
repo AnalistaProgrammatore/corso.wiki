@@ -49,3 +49,9 @@ Past simple
 Present perfect
 
 Esercizi in classe
+
+### 27/01/2020 con Cecilia Caretti
+
+Inglese tecnico di settore
+
+Future
