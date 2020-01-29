@@ -56,8 +56,13 @@ Inglese tecnico di settore
 
 Future
 
+Esercizi in classe
+
 ### 29/01/2020 con Cecilia Caretti
 
 Inglese tecnico di settore
 
-Modal verbs
+Modal verbs  
+Conditional sentences
+
+Esercizi in classe
