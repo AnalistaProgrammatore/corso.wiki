@@ -50,13 +50,15 @@ Present perfect
 
 Esercizi in classe
 
+
 ### 27/01/2020 con Cecilia Caretti
 
 Inglese tecnico di settore
 
 Future
 
-Esercizi in classe
+Esercizi in classe  
+Traduzione di Eloquent JavaScript
 
 ### 29/01/2020 con Cecilia Caretti
 
@@ -65,4 +67,5 @@ Inglese tecnico di settore
 Modal verbs  
 Conditional sentences
 
-Esercizi in classe
+Esercizi in classe  
+Traduzione di Eloquent JavaScript
