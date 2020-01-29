@@ -68,4 +68,4 @@ Modal verbs
 Conditional sentences
 
 Esercizi in classe  
-Traduzione di Eloquent JavaScript
+Traduzione di Eloquent JavaScript fino a _Conditional Execution_
