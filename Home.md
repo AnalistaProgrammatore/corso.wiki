@@ -74,4 +74,12 @@ Traduzione di Eloquent JavaScript fino a _Conditional Execution_
 
 Architettura e componenti hardware di PC e periferiche
 
+Anatomia di un computer (dispense fino a p. 24):
+* Processore
+* Memoria di lavoro
+* Memoria di archiviazione
+* Dispositivi di input
+
 Dispense: https://t.me/c/1266188025/312
+
+Per casa: leggere le dispense fino alla fine prima della prossima lezione
