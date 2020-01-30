@@ -69,3 +69,9 @@ Conditional sentences
 
 Esercizi in classe  
 Traduzione di Eloquent JavaScript fino a _Conditional Execution_
+
+### 30/01/2020 con Daniele Toti
+
+Architettura e componenti hardware di PC e periferiche
+
+Dispense: https://t.me/c/1266188025/312
