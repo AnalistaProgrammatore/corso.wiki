@@ -41,6 +41,8 @@ Organizzazione della prevenzione aziendale, ruoli e mansioni:
 * Preposto
 * Lavoratore
 
+Norme di sicurezza sul lavoro per videoterminalisti: 
+
 ### 23/01/2020 con Cecilia Caretti
 
 Inglese tecnico di settore
@@ -49,7 +51,6 @@ Past simple
 Present perfect
 
 Esercizi in classe
-
 
 ### 27/01/2020 con Cecilia Caretti
 
