@@ -41,7 +41,7 @@ Organizzazione della prevenzione aziendale, ruoli e mansioni:
 * Preposto
 * Lavoratore
 
-Norme di sicurezza sul lavoro per videoterminalisti: 
+Norme di sicurezza sul lavoro per videoterminalisti: https://t.me/c/1266188025/331
 
 ### 23/01/2020 con Cecilia Caretti
 
