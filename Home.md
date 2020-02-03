@@ -84,3 +84,11 @@ Anatomia di un computer (dispense fino a p. 24):
 Dispense: https://t.me/c/1266188025/312
 
 Per casa: leggere le dispense fino alla fine prima della prossima lezione
+
+### 03/05/2020 con Daniele Toti
+
+Architettura e componenti hardware di PC e periferiche
+
+Concluso cap. 3 delle dispense ( https://t.me/c/1266188025/312 ) e iniziato il cap. 4 da completare a casa prima di giovedì
+
+Dispense cap. 4: 
