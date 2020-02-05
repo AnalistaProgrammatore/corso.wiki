@@ -110,3 +110,4 @@ Macchine di Von Neumann
 Funzioni  
 Linguaggi di programmazione compilati e interpretati  
 Panoramica su C, Java, JavaScript, Python e shell Bash
+[Paradigmi dei linguaggi di programmazione](https://it.m.wikipedia.org/wiki/Paradigma_di_programmazione?wprov=sfla1)
