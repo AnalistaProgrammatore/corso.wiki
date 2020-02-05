@@ -110,5 +110,5 @@ Macchine di Von Neumann
 Funzioni  
 Linguaggi di programmazione compilati e interpretati  
 Panoramica su C, Java, JavaScript, Python e shell Bash  
-[Paradigmi dei linguaggi di programmazione](https://it.wikipedia.org/wiki/Paradigma_di_programmazione): procedurale, strutturato, funzionale  
+[Paradigmi dei linguaggi di programmazione](https://it.wikipedia.org/wiki/Paradigma_di_programmazione): strutturata, orientata agli oggetti, funzionale  
 [Leggi di De Morgan](https://it.wikipedia.org/wiki/Teoremi_di_De_Morgan)
