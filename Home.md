@@ -103,3 +103,9 @@ Iniziato il cap. 4:
 Dispense: https://t.me/c/1266188025/345
 
 Per casa: leggere le dispense di oggi fino alla fine prima della lezione di giovedì
+
+### 05/02/2020 con Marco Trognoni
+
+Macchine di Von Neumann  
+Funzioni  
+Linguaggi di programmazione compilati e interpretati
