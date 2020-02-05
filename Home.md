@@ -112,4 +112,4 @@ Linguaggi di programmazione compilati e interpretati
 Panoramica su C, Java, JavaScript, Python e shell Bash  
 [Paradigmi dei linguaggi di programmazione](https://it.wikipedia.org/wiki/Paradigma_di_programmazione): strutturata, orientata agli oggetti, funzionale  
 [Leggi di De Morgan](https://it.wikipedia.org/wiki/Teoremi_di_De_Morgan)  
-Tipi di dati primitivi e strutturati    Accenni su oggetti e stringhe nel JavaScript, funzione [substring](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/substring)
+Tipi di dati primitivi e strutturati     Accenni su oggetti e stringhe nel JavaScript, funzione [substring](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/substring)
