@@ -108,4 +108,5 @@ Per casa: leggere le dispense di oggi fino alla fine prima della lezione di giov
 
 Macchine di Von Neumann  
 Funzioni  
-Linguaggi di programmazione compilati e interpretati
+Linguaggi di programmazione compilati e interpretati  
+Panoramica su C, Java, JavaScript, Python e shell Bash
