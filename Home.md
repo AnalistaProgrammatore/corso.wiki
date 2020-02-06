@@ -117,3 +117,6 @@ Accenni su oggetti e stringhe nel JavaScript, funzione [substring](https://devel
 
 ### 06/02/2020 con Daniele Toti
 
+
+
+Dispense: https://t.me/c/1266188025/382
