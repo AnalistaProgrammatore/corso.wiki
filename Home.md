@@ -124,5 +124,6 @@ Dispense: https://t.me/c/1266188025/382
 ### 10/02/2020 con Daniele Toti
 
 Database
+Networking
 
 Dispense: https://t.me/c/1266188025/471
