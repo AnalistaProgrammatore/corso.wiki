@@ -127,3 +127,14 @@ Database
 Networking e connessioni wireless
 
 Dispense: https://t.me/c/1266188025/471
+
+### 12/02/2020 con Marco Trognoni
+
+Programmazione:
+* ambienti
+  * locale
+  * non locale
+  * globale
+* scope statico
+* la pila (stack, FIFO)
+* funzioni
