@@ -117,6 +117,7 @@ Accenni su oggetti e stringhe nel JavaScript, funzione [substring](https://devel
 Strutture di controllo del flusso:
 * [if...else](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else)
 * [while](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/while)
+* [do...while](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/do...while)
 * [for](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for)
   * [for...in](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in)
   * [for...of](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...of)
