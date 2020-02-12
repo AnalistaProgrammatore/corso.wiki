@@ -115,7 +115,7 @@ Panoramica su C, Java, JavaScript, Python e shell Bash
 Tipi di dati primitivi e strutturati  
 Accenni su oggetti e stringhe nel JavaScript, funzione [substring](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/substring)
 Strutture di controllo del flusso:
-* [if](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if)
+* [if...else](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else)
 * [while](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/while)
 * [for](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for)
   * [for...in](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in)
