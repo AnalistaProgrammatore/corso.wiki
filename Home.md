@@ -114,6 +114,13 @@ Panoramica su C, Java, JavaScript, Python e shell Bash
 [Leggi di De Morgan](https://it.wikipedia.org/wiki/Teoremi_di_De_Morgan)  
 Tipi di dati primitivi e strutturati  
 Accenni su oggetti e stringhe nel JavaScript, funzione [substring](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/substring)
+Strutture di controllo del flusso:
+* [if](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if)
+* [while](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/while)
+* [for](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for)
+  * [for...in](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in)
+  * [for...of](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...of)
+* [switch](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch)
 
 ### 06/02/2020 con Daniele Toti
 
@@ -123,8 +130,9 @@ Dispense: https://t.me/c/1266188025/382
 
 ### 10/02/2020 con Daniele Toti
 
-Database
-Networking e connessioni wireless
+Panoramiche su:
+* Database
+* Networking e connessioni wireless
 
 Dispense: https://t.me/c/1266188025/471
 
@@ -142,3 +150,7 @@ Programmazione:
   * [function declaration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)
   * [function expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function)
   * [arrow function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
+  * parametri per valore o per riferimento
+  * side effects e funzioni pure
+  * [hoisting](https://developer.mozilla.org/en-US/docs/Glossary/Hoisting)
+  * [closures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures)
