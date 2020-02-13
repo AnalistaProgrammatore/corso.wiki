@@ -155,3 +155,11 @@ Programmazione:
   * side effects e funzioni pure
   * [hoisting](https://developer.mozilla.org/en-US/docs/Glossary/Hoisting)
   * [closures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures)
+
+### 13/02/2020 con Daniele Toti
+
+[Sistemi operativi](https://it.wikipedia.org/wiki/Sistema_operativo) e interazione con l'hardware  
+[Indirizzo di memoria](https://it.wikipedia.org/wiki/Indirizzo_di_memoria)  
+[Virtualizzazione](https://it.wikipedia.org/wiki/Virtualizzazione)  
+[Numerazione esadecimale](https://it.wikipedia.org/wiki/Sistema_numerico_esadecimale), il [nibble](https://it.wikipedia.org/wiki/Nibble)  
+Operazione di [shift](https://it.wikipedia.org/wiki/Shift) (per approfondire: [registro a scorrimento](https://it.wikipedia.org/wiki/Registro_a_scorrimento))
