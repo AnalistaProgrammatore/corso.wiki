@@ -174,3 +174,4 @@ Interrupt 18h e 19h (per approfondire [BIOS interrupt call](https://en.wikipedia
 [Master Boot Record](https://it.wikipedia.org/wiki/Master_boot_record)  
 [GUID Partition Table](https://it.wikipedia.org/wiki/GUID_Partition_Table)  
 [Unified Extensible Firmware Interface](https://it.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface)  
+[VirtualBox](https://it.wikipedia.org/wiki/VirtualBox)
