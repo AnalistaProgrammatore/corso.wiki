@@ -160,6 +160,12 @@ Programmazione:
 
 [Sistemi operativi](https://it.wikipedia.org/wiki/Sistema_operativo) e interazione con l'hardware  
 [Indirizzo di memoria](https://it.wikipedia.org/wiki/Indirizzo_di_memoria)  
+[Interrupt](https://it.wikipedia.org/wiki/Interrupt)  
 [Virtualizzazione](https://it.wikipedia.org/wiki/Virtualizzazione)  
 [Numerazione esadecimale](https://it.wikipedia.org/wiki/Sistema_numerico_esadecimale), il [nibble](https://it.wikipedia.org/wiki/Nibble)  
-Operazione di [shift](https://it.wikipedia.org/wiki/Shift) (per approfondire: [registro a scorrimento](https://it.wikipedia.org/wiki/Registro_a_scorrimento))
+Operazione di [shift](https://it.wikipedia.org/wiki/Shift) (per approfondire: [registro a scorrimento](https://it.wikipedia.org/wiki/Registro_a_scorrimento))  
+Accenni alle architetture [8086](https://it.wikipedia.org/wiki/Intel_8086), [8088](https://it.wikipedia.org/wiki/Intel_8088)  
+Memorie con [ECC](https://it.wikipedia.org/wiki/Error-correcting_code)  
+Avvio del computer  
+[Power-On Self-Test](https://it.wikipedia.org/wiki/Power-on_self-test)  
+Interrupt 18h e 19h (per approfondire [BIOS interrupt call](https://en.wikipedia.org/wiki/BIOS_interrupt_call))
