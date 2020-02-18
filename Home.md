@@ -175,3 +175,7 @@ Interrupt 18h e 19h (per approfondire [BIOS interrupt call](https://en.wikipedia
 [GUID Partition Table](https://it.wikipedia.org/wiki/GUID_Partition_Table)  
 [Unified Extensible Firmware Interface](https://it.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface)  
 [VirtualBox](https://it.wikipedia.org/wiki/VirtualBox)
+
+### 17/02/2020 con Daniele Toti
+
+Installazione di un sistema Ubuntu Budgie 20.04 su pennetta USB
