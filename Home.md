@@ -178,4 +178,4 @@ Interrupt 18h e 19h (per approfondire [BIOS interrupt call](https://en.wikipedia
 
 ### 17/02/2020 con Daniele Toti
 
-Installazione di un sistema Ubuntu Budgie 20.04 su pennetta USB
+Installazione di un sistema Ubuntu Budgie 20.04 su pennetta USB, prima parte
