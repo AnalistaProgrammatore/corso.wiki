@@ -183,7 +183,10 @@ Installazione di un sistema Ubuntu Budgie 20.04 su pennetta USB, prima parte
 ### 19/02/2020 con Marco Trognoni
 
 Scope statico  
-[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) e metodo [map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)  
+Gli [array](https://it.wikipedia.org/wiki/Array) e alcuni metodi dell'oggetto [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array):
+* [map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
+* [filter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
+* [reduce](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce)
 Gli oggetti ([introduzione all'uso](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Basics)) e alcuni metodi dell'oggetto [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object):
 * [keys](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/keys)
 * [assign](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign)
