@@ -152,7 +152,7 @@ Programmazione:
   * [function expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function)
   * [arrow function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
   * parametri per valore o per riferimento
-  * side effects e funzioni pure
+  * side effects e [funzioni pure](https://en.wikipedia.org/wiki/Pure_function)
   * [hoisting](https://developer.mozilla.org/en-US/docs/Glossary/Hoisting)
   * [closures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures)
 
@@ -183,7 +183,7 @@ Installazione di un sistema Ubuntu Budgie 20.04 su pennetta USB, prima parte
 ### 19/02/2020 con Marco Trognoni
 
 Scope statico  
-[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)  
+[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) e metodo [map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)  
 Gli oggetti ([introduzione all'uso](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Basics)) e alcuni metodi dell'oggetto [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object):
 * [keys](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/keys)
 * [assign](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign)
@@ -196,4 +196,6 @@ Gli oggetti ([introduzione all'uso](https://developer.mozilla.org/en-US/docs/Lea
 [Destrutturazione](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)  
 [Spread syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax)
 
-[Funzione ricorsiva](https://it.wikipedia.org/wiki/Funzione_ricorsiva)
+[Funzione ricorsiva](https://it.wikipedia.org/wiki/Funzione_ricorsiva), il [fattoriale](https://it.wikipedia.org/wiki/Fattoriale)
+
+[Operatore ternario](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
