@@ -194,8 +194,8 @@ Gli oggetti ([introduzione all'uso](https://developer.mozilla.org/en-US/docs/Lea
 
 [Template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) (stringhe contenenti variabili)  
 [Destrutturazione](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)  
-[Spread syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax)
-
-[Funzione ricorsiva](https://it.wikipedia.org/wiki/Funzione_ricorsiva), il [fattoriale](https://it.wikipedia.org/wiki/Fattoriale)
-
+[Spread syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax)  
 [Operatore ternario](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
+
+[Funzione ricorsiva](https://it.wikipedia.org/wiki/Funzione_ricorsiva), il [fattoriale](https://it.wikipedia.org/wiki/Fattoriale)  
+[Composizione di funzioni](https://it.wikipedia.org/wiki/Composizione_di_funzioni)
