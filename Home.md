@@ -192,4 +192,8 @@ Gli oggetti ([introduzione all'uso](https://developer.mozilla.org/en-US/docs/Lea
 * [stringify](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify)
 * [parse](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
 
-[Template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) (stringhe contenenti variabili)
+[Template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) (stringhe contenenti variabili)  
+[Destrutturazione](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)  
+[Spread syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax)
+
+[Funzione ricorsiva](https://it.wikipedia.org/wiki/Funzione_ricorsiva)
