@@ -182,6 +182,6 @@ Installazione di un sistema Ubuntu Budgie 20.04 su pennetta USB, prima parte
 
 ### 19/02/2020 con Marco Trognoni
 
-Scope statico
-[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
-[Introduzione agli oggetti](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Basics)
+Scope statico  
+[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)  
+[Oggetti](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) ([introduzione all'uso](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Basics))
