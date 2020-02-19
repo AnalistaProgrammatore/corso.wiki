@@ -184,7 +184,7 @@ Installazione di un sistema Ubuntu Budgie 20.04 su pennetta USB, prima parte
 
 Scope statico  
 [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)  
-[Oggetti](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) ([introduzione all'uso](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Basics)) e alcuni metodi dell'oggetto Object:
+Gli oggetti ([introduzione all'uso](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Basics)) e alcuni metodi dell'oggetto [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object):
 * [keys](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/keys)
 * [assign](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign)
 
