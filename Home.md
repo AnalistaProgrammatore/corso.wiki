@@ -145,7 +145,7 @@ Programmazione:
   * locale
   * non locale
   * globale
-* scope statico
+* scope dinamico
 * la pila (stack, FIFO)
 * funzioni, sintassi in JavaScript:
   * [function declaration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)
@@ -179,3 +179,9 @@ Interrupt 18h e 19h (per approfondire [BIOS interrupt call](https://en.wikipedia
 ### 17/02/2020 con Daniele Toti
 
 Installazione di un sistema Ubuntu Budgie 20.04 su pennetta USB, prima parte
+
+### 19/02/2020 con Marco Trognoni
+
+Scope statico
+[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
+[Introduzione agli oggetti](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Basics)
