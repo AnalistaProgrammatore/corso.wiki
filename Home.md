@@ -203,3 +203,9 @@ Gli oggetti ([introduzione all'uso](https://developer.mozilla.org/en-US/docs/Lea
 
 [Funzione ricorsiva](https://it.wikipedia.org/wiki/Funzione_ricorsiva), il [fattoriale](https://it.wikipedia.org/wiki/Fattoriale)  
 [Composizione di funzioni](https://it.wikipedia.org/wiki/Composizione_di_funzioni)
+
+### 20/02/2020 con Simone Scanzoni
+
+Ripasso installazione Ubuntu Budgie 20.04 su USB  
+[swap file](https://en.wikipedia.org/wiki/Paging#Swap_files_and_partitions) su [Btrfs](https://it.wikipedia.org/wiki/Btrfs)  
+[man](https://it.wikipedia.org/wiki/Man_(Unix)) e [info](https://en.wikipedia.org/wiki/Info_(Unix))
