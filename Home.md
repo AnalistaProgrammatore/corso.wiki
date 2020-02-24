@@ -229,7 +229,7 @@ Comandi:
 * [dmesg](https://it.wikipedia.org/wiki/Dmesg)  
 * [grep](https://it.wikipedia.org/wiki/Grep)
 * update-grub (aggiorna la configurazione del boot loader GRUB da /etc/default/grub)
-* update-initramfs (aggiorna i dati disponibili al [kernel](https://it.wikipedia.org/wiki/Kernel) all'avvio inserendo i moduli elencati in /etc/initramfs-tools/modules)
+* update-initramfs (aggiorna i dati disponibili al [kernel](https://it.wikipedia.org/wiki/Kernel) all'avvio inserendo i moduli elencati in /etc/initramfs-tools/modules nel [ramdisk iniziale](https://en.wikipedia.org/wiki/Initial_ramdisk))
 * [htop](https://it.wikipedia.org/wiki/Htop)
 
 [Operating Systems: Three Easy Pieces](http://pages.cs.wisc.edu/~remzi/OSTEP/): https://t.me/c/1266188025/678  
