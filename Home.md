@@ -210,7 +210,7 @@ Ripasso installazione Ubuntu Budgie 20.04 su USB
 [swap file](https://en.wikipedia.org/wiki/Paging#Swap_files_and_partitions) su [Btrfs](https://it.wikipedia.org/wiki/Btrfs)  
 [man](https://it.wikipedia.org/wiki/Man_(Unix)) e [info](https://en.wikipedia.org/wiki/Info_(Unix))  
 file /etc/[fstab](https://it.wikipedia.org/wiki/Fstab)  
-Editor di testo da terminale [nano](https://it.wikipedia.org/wiki/Nano_(editor)) (accenno a [Vim](https://it.wikipedia.org/wiki/Vim_(editor_di_testo)) e [Emacs](https://it.wikipedia.org/wiki/Emacs))
+Editor di testo da terminale [nano](https://it.wikipedia.org/wiki/Nano_(editor)) (accenno a [Vim](https://it.wikipedia.org/wiki/Vim_(editor_di_testo)) e [Emacs](https://it.wikipedia.org/wiki/Emacs))  
 Btrfs [snapshots](https://btrfs.wiki.kernel.org/index.php/SysadminGuide#Snapshots)
 
 ### 24/02/2020 con Daniele Toti
@@ -233,5 +233,5 @@ Comandi:
 * update-initramfs (aggiorna i dati disponibili al [kernel](https://it.wikipedia.org/wiki/Kernel) all'avvio inserendo i moduli elencati in /etc/initramfs-tools/modules nel [ramdisk iniziale](https://en.wikipedia.org/wiki/Initial_ramdisk))
 * [htop](https://it.wikipedia.org/wiki/Htop)
 
-[Operating Systems: Three Easy Pieces](http://pages.cs.wisc.edu/~remzi/OSTEP/): https://t.me/c/1266188025/678  
+[Operating Systems: Three Easy Pieces](http://pages.cs.wisc.edu/~remzi/OSTEP/): https://t.me/c/1266188025/678 (cap. 2)  
 https://github.com/remzi-arpacidusseau/ostep-code
