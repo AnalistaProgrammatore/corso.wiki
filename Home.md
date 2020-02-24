@@ -219,7 +219,7 @@ Memorie [PROM](https://it.wikipedia.org/wiki/Programmable_Read_Only_Memory)
 Filesystem [procfs](https://it.wikipedia.org/wiki/Procfs) con:
 * /proc/zoneinfo
 * /proc/buddyinfo
-* /proc/sys/vm/[swappiness](https://en.wikipedia.org/wiki/Paging#Swappiness)
+* /proc/sys/vm/[swappiness](https://en.wikipedia.org/wiki/Paging#Swappiness) (per approfondimenti https://www.howtogeek.com/449691/what-is-swapiness-on-linux-and-how-to-change-it/)
 
 Istruzione [TRIM](https://it.wikipedia.org/wiki/Trim_(informatica))  
 Opzioni di montaggio di Btrfs (vd. manpage [btrfs(5)](https://btrfs.wiki.kernel.org/index.php/Manpage/btrfs(5)))  
