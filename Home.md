@@ -228,5 +228,5 @@ Opzioni di montaggio di Btrfs (vd. manpage [btrfs(5)](https://btrfs.wiki.kernel.
 Comandi:
 * [dmesg](https://it.wikipedia.org/wiki/Dmesg)  
 * [grep](https://it.wikipedia.org/wiki/Grep)
-* update-grub (aggiorna la configurazione del boot loader GRUB)
-* update-initramfs (aggiorna i dati disponibili al [kernel](https://it.wikipedia.org/wiki/Kernel) all'avvio)
+* update-grub (aggiorna la configurazione del boot loader GRUB da /etc/default/grub)
+* update-initramfs (aggiorna i dati disponibili al [kernel](https://it.wikipedia.org/wiki/Kernel) all'avvio inserendo i moduli elencati in /etc/initramfs-tools/modules)
