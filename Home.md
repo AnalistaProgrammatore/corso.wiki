@@ -210,3 +210,11 @@ Ripasso installazione Ubuntu Budgie 20.04 su USB
 [swap file](https://en.wikipedia.org/wiki/Paging#Swap_files_and_partitions) su [Btrfs](https://it.wikipedia.org/wiki/Btrfs)  
 [man](https://it.wikipedia.org/wiki/Man_(Unix)) e [info](https://en.wikipedia.org/wiki/Info_(Unix))  
 file /etc/[fstab](https://it.wikipedia.org/wiki/Fstab)
+
+### 24/02/2020
+
+Memorie [PROM](https://it.wikipedia.org/wiki/Programmable_Read_Only_Memory)  
+[procfs](https://it.wikipedia.org/wiki/Procfs)  
+Opzioni di montaggio di Btrfs (vd. manpage [btrfs(5)](https://btrfs.wiki.kernel.org/index.php/Manpage/btrfs(5)))  
+[swappiness](https://en.wikipedia.org/wiki/Paging#Swappiness)  
+[zswap](https://en.wikipedia.org/wiki/Zswap)
