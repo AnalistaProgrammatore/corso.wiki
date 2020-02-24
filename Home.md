@@ -209,16 +209,24 @@ Gli oggetti ([introduzione all'uso](https://developer.mozilla.org/en-US/docs/Lea
 Ripasso installazione Ubuntu Budgie 20.04 su USB  
 [swap file](https://en.wikipedia.org/wiki/Paging#Swap_files_and_partitions) su [Btrfs](https://it.wikipedia.org/wiki/Btrfs)  
 [man](https://it.wikipedia.org/wiki/Man_(Unix)) e [info](https://en.wikipedia.org/wiki/Info_(Unix))  
-file /etc/[fstab](https://it.wikipedia.org/wiki/Fstab)
+file /etc/[fstab](https://it.wikipedia.org/wiki/Fstab)  
+Editor di testo da terminale [nano](https://it.wikipedia.org/wiki/Nano_(editor)) (accenno a [Vim](https://it.wikipedia.org/wiki/Vim_(editor_di_testo)) e [Emacs](https://it.wikipedia.org/wiki/Emacs))
 
 ### 24/02/2020
 
 Memorie [PROM](https://it.wikipedia.org/wiki/Programmable_Read_Only_Memory)  
-[procfs](https://it.wikipedia.org/wiki/Procfs)
+Filesystem [procfs](https://it.wikipedia.org/wiki/Procfs) con:
 * /proc/zoneinfo
 * /proc/buddyinfo
+* /proc/sys/vm/[swappiness](https://en.wikipedia.org/wiki/Paging#Swappiness)
 
+Istruzione [TRIM](https://it.wikipedia.org/wiki/Trim_(informatica))  
 Opzioni di montaggio di Btrfs (vd. manpage [btrfs(5)](https://btrfs.wiki.kernel.org/index.php/Manpage/btrfs(5)))  
-[swappiness](https://en.wikipedia.org/wiki/Paging#Swappiness)  
-[zswap](https://en.wikipedia.org/wiki/Zswap)  
-[dmesg](https://it.wikipedia.org/wiki/Dmesg)
+[Cache](https://it.wikipedia.org/wiki/Cache) compressa della [swap](https://it.wikipedia.org/wiki/Swap_(informatica)) con [zswap](https://en.wikipedia.org/wiki/Zswap)  
+[Boot loader](https://it.wikipedia.org/wiki/Boot_loader) [GRUB](https://it.wikipedia.org/wiki/GNU_GRUB)
+
+Comandi:
+* [dmesg](https://it.wikipedia.org/wiki/Dmesg)  
+* [grep](https://it.wikipedia.org/wiki/Grep)
+* update-grub (aggiorna la configurazione del boot loader GRUB)
+* update-initramfs (aggiorna i dati disponibili al [kernel](https://it.wikipedia.org/wiki/Kernel) all'avvio)
