@@ -211,6 +211,7 @@ Ripasso installazione Ubuntu Budgie 20.04 su USB
 [man](https://it.wikipedia.org/wiki/Man_(Unix)) e [info](https://en.wikipedia.org/wiki/Info_(Unix))  
 file /etc/[fstab](https://it.wikipedia.org/wiki/Fstab)  
 Editor di testo da terminale [nano](https://it.wikipedia.org/wiki/Nano_(editor)) (accenno a [Vim](https://it.wikipedia.org/wiki/Vim_(editor_di_testo)) e [Emacs](https://it.wikipedia.org/wiki/Emacs))
+Btrfs [snapshots](https://btrfs.wiki.kernel.org/index.php/SysadminGuide#Snapshots)
 
 ### 24/02/2020 con Daniele Toti
 
