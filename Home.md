@@ -212,7 +212,7 @@ Ripasso installazione Ubuntu Budgie 20.04 su USB
 file /etc/[fstab](https://it.wikipedia.org/wiki/Fstab)  
 Editor di testo da terminale [nano](https://it.wikipedia.org/wiki/Nano_(editor)) (accenno a [Vim](https://it.wikipedia.org/wiki/Vim_(editor_di_testo)) e [Emacs](https://it.wikipedia.org/wiki/Emacs))
 
-### 24/02/2020
+### 24/02/2020 con Daniele Toti
 
 Memorie [PROM](https://it.wikipedia.org/wiki/Programmable_Read_Only_Memory)  
 Filesystem [procfs](https://it.wikipedia.org/wiki/Procfs) con:
