@@ -230,3 +230,5 @@ Comandi:
 * [grep](https://it.wikipedia.org/wiki/Grep)
 * update-grub (aggiorna la configurazione del boot loader GRUB da /etc/default/grub)
 * update-initramfs (aggiorna i dati disponibili al [kernel](https://it.wikipedia.org/wiki/Kernel) all'avvio inserendo i moduli elencati in /etc/initramfs-tools/modules)
+
+https://t.me/c/1266188025/678
