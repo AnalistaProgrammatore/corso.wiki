@@ -217,7 +217,8 @@ Memorie [PROM](https://it.wikipedia.org/wiki/Programmable_Read_Only_Memory)
 [procfs](https://it.wikipedia.org/wiki/Procfs)
 * /proc/zoneinfo
 * /proc/buddyinfo
+
 Opzioni di montaggio di Btrfs (vd. manpage [btrfs(5)](https://btrfs.wiki.kernel.org/index.php/Manpage/btrfs(5)))  
 [swappiness](https://en.wikipedia.org/wiki/Paging#Swappiness)  
-[zswap](https://en.wikipedia.org/wiki/Zswap)
+[zswap](https://en.wikipedia.org/wiki/Zswap)  
 [dmesg](https://it.wikipedia.org/wiki/Dmesg)
