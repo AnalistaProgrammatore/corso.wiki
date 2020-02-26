@@ -187,7 +187,7 @@ Installazione di un sistema Ubuntu Budgie 20.04 su pennetta USB, prima parte
 ### 19/02/2020 con Marco Trognoni
 
 Scope statico  
-Gli [array](https://it.wikipedia.org/wiki/Array) e alcuni metodi dell'oggetto [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array):
+Gli [array](https://it.wikipedia.org/wiki/Array) e accenni a metodi dell'oggetto [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array):
 * [map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
 * [filter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
 * [reduce](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce)
@@ -205,6 +205,7 @@ Gli oggetti ([introduzione all'uso](https://developer.mozilla.org/en-US/docs/Lea
 [Spread syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax)  
 [Operatore ternario](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
 
+Funzione di [callback](https://developer.mozilla.org/en-US/docs/Glossary/Callback_function)
 [Funzione ricorsiva](https://it.wikipedia.org/wiki/Funzione_ricorsiva), il [fattoriale](https://it.wikipedia.org/wiki/Fattoriale)  
 [Composizione di funzioni](https://it.wikipedia.org/wiki/Composizione_di_funzioni)
 
@@ -244,8 +245,11 @@ https://github.com/remzi-arpacidusseau/ostep-code
 
 JavaScript:
 * oggetto [arguments](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/arguments) e parametro [rest](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters)
+* metodi dell'oggetto [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
+  * [push](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push) (non puro)
+  * [concat](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat) (puro)
 * [Higher-order functions](https://eloquentjavascript.net/05_higher_order.html)
-  * [forEach](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
+  * [forEach](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach) (non puro)
   * [map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
   * [reduce](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/Reduce)
   * [filter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
