@@ -114,7 +114,7 @@ Panoramica su C, Java, JavaScript, Python e shell Bash
 [Leggi di De Morgan](https://it.wikipedia.org/wiki/Teoremi_di_De_Morgan)  
 Tipi di dati primitivi e strutturati  
 Accenni su oggetti e stringhe nel JavaScript, funzione [substring](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/substring)  
-Strutture di controllo del flusso:
+Strutture di controllo del flusso (in JavaScript):
 * [if...else](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else)
 * [while](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/while)
 * [do...while](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/do...while)
@@ -147,11 +147,15 @@ Programmazione:
   * globale
 * scope dinamico
 * la pila (stack, FIFO)
+* dichiarazione di variabili in JavaScript:
+  * [let](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let)
+  * [const](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const)
+  * [var](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var)
 * funzioni, sintassi in JavaScript:
   * [function declaration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)
   * [function expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function)
   * [arrow function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
-  * parametri per valore o per riferimento
+  * [parametri](https://developer.mozilla.org/en-US/docs/Glossary/Parameter) per valore o per riferimento
   * side effects e [funzioni pure](https://en.wikipedia.org/wiki/Pure_function)
   * [hoisting](https://developer.mozilla.org/en-US/docs/Glossary/Hoisting)
   * [closures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures)
@@ -235,3 +239,8 @@ Comandi:
 
 [Operating Systems: Three Easy Pieces](http://pages.cs.wisc.edu/~remzi/OSTEP/): https://t.me/c/1266188025/678 (cap. 2)  
 https://github.com/remzi-arpacidusseau/ostep-code
+
+### 26/02/2020 con Marco Trognoni
+
+JavaScript:
+* oggetto [arguments](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/arguments) e parametro [rest](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters)
