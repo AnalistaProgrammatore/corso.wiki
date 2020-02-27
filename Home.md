@@ -232,13 +232,14 @@ Opzioni di montaggio di Btrfs (vd. manpage [btrfs(5)](https://btrfs.wiki.kernel.
 [Boot loader](https://it.wikipedia.org/wiki/Boot_loader) [GRUB](https://it.wikipedia.org/wiki/GNU_GRUB)
 
 Comandi:
-* [mkdir](https://it.wikipedia.org/wiki/Mkdir)
-* [chown](https://it.wikipedia.org/wiki/Chown)
 * [dmesg](https://it.wikipedia.org/wiki/Dmesg)  
 * [grep](https://it.wikipedia.org/wiki/Grep)
 * update-grub (aggiorna la configurazione del boot loader GRUB da /etc/default/grub)
 * update-initramfs (aggiorna i dati disponibili al [kernel](https://it.wikipedia.org/wiki/Kernel) all'avvio inserendo i moduli elencati in /etc/initramfs-tools/modules nel [ramdisk iniziale](https://en.wikipedia.org/wiki/Initial_ramdisk))
 * [htop](https://it.wikipedia.org/wiki/Htop)
+* [mkdir](https://it.wikipedia.org/wiki/Mkdir)
+* [chown](https://it.wikipedia.org/wiki/Chown)
+* [make](https://it.wikipedia.org/wiki/Make)
 
 [Operating Systems: Three Easy Pieces](http://pages.cs.wisc.edu/~remzi/OSTEP/): https://t.me/c/1266188025/678 (cap. 2)  
 https://github.com/remzi-arpacidusseau/ostep-code
@@ -266,6 +267,8 @@ JavaScript:
 Ripresa della lezione: https://t.me/c/1266188025/708
 
 ### 28/02/2020 con Daniele Toti
+
+[RTFM](https://it.wikipedia.org/wiki/RTFM)
 
 Dispense sulla CPU:  
 * [Cap. 4](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf)
