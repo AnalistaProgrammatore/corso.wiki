@@ -273,7 +273,9 @@ Dispense sulla CPU:
 * [Cap. 4](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf)
 * [Cap. 5](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf)
 
-La [chiamata di sistema](https://it.wikipedia.org/wiki/Chiamata_di_sistema) [fork](https://it.wikipedia.org/wiki/Fork_(programmazione))
+[Chiamate di sistema](https://it.wikipedia.org/wiki/Chiamata_di_sistema):
+* [fork()](https://it.wikipedia.org/wiki/Fork_(programmazione))
+* wait
+* [exec()](https://it.wikipedia.org/wiki/Exec_(Unix))
 
-Comandi:
-* [make](https://it.wikipedia.org/wiki/Make)
+Comando [make](https://it.wikipedia.org/wiki/Make)
