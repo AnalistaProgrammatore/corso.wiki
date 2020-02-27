@@ -267,6 +267,6 @@ Ripresa della lezione: https://t.me/c/1266188025/708
 
 ### 28/02/2020 con Daniele Toti
 
-Dispense:  
-https://t.me/c/1266188025/710
-https://t.me/c/1266188025/711
+Dispense sulla CPU:  
+* [Cap. 4](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf)
+* [Cap. 5](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf)
