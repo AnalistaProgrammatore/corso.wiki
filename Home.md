@@ -232,6 +232,8 @@ Opzioni di montaggio di Btrfs (vd. manpage [btrfs(5)](https://btrfs.wiki.kernel.
 [Boot loader](https://it.wikipedia.org/wiki/Boot_loader) [GRUB](https://it.wikipedia.org/wiki/GNU_GRUB)
 
 Comandi:
+* [mkdir](https://it.wikipedia.org/wiki/Mkdir)
+* [chown](https://it.wikipedia.org/wiki/Chown)
 * [dmesg](https://it.wikipedia.org/wiki/Dmesg)  
 * [grep](https://it.wikipedia.org/wiki/Grep)
 * update-grub (aggiorna la configurazione del boot loader GRUB da /etc/default/grub)
