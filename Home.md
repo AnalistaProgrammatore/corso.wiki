@@ -274,6 +274,7 @@ Ripresa della lezione: https://t.me/c/1266188025/708
 Dispense sulla CPU:  
 * [Cap. 4](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf)
 * [Cap. 5](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf)
+* [Cap. 6](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf)
 
 [Chiamate di sistema](https://it.wikipedia.org/wiki/Chiamata_di_sistema):
 * [fork()](https://it.wikipedia.org/wiki/Fork_(programmazione))
@@ -283,3 +284,5 @@ Dispense sulla CPU:
 Comando [make](https://it.wikipedia.org/wiki/Make)
 
 I [segnali](https://it.wikipedia.org/wiki/Segnale_(informatica)) per la [comunicazione tra processi](https://it.wikipedia.org/wiki/Segnale_(informatica))
+
+Per casa rispondere con [pseudocodice](https://it.wikipedia.org/wiki/Segnale_(informatica)) alle domande nel capitolo 5 delle dispense
