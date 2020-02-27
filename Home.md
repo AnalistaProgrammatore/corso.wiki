@@ -266,7 +266,7 @@ JavaScript:
 
 Ripresa della lezione: https://t.me/c/1266188025/708
 
-### 28/02/2020 con Daniele Toti
+### 27/02/2020 con Daniele Toti
 
 [KolibriOS](https://kolibrios.org/it/index)
 
