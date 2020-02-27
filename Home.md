@@ -186,7 +186,7 @@ Installazione di un sistema Ubuntu Budgie 20.04 su pennetta USB, prima parte
 
 ### 19/02/2020 con Marco Trognoni
 
-Scope statico  
+Scope statico (quello del JavaScript)  
 Stack ed heap  
 Gli [array](https://it.wikipedia.org/wiki/Array) e accenni a metodi dell'oggetto [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array):
 * [map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
