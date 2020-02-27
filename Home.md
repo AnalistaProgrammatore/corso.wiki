@@ -267,6 +267,8 @@ Ripresa della lezione: https://t.me/c/1266188025/708
 
 ### 28/02/2020 con Daniele Toti
 
+[KolibriOS](https://kolibrios.org/it/index)
+
 [RTFM](https://it.wikipedia.org/wiki/RTFM)
 
 Dispense sulla CPU:  
@@ -275,7 +277,9 @@ Dispense sulla CPU:
 
 [Chiamate di sistema](https://it.wikipedia.org/wiki/Chiamata_di_sistema):
 * [fork()](https://it.wikipedia.org/wiki/Fork_(programmazione))
-* wait
+* [wait()](http://man7.org/linux/man-pages/man2/waitid.2.html)
 * [exec()](https://it.wikipedia.org/wiki/Exec_(Unix))
 
 Comando [make](https://it.wikipedia.org/wiki/Make)
+
+I [segnali](https://it.wikipedia.org/wiki/Segnale_(informatica)) per la [comunicazione tra processi](https://it.wikipedia.org/wiki/Segnale_(informatica))
