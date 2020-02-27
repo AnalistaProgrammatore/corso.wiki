@@ -281,7 +281,7 @@ Dispense sulla CPU:
 * [wait()](http://man7.org/linux/man-pages/man2/waitid.2.html)
 * [exec()](https://it.wikipedia.org/wiki/Exec_(Unix))
 
-Comando [make](https://it.wikipedia.org/wiki/Make)
+Utility [make](https://it.wikipedia.org/wiki/Make)
 
 I [segnali](https://it.wikipedia.org/wiki/Segnale_(informatica)) per la [comunicazione tra processi](https://it.wikipedia.org/wiki/Segnale_(informatica))
 
