@@ -260,3 +260,6 @@ JavaScript:
 
 [Programmazione orientata agli oggetti](https://it.wikipedia.org/wiki/Programmazione_orientata_agli_oggetti), l'[incapsulamento](https://it.wikipedia.org/wiki/Incapsulamento_(informatica)), l'[ereditarietà](https://it.wikipedia.org/wiki/Ereditariet%C3%A0_(informatica)) e [mixin](https://en.wikipedia.org/wiki/Mixin)  
 [Alan Kay](https://it.wikipedia.org/wiki/Alan_Kay), accenni a [Smalltalk](https://it.wikipedia.org/wiki/Smalltalk) e [ARPANET](https://it.wikipedia.org/wiki/ARPANET)
+
+### 28/02/2020 con Daniele Toti
+
