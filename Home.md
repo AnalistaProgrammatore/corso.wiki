@@ -284,6 +284,6 @@ Dispense sulla CPU:
 
 Utility [make](https://it.wikipedia.org/wiki/Make)
 
-I [segnali](https://it.wikipedia.org/wiki/Segnale_(informatica)) per la [comunicazione tra processi](https://it.wikipedia.org/wiki/Segnale_(informatica))
+I [segnali](https://it.wikipedia.org/wiki/Segnale_(informatica)) per la [comunicazione tra processi](https://it.wikipedia.org/wiki/Comunicazione_tra_processi)
 
-Per casa rispondere con [pseudocodice](https://it.wikipedia.org/wiki/Segnale_(informatica)) alle domande nel capitolo 5 delle dispense e finire il capitolo 6
+Per casa rispondere con [pseudocodice](https://it.wikipedia.org/wiki/Pseudocodice) alle domande nel capitolo 5 delle dispense e finire il capitolo 6
