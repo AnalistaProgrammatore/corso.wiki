@@ -298,11 +298,14 @@ Uso del terminale con la shell [Bash](https://it.wikipedia.org/wiki/Bash)
 * [yes](https://it.wikipedia.org/wiki/Yes_(Unix))
 * [fortune](https://en.wikipedia.org/wiki/Fortune_(Unix))
 * [rev](http://man7.org/linux/man-pages/man1/rev.1.html)
+* [sudo](https://it.wikipedia.org/wiki/Sudo) e [visudo](https://en.wikipedia.org/wiki/Sudo#Tools_and_similar_programs)
+* [nice](https://it.wikipedia.org/wiki/Nice_(Unix))
 
 Sistemi operativi:
 * [Context switch](https://it.wikipedia.org/wiki/Commutazione_di_contesto) ([cap. 6](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf))
-* [Scheduler](https://it.wikipedia.org/wiki/Scheduler) (cap. 7 e 8)
+* Modelli di [scheduling](https://it.wikipedia.org/wiki/Scheduler) (cap. 7 e 8)
 
 Dispense:
 * [Cap. 7](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf)
 * [Cap. 8](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf)
+* [Cap. 9](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-lottery.pdf)
