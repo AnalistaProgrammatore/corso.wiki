@@ -291,7 +291,7 @@ Per casa rispondere con [pseudocodice](https://it.wikipedia.org/wiki/Pseudocodic
 ### 02/03/2020 con Daniele Toti
 
 Uso del terminale con la shell [Bash](https://it.wikipedia.org/wiki/Bash)  
-Comandi:
+[Comandi base](https://wiki.ubuntu-it.org/AmministrazioneSistema/ComandiBase) e altri:
 * [history](https://www.gnu.org/software/bash/manual/html_node/Bash-History-Builtins.html) e [!](https://www.gnu.org/software/bash/manual/html_node/History-Interaction.html#History-Interaction) ([tutorial](https://www.digitalocean.com/community/tutorials/how-to-use-bash-history-commands-and-expansions-on-a-linux-vps))
 * [pushd e popd](https://en.wikipedia.org/wiki/Pushd_and_popd)
 * [calendar](https://www.freebsd.org/cgi/man.cgi?query=calendar)
@@ -300,5 +300,9 @@ Comandi:
 * [rev](http://man7.org/linux/man-pages/man1/rev.1.html)
 
 Sistemi operativi:
-* [Context switch](https://it.wikipedia.org/wiki/Commutazione_di_contesto) ([Cap. 6](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf))
-* [Scheduler](https://it.wikipedia.org/wiki/Scheduler)
+* [Context switch](https://it.wikipedia.org/wiki/Commutazione_di_contesto) ([cap. 6](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf))
+* [Scheduler](https://it.wikipedia.org/wiki/Scheduler) (cap. 7 e 8)
+
+Dispense:
+* [Cap. 7](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf)
+* [Cap. 8](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf)
