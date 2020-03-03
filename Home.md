@@ -303,7 +303,7 @@ Uso del terminale con la shell [Bash](https://it.wikipedia.org/wiki/Bash)
 
 Sistemi operativi:
 * [Context switch](https://it.wikipedia.org/wiki/Commutazione_di_contesto) ([cap. 6](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf))
-* Modelli di [scheduling](https://it.wikipedia.org/wiki/Scheduler) (cap. 7 e 8)
+* Modelli di [scheduling](https://it.wikipedia.org/wiki/Scheduler) (cap. 7, 8 e 9)
 
 Dispense:
 * [Cap. 7](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf)
