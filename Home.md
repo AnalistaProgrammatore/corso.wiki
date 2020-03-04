@@ -316,7 +316,7 @@ Dispense:
 [mixin](https://en.wikipedia.org/wiki/Mixin)  
 [classe](https://it.wikipedia.org/wiki/Classe_(informatica))
 
-JavaScript:
+JavaScript, oggetti:
 * [Object.getOwnPropertyDescriptors()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/getOwnPropertyDescriptors)
 * Il malvagio operatore [delete](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/delete)
 * [Object.defineProperty()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperty)
@@ -328,4 +328,5 @@ JavaScript:
 * [Object.preventExtensions()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/preventExtensions)
 * [Object.isExtensible()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/isExtensible)
 * [this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)
-  * [bind()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind)
+  * [Function.prototype.bind()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind)
+* [get](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/get) e [set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/set)
