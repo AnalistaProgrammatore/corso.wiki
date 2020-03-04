@@ -309,3 +309,6 @@ Dispense:
 * [Cap. 7](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf)
 * [Cap. 8](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf)
 * [Cap. 9](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-lottery.pdf)
+
+### 04/03/2020 con Marco Trognoni
+
