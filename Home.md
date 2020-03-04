@@ -316,7 +316,7 @@ Dispense:
 [mixin](https://en.wikipedia.org/wiki/Mixin)  
 [classe](https://it.wikipedia.org/wiki/Classe_(informatica))
 
-JavaScript, oggetti:
+JavaScript, approfondimenti sugli oggetti:
 * [Object.getOwnPropertyDescriptors()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/getOwnPropertyDescriptors)
 * Il malvagio operatore [delete](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/delete)
 * [Object.defineProperty()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperty) e [Object.defineProperties()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperties)
