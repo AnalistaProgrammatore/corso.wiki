@@ -315,3 +315,7 @@ Dispense:
 [Abtract Data Type](https://en.wikipedia.org/wiki/Abstract_data_type)  
 [mixin](https://en.wikipedia.org/wiki/Mixin)  
 [classe](https://it.wikipedia.org/wiki/Classe_(informatica))
+
+JavaScript:
+* [Object.getOwnPropertyDescriptors()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/getOwnPropertyDescriptors)
+* Il malvagio operatore [delete](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/delete)
