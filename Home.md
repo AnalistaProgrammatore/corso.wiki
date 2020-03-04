@@ -313,3 +313,5 @@ Dispense:
 ### 04/03/2020 con Marco Trognoni
 
 [Abtract Data Type](https://en.wikipedia.org/wiki/Abstract_data_type)  
+[mixin](https://en.wikipedia.org/wiki/Mixin)  
+[classe](https://it.wikipedia.org/wiki/Classe_(informatica))
