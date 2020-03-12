@@ -184,6 +184,12 @@ Interrupt 18h e 19h (per approfondire [BIOS interrupt call](https://en.wikipedia
 
 Installazione di un sistema Ubuntu Budgie 20.04 su pennetta USB, prima parte
 
+Abbiamo effettuato l'installazione tramite una macchina virtuale realizzata con VirtualBox, sia operando su una memoria USB fisica sia in dischi rigidi virtuali.
+Abbiamo avviato la macchina virtuale usando come sistema il disco di installazione di Ubuntu Budgie (scaricato da [qui](http://cdimage.ubuntu.com/ubuntu-budgie/daily-live/current/)). All'interno della macchina virtuale abbiamo partizionato la memoria USB o il disco virtuale con partizionamento legacy in 3 partizioni: EFI, filesystem Linux e swap. Quindi abbiamo formattato le partizioni e avviato il processo di installazione configurando manualmente l'uso delle partizioni create. Dopo l'installazione abbiamo modificato le impostazioni del filesystem Btrfs all'interno del file /etc/fstab ottimizzandole per l'uso su memorie USB. Abbiamo lasciato per casa il compito di comprimere i dati con il comando
+```
+sudo btrfs filesystem defragment -r -czstd /
+```
+
 ### 19/02/2020 con Marco Trognoni
 
 Scope statico (quello del JavaScript)  
