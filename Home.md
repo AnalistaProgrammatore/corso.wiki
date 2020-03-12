@@ -182,10 +182,10 @@ Interrupt 18h e 19h (per approfondire [BIOS interrupt call](https://en.wikipedia
 
 ### 17/02/2020 con Daniele Toti
 
-Installazione di un sistema Ubuntu Budgie 20.04 su pennetta USB, prima parte
+Installazione di un sistema Ubuntu Budgie 20.04 su pennetta USB
 
 Abbiamo effettuato l'installazione tramite una macchina virtuale realizzata con VirtualBox, sia operando su una memoria USB fisica sia in dischi rigidi virtuali.
-Abbiamo avviato la macchina virtuale usando come sistema il disco di installazione di Ubuntu Budgie (scaricato da [qui](http://cdimage.ubuntu.com/ubuntu-budgie/daily-live/current/)). All'interno della macchina virtuale abbiamo partizionato la memoria USB o il disco virtuale con partizionamento legacy in 3 partizioni: EFI, filesystem Linux e swap. Quindi abbiamo formattato le partizioni e avviato il processo di installazione configurando manualmente l'uso delle partizioni create. Dopo l'installazione abbiamo modificato le impostazioni del filesystem Btrfs all'interno del file /etc/fstab ottimizzandole per l'uso su memorie USB. Abbiamo lasciato per casa il compito di comprimere i dati con il comando
+Abbiamo avviato la macchina virtuale usando come sistema il disco di installazione di Ubuntu Budgie (scaricato da [qui](http://cdimage.ubuntu.com/ubuntu-budgie/daily-live/current/)). All'interno della macchina virtuale abbiamo partizionato la memoria USB o il disco virtuale con partizionamento legacy in 3 partizioni: EFI, filesystem Linux e swap. Quindi abbiamo formattato le partizioni e avviato il processo di installazione configurando manualmente l'uso delle partizioni create. Abbiamo lasciato per casa il compito di comprimere i dati con il comando
 ```
 sudo btrfs filesystem defragment -r -czstd /
 ```
@@ -233,10 +233,9 @@ Filesystem [procfs](https://it.wikipedia.org/wiki/Procfs) con:
 * /proc/buddyinfo
 * /proc/sys/vm/[swappiness](https://en.wikipedia.org/wiki/Paging#Swappiness) (per approfondimenti https://www.howtogeek.com/449691/what-is-swapiness-on-linux-and-how-to-change-it/)
 
-Istruzione [TRIM](https://it.wikipedia.org/wiki/Trim_(informatica))  
-Opzioni di montaggio di Btrfs (vd. manpage [btrfs(5)](https://btrfs.wiki.kernel.org/index.php/Manpage/btrfs(5)))  
-[Cache](https://it.wikipedia.org/wiki/Cache) compressa della [swap](https://it.wikipedia.org/wiki/Swap_(informatica)) con [zswap](https://en.wikipedia.org/wiki/Zswap)  
-[Boot loader](https://it.wikipedia.org/wiki/Boot_loader) [GRUB](https://it.wikipedia.org/wiki/GNU_GRUB)
+Istruzione [TRIM](https://it.wikipedia.org/wiki/Trim_(informatica))
+
+Abbiamo proseguito l'installazione del sistema su memoria USB ottimizzando le impostazioni del filesystem Btrfs all'interno del file /etc/[fstab](https://it.wikipedia.org/wiki/Fstab) (vd. manpage [btrfs(5)](https://btrfs.wiki.kernel.org/index.php/Manpage/btrfs(5))). Dopodiché abbiamo abilitato la [cache](https://it.wikipedia.org/wiki/Cache) compressa della [swap](https://it.wikipedia.org/wiki/Swap_(informatica)) con [zswap](https://en.wikipedia.org/wiki/Zswap) aggiungendo i moduli necessari nel [ramdisk iniziale](https://en.wikipedia.org/wiki/Initial_ramdisk) e configurando le opzioni di avvio del kernel usate dal [boot loader](https://it.wikipedia.org/wiki/Boot_loader) [GRUB](https://it.wikipedia.org/wiki/GNU_GRUB)
 
 Comandi:
 * [dmesg](https://it.wikipedia.org/wiki/Dmesg)  
