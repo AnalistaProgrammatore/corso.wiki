@@ -99,6 +99,7 @@ Iniziato il cap. 4:
 * Sistemi operativi
 * Programmi di utilità (utility)
 * Panoramica sugli applicativi software
+* Linguaggi di programmazione
 
 Dispense: https://t.me/c/1266188025/345
 
@@ -125,15 +126,13 @@ Strutture di controllo del flusso (in JavaScript):
 
 ### 06/02/2020 con Daniele Toti
 
-
+Panoramica su database e big data
 
 Dispense: https://t.me/c/1266188025/382
 
 ### 10/02/2020 con Daniele Toti
 
-Panoramiche su:
-* Database
-* Networking e connessioni wireless
+Networking e connessioni wireless
 
 Dispense: https://t.me/c/1266188025/471
 
@@ -246,7 +245,7 @@ Comandi:
 * [mkdir](https://it.wikipedia.org/wiki/Mkdir)
 * [chown](https://it.wikipedia.org/wiki/Chown)
 
-[Operating Systems: Three Easy Pieces](http://pages.cs.wisc.edu/~remzi/OSTEP/): https://t.me/c/1266188025/678 (cap. 2)  
+[Operating Systems: Three Easy Pieces](http://pages.cs.wisc.edu/~remzi/OSTEP/): https://t.me/c/1266188025/678 (cap. 2: Virtualizzazione delle risorse, [concorrenza](https://it.wikipedia.org/wiki/Concorrenza_(informatica)) e persistenza)  
 https://github.com/remzi-arpacidusseau/ostep-code
 
 ### 26/02/2020 con Marco Trognoni
@@ -278,9 +277,9 @@ Ripresa della lezione: https://t.me/c/1266188025/708
 [RTFM](https://it.wikipedia.org/wiki/RTFM)
 
 Dispense sulla CPU:  
-* [Cap. 4](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf)
-* [Cap. 5](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf)
-* [Cap. 6](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf)
+* [Cap. 4](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf): Processi
+* [Cap. 5](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf): [API](https://it.wikipedia.org/wiki/Application_programming_interface) del sistema operativo per creare e controllare processi
+* [Cap. 6](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf): Meccanismi di esecuzione diretta limitata
 
 [Chiamate di sistema](https://it.wikipedia.org/wiki/Chiamata_di_sistema):
 * [fork()](https://it.wikipedia.org/wiki/Fork_(programmazione))
@@ -310,10 +309,10 @@ Sistemi operativi:
 * [Context switch](https://it.wikipedia.org/wiki/Commutazione_di_contesto) ([cap. 6](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf))
 * Modelli di [scheduling](https://it.wikipedia.org/wiki/Scheduler) (cap. 7, 8 e 9)
 
-Dispense:
-* [Cap. 7](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf)
-* [Cap. 8](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf)
-* [Cap. 9](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-lottery.pdf)
+Dispense sullo scheduling, la gestione del carico di lavoro:
+* [Cap. 7](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf): [Scheduler](https://it.wikipedia.org/wiki/Scheduler)
+* [Cap. 8](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf): [Multi-Level Feedback Queue](https://it.wikipedia.org/wiki/Scheduler#Multilevel_Feedback)
+* [Cap. 9](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-lottery.pdf): [Fairs-share scheduling](https://en.wikipedia.org/wiki/Fair-share_scheduling)
 
 ### 04/03/2020 con Marco Trognoni
 
