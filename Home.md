@@ -332,3 +332,11 @@ JavaScript, approfondimenti sugli oggetti:
 * le keyword [get](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/get) e [set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/set)
 * operatore [new](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/new)
 * [Object.create()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/create)
+
+---
+
+## Lezioni online
+
+### 28/03/2020 con Daniele Toti
+
+Ripasso sui processi ([cap. 4](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf))
