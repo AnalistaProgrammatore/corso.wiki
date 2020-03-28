@@ -342,7 +342,7 @@ JavaScript, approfondimenti sugli oggetti:
 Ripasso sulla virtualizzazione delle CPU (capp. [4](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf), [5](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf) e [6](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf))
 
 Il canale di [standard output (stdout)](https://it.wikipedia.org/wiki/Canali_standard#Standard_output_(stdout))  
-Gli [utenti](https://en.wikipedia.org/wiki/User_(computing)#User_account) in un sistema [multiutente](https://it.wikipedia.org/wiki/Multiutenza) e l'utente [root](https://it.wikipedia.org/wiki/Root_(utente)) (il superuser)
+Gli [utenti](https://en.wikipedia.org/wiki/User_(computing)#User_account) in un sistema [multitasking](https://it.wikipedia.org/wiki/Multitasking) e [multiutente](https://it.wikipedia.org/wiki/Multiutenza) e l'utente [root](https://it.wikipedia.org/wiki/Root_(utente)) (il superuser)
 
 Comandi:
 * [ps](https://it.wikipedia.org/wiki/Ps_(Unix))
