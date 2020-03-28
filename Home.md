@@ -339,11 +339,12 @@ JavaScript, approfondimenti sugli oggetti:
 
 ### 28/03/2020 con Daniele Toti
 
-Ripasso sulla virtualizzazione delle CPU (capp. [4](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf), [5](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf), [6](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf), [7](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf) e [8](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf))
+Ripasso sulla virtualizzazione delle CPU (capp. [4](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf), [5](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf), [6](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf), [7](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf), [8](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf) e [9](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-lottery.pdf))
 
 Il canale di [standard output (stdout)](https://it.wikipedia.org/wiki/Canali_standard#Standard_output_(stdout))  
 Gli [utenti](https://en.wikipedia.org/wiki/User_(computing)#User_account) in un sistema [multitasking](https://it.wikipedia.org/wiki/Multitasking) e [multiutente](https://it.wikipedia.org/wiki/Multiutenza), l'utente [root](https://it.wikipedia.org/wiki/Root_(utente)) (il superuser)  
-Il problema della [starvation](https://it.wikipedia.org/wiki/Starvation)
+Il problema della [starvation](https://it.wikipedia.org/wiki/Starvation)  
+[Completely Fair Scheduler](https://en.wikipedia.org/wiki/Completely_Fair_Scheduler)
 
 Comandi:
 * [ps](https://it.wikipedia.org/wiki/Ps_(Unix))
