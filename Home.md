@@ -339,4 +339,11 @@ JavaScript, approfondimenti sugli oggetti:
 
 ### 28/03/2020 con Daniele Toti
 
-Ripasso sui processi ([cap. 4](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf))
+Ripasso sulla virtualizzazione delle CPU (capp. [4](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf), [5](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf) e [6](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf))
+
+Il canale di [standard output (stdout)](https://it.wikipedia.org/wiki/Canali_standard#Standard_output_(stdout))  
+Gli [utenti](https://en.wikipedia.org/wiki/User_(computing)#User_account) in un sistema [multiutente](https://it.wikipedia.org/wiki/Multiutenza) e l'utente [root](https://it.wikipedia.org/wiki/Root_(utente)) (il superuser)
+
+Comandi:
+* [ps](https://it.wikipedia.org/wiki/Ps_(Unix))
+* [top](https://it.wikipedia.org/wiki/Top_(Unix))
