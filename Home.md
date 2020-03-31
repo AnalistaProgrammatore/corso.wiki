@@ -354,8 +354,8 @@ Comandi:
 
 Operatore [new](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/new) e confronto tra l'assegnazione con valori letterali di tipi primitivi e con i rispettivi costruttori  
 [Ereditarietà e catena dei prototype](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain)  
-Uso di [Object.create()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/create) per creare un oggetto prototipo partendo da uno già esistente  
-Le [classi](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes) e le [class declaration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class)
+Le [classi](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes) e le [class declaration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class)  
+Uso di [Object.create()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/create) per estendere un prototipo
 
 Metodi dell'oggetto [Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function):
 * [Function.prototype.apply()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply)
