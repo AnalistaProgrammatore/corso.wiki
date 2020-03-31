@@ -349,3 +349,8 @@ Il problema della [starvation](https://it.wikipedia.org/wiki/Starvation)
 Comandi:
 * [ps](https://it.wikipedia.org/wiki/Ps_(Unix))
 * [top](https://it.wikipedia.org/wiki/Top_(Unix))
+
+### 31/03/2020 con Marco Trognoni
+
+Operatore [new](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/new) e confronto tra l'assegnazione con valori letterali di tipi primitivi e con i rispettivi costruttori  
+[Ereditarietà e catena dei prototype](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain)
