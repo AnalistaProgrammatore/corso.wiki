@@ -378,4 +378,4 @@ Alcuni argomenti rilevanti incontrati sono:
 [Registri](https://it.wikipedia.org/wiki/Registro_(informatica)) del processore  
 Linguaggio [assembly](https://it.wikipedia.org/wiki/Linguaggio_assembly)  
 [Unità di gestione della memoria](https://it.wikipedia.org/wiki/Unit%C3%A0_di_gestione_della_memoria) ([MMU](https://en.wikipedia.org/wiki/Memory_management_unit))  
-[Kernel mode](https://it.wikipedia.org/wiki/Kernel_mode)
+[User mode](https://it.wikipedia.org/wiki/User_mode) e [kernel mode](https://it.wikipedia.org/wiki/Kernel_mode)
