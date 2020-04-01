@@ -375,4 +375,5 @@ Alcuni argomenti rilevanti incontrati sono:
 [Mutex](https://it.wikipedia.org/wiki/Mutex)  
 [Stack](https://it.wikipedia.org/wiki/Stack_frame) e [heap](https://it.wikipedia.org/wiki/Allocazione_dinamica_della_memoria#Allocazione_di_memoria_basata_su_heap)  
 [malloc e free](https://it.wikipedia.org/wiki/Malloc)  
-[Registri](https://it.wikipedia.org/wiki/Registro_(informatica)) del processore
+[Registri](https://it.wikipedia.org/wiki/Registro_(informatica)) del processore  
+Linguaggio [assembly](https://it.wikipedia.org/wiki/Linguaggio_assembly)
