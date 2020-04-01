@@ -362,3 +362,15 @@ Metodi dell'oggetto [Function](https://developer.mozilla.org/en-US/docs/Web/Java
 * [Function.prototype.apply()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply)
 * [Function.prototype.bind()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind)
 * [Function.prototype.call()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call)
+
+### 01/04/2020 con Daniele Toti
+
+Sistemi operativi:
+* [Cap. 10](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-multi.pdf): Scheduling [multiprocessore](https://it.wikipedia.org/wiki/Multiprocessore)
+* [Cap. 13](http://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf): [Spazio degli indirizzi](https://en.wikipedia.org/wiki/Address_space)
+* [Cap. 14](http://pages.cs.wisc.edu/~remzi/OSTEP/vm-api.pdf): Gestione della memoria
+
+Alcuni concetti importanti incontrati sono:  
+[Memoria cache](https://it.wikipedia.org/wiki/Memoria_cache) della CPU  
+[Mutex](https://it.wikipedia.org/wiki/Mutex)  
+[Stack](https://it.wikipedia.org/wiki/Stack_frame) e [heap](https://it.wikipedia.org/wiki/Allocazione_dinamica_della_memoria#Allocazione_di_memoria_basata_su_heap)
