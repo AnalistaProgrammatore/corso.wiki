@@ -376,4 +376,5 @@ Alcuni argomenti rilevanti incontrati sono:
 [Stack](https://it.wikipedia.org/wiki/Stack_frame) e [heap](https://it.wikipedia.org/wiki/Allocazione_dinamica_della_memoria#Allocazione_di_memoria_basata_su_heap)  
 [malloc e free](https://it.wikipedia.org/wiki/Malloc)  
 [Registri](https://it.wikipedia.org/wiki/Registro_(informatica)) del processore  
-Linguaggio [assembly](https://it.wikipedia.org/wiki/Linguaggio_assembly)
+Linguaggio [assembly](https://it.wikipedia.org/wiki/Linguaggio_assembly)  
+[Unità di gestione della memoria](https://it.wikipedia.org/wiki/Unit%C3%A0_di_gestione_della_memoria) ([MMU](https://en.wikipedia.org/wiki/Memory_management_unit))
