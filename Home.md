@@ -356,7 +356,8 @@ Operatore [new](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Referenc
 [Ereditarietà e catena dei prototype](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain)  
 Le [classi](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes), le [class declaration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class) e la keyword [static](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/static)  
 Uso di [Object.create()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/create) per estendere un prototipo  
-Approfondimento sulla tecnica del [mixin](https://en.wikipedia.org/wiki/Mixin#In_JavaScript)
+Approfondimento sulla tecnica del [mixin](https://en.wikipedia.org/wiki/Mixin#In_JavaScript)  
+Operatore [instanceof](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/instanceof)
 
 Metodi dell'oggetto [Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function):
 * [Function.prototype.apply()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply)
