@@ -388,6 +388,7 @@ Sistemi operativi, gestione della memoria:
 * [Cap. 17](http://pages.cs.wisc.edu/~remzi/OSTEP/vm-freespace.pdf): Gestione dello spazio libero
 * [Cap. 18](http://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf): [Paginazione](https://it.wikipedia.org/wiki/Paginazione)
 
-[Memoria virtuale](https://it.wikipedia.org/wiki/Memoria_virtuale)
+[Memoria virtuale](https://it.wikipedia.org/wiki/Memoria_virtuale)  
+[Translation Lookaside Buffer](https://it.wikipedia.org/wiki/Translation_Lookaside_Buffer?wprov=sfla1)
 
 Accenno al filesystem [ZFS](https://it.wikipedia.org/wiki/ZFS_(file_system))
