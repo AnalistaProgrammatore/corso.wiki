@@ -380,3 +380,11 @@ Alcuni argomenti rilevanti incontrati sono:
 Linguaggio [assembly](https://it.wikipedia.org/wiki/Linguaggio_assembly)  
 [Unità di gestione della memoria](https://it.wikipedia.org/wiki/Unit%C3%A0_di_gestione_della_memoria) ([MMU](https://en.wikipedia.org/wiki/Memory_management_unit))  
 [User mode](https://it.wikipedia.org/wiki/User_mode) e [kernel mode](https://it.wikipedia.org/wiki/Kernel_mode)
+
+### 02/04/2020 con Daniele Toti
+
+Sistemi operativi, gestione della memoria:
+* [Cap. 16](http://pages.cs.wisc.edu/~remzi/OSTEP/vm-segmentation.pdf): [Segmentazione](https://it.wikipedia.org/wiki/Segmentazione_(memoria)) (per approfondire: [x86 memory segmentation](https://en.wikipedia.org/wiki/X86_memory_segmentation))
+* [Cap. 17](http://pages.cs.wisc.edu/~remzi/OSTEP/vm-freespace.pdf): Gestione dello spazio libero
+
+Accenno al filesystem [ZFS](https://it.wikipedia.org/wiki/ZFS_(file_system))
