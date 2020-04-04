@@ -407,5 +407,5 @@ Alcuni argomenti incontrati:
 [Buffer overflow](https://it.wikipedia.org/wiki/Buffer_overflow)
 
 Accenni a:  
-[IBM 5150](https://it.wikipedia.org/wiki/PC_IBM) ([Video](https://www.youtube.com/watch?v=0PceJO3CAGI))
+[IBM 5150](https://it.wikipedia.org/wiki/PC_IBM) ([Video](https://www.youtube.com/watch?v=0PceJO3CAGI))  
 Comando [pmap](http://man7.org/linux/man-pages/man1/pmap.1.html)
