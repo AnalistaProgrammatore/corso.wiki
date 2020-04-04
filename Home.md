@@ -404,4 +404,8 @@ Alcuni argomenti incontrati:
 [Funzione di hash](https://it.wikipedia.org/wiki/Funzione_di_hash)  
 [Hash table](https://it.wikipedia.org/wiki/Hash_table)  
 [Collisione hash](https://it.wikipedia.org/wiki/Collisione_hash)  
+[Buffer overflow](https://it.wikipedia.org/wiki/Buffer_overflow)
+
+Accenni a:  
 [IBM 5150](https://it.wikipedia.org/wiki/PC_IBM) ([Video](https://www.youtube.com/watch?v=0PceJO3CAGI))
+Comando [pmap](http://man7.org/linux/man-pages/man1/pmap.1.html)
