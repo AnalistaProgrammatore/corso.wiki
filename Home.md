@@ -398,8 +398,10 @@ Accenno al filesystem [ZFS](https://it.wikipedia.org/wiki/ZFS_(file_system))
 Sistemi operativi:
 * [Cap. 20](http://pages.cs.wisc.edu/~remzi/OSTEP/vm-smalltables.pdf): Approfondimenti sul paging
 * [Cap. 21](http://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys.pdf) e [Cap. 22](http://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf): [Swap](https://it.wikipedia.org/wiki/Swap_(informatica))
+* [Cap. 23](http://pages.cs.wisc.edu/~remzi/OSTEP/vm-complete.pdf): Sistemi completi di gestione della memoria
 
-Argomenti incontrati:  
+Alcuni argomenti incontrati:  
 [Funzione di hash](https://it.wikipedia.org/wiki/Funzione_di_hash)  
 [Hash table](https://it.wikipedia.org/wiki/Hash_table)  
 [Collisione hash](https://it.wikipedia.org/wiki/Collisione_hash)
+[IBM 5150](https://it.wikipedia.org/wiki/PC_IBM) ([Video](https://www.youtube.com/watch?v=0PceJO3CAGI))
