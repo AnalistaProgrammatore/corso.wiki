@@ -397,3 +397,7 @@ Accenno al filesystem [ZFS](https://it.wikipedia.org/wiki/ZFS_(file_system))
 
 Sistemi operativi:
 * [Cap. 20](http://pages.cs.wisc.edu/~remzi/OSTEP/vm-smalltables.pdf): Approfondimenti sul paging
+
+Argomenti incontrati:  
+[Funzione di hash](https://it.wikipedia.org/wiki/Funzione_di_hash)  
+[Hash table](https://it.wikipedia.org/wiki/Hash_table)
