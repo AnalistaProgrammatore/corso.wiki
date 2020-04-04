@@ -403,5 +403,5 @@ Sistemi operativi:
 Alcuni argomenti incontrati:  
 [Funzione di hash](https://it.wikipedia.org/wiki/Funzione_di_hash)  
 [Hash table](https://it.wikipedia.org/wiki/Hash_table)  
-[Collisione hash](https://it.wikipedia.org/wiki/Collisione_hash)
+[Collisione hash](https://it.wikipedia.org/wiki/Collisione_hash)  
 [IBM 5150](https://it.wikipedia.org/wiki/PC_IBM) ([Video](https://www.youtube.com/watch?v=0PceJO3CAGI))
