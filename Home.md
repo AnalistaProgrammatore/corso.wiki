@@ -392,3 +392,8 @@ Sistemi operativi, gestione della memoria:
 [Memoria virtuale](https://it.wikipedia.org/wiki/Memoria_virtuale)
 
 Accenno al filesystem [ZFS](https://it.wikipedia.org/wiki/ZFS_(file_system))
+
+### 04/04/2020 con Daniele Toti
+
+Sistemi operativi:
+* [Cap. 20](http://pages.cs.wisc.edu/~remzi/OSTEP/vm-smalltables.pdf): Approfondimenti sul paging
