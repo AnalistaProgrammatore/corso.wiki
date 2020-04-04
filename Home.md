@@ -397,7 +397,7 @@ Accenno al filesystem [ZFS](https://it.wikipedia.org/wiki/ZFS_(file_system))
 
 Sistemi operativi:
 * [Cap. 20](http://pages.cs.wisc.edu/~remzi/OSTEP/vm-smalltables.pdf): Approfondimenti sul paging
-* [Cap. 21] e [Cap. 22]: [Swap](https://it.wikipedia.org/wiki/Swap_(informatica))
+* [Cap. 21](http://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys.pdf) e [Cap. 22](http://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf): [Swap](https://it.wikipedia.org/wiki/Swap_(informatica))
 
 Argomenti incontrati:  
 [Funzione di hash](https://it.wikipedia.org/wiki/Funzione_di_hash)  
