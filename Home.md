@@ -412,17 +412,18 @@ Comando [pmap](http://man7.org/linux/man-pages/man1/pmap.1.html)
 
 ### 06/04/2020 con Daniele Toti
 
-Sistemi operativi, i [Threads](https://it.wikipedia.org/wiki/Thread_(informatica)):
+Sistemi operativi, i [threads](https://it.wikipedia.org/wiki/Thread_(informatica)):
 * [Cap. 26](http://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf) - [codice](https://github.com/remzi-arpacidusseau/ostep-code/tree/master/threads-intro)
 * [Cap. 27](http://pages.cs.wisc.edu/~remzi/OSTEP/threads-api.pdf)
 
-Alcuni concetti incontrati:  
+Alcuni nuovi concetti incontrati:  
 [Concorrenza](https://it.wikipedia.org/wiki/Concorrenza_(informatica))  
 [Sezione critica](https://it.wikipedia.org/wiki/Sezione_critica)  
 [Race condition](https://it.wikipedia.org/wiki/Race_condition)  
 [Copy-on-write](https://it.wikipedia.org/wiki/Copy-on-write)  
-[POSIX](https://it.wikipedia.org/wiki/POSIX)
+[POSIX](https://it.wikipedia.org/wiki/POSIX) e [POSIX Threads](https://it.wikipedia.org/wiki/POSIX_Threads)  
+[Lock](https://it.wikipedia.org/wiki/Lock)
 
-Strumenti pratici:
-Comando [objdump](https://en.wikipedia.org/wiki/Objdump): `$ objdump -d t1 -S t1.c | less`  
-Opzione -g di GCC per il debugging (per approfondimenti vd. [GCC Debugging Options](https://gcc.gnu.org/onlinedocs/gcc/Debugging-Options.html))
+Strumenti pratici:  
+Opzione -g di GCC per il debugging (per approfondimenti vd. [GCC Debugging Options](https://gcc.gnu.org/onlinedocs/gcc/Debugging-Options.html))  
+Comando [objdump](https://en.wikipedia.org/wiki/Objdump): `$ objdump -d t1 -S t1.c | less`
