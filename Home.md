@@ -266,13 +266,13 @@ JavaScript:
   * [every](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every)
 
 [Programmazione orientata agli oggetti](https://it.wikipedia.org/wiki/Programmazione_orientata_agli_oggetti), l'[incapsulamento](https://it.wikipedia.org/wiki/Incapsulamento_(informatica)), l'[ereditarietà](https://it.wikipedia.org/wiki/Ereditariet%C3%A0_(informatica)) e [mixin](https://en.wikipedia.org/wiki/Mixin)  
-[Alan Kay](https://it.wikipedia.org/wiki/Alan_Kay), accenni a [Smalltalk](https://it.wikipedia.org/wiki/Smalltalk) e [ARPANET](https://it.wikipedia.org/wiki/ARPANET)
+Accenni ad [Alan Kay](https://it.wikipedia.org/wiki/Alan_Kay), [Smalltalk](https://it.wikipedia.org/wiki/Smalltalk) e [ARPANET](https://it.wikipedia.org/wiki/ARPANET)
 
 Ripresa della lezione: https://t.me/c/1266188025/708
 
 ### 27/02/2020 con Daniele Toti
 
-[KolibriOS](https://kolibrios.org/it/index)
+Accenno a [KolibriOS](https://kolibrios.org/it/index)
 
 [RTFM](https://it.wikipedia.org/wiki/RTFM)
 
@@ -375,11 +375,12 @@ Alcuni argomenti rilevanti incontrati sono:
 [Memoria cache](https://it.wikipedia.org/wiki/Memoria_cache) della CPU  
 [Mutex](https://it.wikipedia.org/wiki/Mutex)  
 [Stack](https://it.wikipedia.org/wiki/Stack_frame) e [heap](https://it.wikipedia.org/wiki/Allocazione_dinamica_della_memoria#Allocazione_di_memoria_basata_su_heap)  
-[malloc e free](https://it.wikipedia.org/wiki/Malloc)  
 [Registri](https://it.wikipedia.org/wiki/Registro_(informatica)) del processore  
 Linguaggio [assembly](https://it.wikipedia.org/wiki/Linguaggio_assembly)  
 [Unità di gestione della memoria](https://it.wikipedia.org/wiki/Unit%C3%A0_di_gestione_della_memoria) ([MMU](https://en.wikipedia.org/wiki/Memory_management_unit))  
 [User mode](https://it.wikipedia.org/wiki/User_mode) e [kernel mode](https://it.wikipedia.org/wiki/Kernel_mode)
+
+Accenni a [malloc e free](https://it.wikipedia.org/wiki/Malloc)
 
 ### 02/04/2020 con Daniele Toti
 
