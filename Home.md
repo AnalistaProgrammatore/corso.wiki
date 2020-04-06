@@ -412,8 +412,9 @@ Comando [pmap](http://man7.org/linux/man-pages/man1/pmap.1.html)
 
 ### 06/04/2020 con Daniele Toti
 
-Sistemi operativi:
-* [Cap. 26](http://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf): [Threads](https://it.wikipedia.org/wiki/Thread_(informatica))
+Sistemi operativi, i [Threads](https://it.wikipedia.org/wiki/Thread_(informatica)):
+* [Cap. 26](http://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf) - [codice](https://github.com/remzi-arpacidusseau/ostep-code/tree/master/threads-intro)
+* [Cap. 27](http://pages.cs.wisc.edu/~remzi/OSTEP/threads-api.pdf)
 
 Alcuni concetti incontrati:  
 [Concorrenza](https://it.wikipedia.org/wiki/Concorrenza_(informatica))  
