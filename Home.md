@@ -420,9 +420,10 @@ Alcuni nuovi concetti incontrati:
 [Concorrenza](https://it.wikipedia.org/wiki/Concorrenza_(informatica))  
 [Sezione critica](https://it.wikipedia.org/wiki/Sezione_critica)  
 [Race condition](https://it.wikipedia.org/wiki/Race_condition)  
-[Copy-on-write](https://it.wikipedia.org/wiki/Copy-on-write)  
 [POSIX](https://it.wikipedia.org/wiki/POSIX) e [POSIX Threads](https://it.wikipedia.org/wiki/POSIX_Threads)  
 [Lock](https://it.wikipedia.org/wiki/Lock)
+
+Accenno al [copy-on-write](https://it.wikipedia.org/wiki/Copy-on-write)
 
 Strumenti pratici:  
 Opzione -g di GCC per il debugging (per approfondimenti vd. [GCC Debugging Options](https://gcc.gnu.org/onlinedocs/gcc/Debugging-Options.html))  
