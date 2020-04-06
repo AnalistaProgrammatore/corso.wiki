@@ -173,7 +173,7 @@ Accenno alla tecnologia [CMOS](https://it.wikipedia.org/wiki/CMOS)
 Accenni ai [floppy disk](https://it.wikipedia.org/wiki/Floppy_disk) e ai [dischi rigidi](https://it.wikipedia.org/wiki/Disco_rigido)  
 Avvio del computer  
 [Power-On Self-Test](https://it.wikipedia.org/wiki/Power-on_self-test)  
-Interrupt 18h e 19h (per approfondire [BIOS interrupt call](https://en.wikipedia.org/wiki/BIOS_interrupt_call))  
+Accenno agli interrupt 18h e 19h (per approfondire [BIOS interrupt call](https://en.wikipedia.org/wiki/BIOS_interrupt_call))  
 [Master Boot Record](https://it.wikipedia.org/wiki/Master_boot_record)  
 [GUID Partition Table](https://it.wikipedia.org/wiki/GUID_Partition_Table)  
 [Unified Extensible Firmware Interface](https://it.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface)  
