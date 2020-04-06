@@ -409,3 +409,19 @@ Alcuni argomenti incontrati:
 Accenni a:  
 [IBM 5150](https://it.wikipedia.org/wiki/PC_IBM) ([Video](https://www.youtube.com/watch?v=0PceJO3CAGI))  
 Comando [pmap](http://man7.org/linux/man-pages/man1/pmap.1.html)
+
+### 06/04/2020 con Daniele Toti
+
+Sistemi operativi:
+* [Cap. 26](http://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf): [Threads](https://it.wikipedia.org/wiki/Thread_(informatica))
+
+Alcuni concetti incontrati:  
+[Concorrenza](https://it.wikipedia.org/wiki/Concorrenza_(informatica))  
+[Sezione critica](https://it.wikipedia.org/wiki/Sezione_critica)  
+[Race condition](https://it.wikipedia.org/wiki/Race_condition)  
+[Copy-on-write](https://it.wikipedia.org/wiki/Copy-on-write)  
+[POSIX](https://it.wikipedia.org/wiki/POSIX)
+
+Strumenti pratici:
+Comando [objdump](https://en.wikipedia.org/wiki/Objdump): `$ objdump -d t1 -S t1.c | less`  
+Opzione -g di GCC per il debugging (per approfondimenti vd. [GCC Debugging Options](https://gcc.gnu.org/onlinedocs/gcc/Debugging-Options.html))
