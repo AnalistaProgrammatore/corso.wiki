@@ -353,7 +353,7 @@ Comandi:
 ### 31/03/2020 con Marco Trognoni
 
 Operatore [new](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/new) e confronto tra l'assegnazione con valori letterali di tipi primitivi e con i rispettivi costruttori  
-[Ereditarietà e catena dei prototype](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain)  
+[Ereditarietà e catena dei prototype](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain) ([slide spiegate](https://dev.to/lydiahallie/javascript-visualized-prototypal-inheritance-47co))  
 Le [classi](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes), le [class declaration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class) e la keyword [static](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/static)  
 Uso di [Object.create()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/create) per estendere un prototipo  
 Approfondimento sulla tecnica del [mixin](https://en.wikipedia.org/wiki/Mixin#In_JavaScript)  
