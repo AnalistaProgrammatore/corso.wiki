@@ -435,5 +435,8 @@ Comando [objdump](https://en.wikipedia.org/wiki/Objdump): `$ objdump -d t1 -S t1
 ### 07/04/2020 con Marco Trognoni
 
 [O-grande](https://it.wikipedia.org/wiki/O-grande)  
-[Tipo di dato astratto](https://it.wikipedia.org/wiki/Tipo_di_dato_astratto)  
-[Linked list](https://www.cs.cmu.edu/~adamchik/15-121/lectures/Linked%20Lists/linked%20lists.html) ([Lista concatenata](https://it.wikipedia.org/wiki/Lista_concatenata))  
+[Tipo di dato astratto](https://it.wikipedia.org/wiki/Tipo_di_dato_astratto)
+
+Alcune [strutture dati](https://it.wikipedia.org/wiki/Struttura_dati):
+* [Linked list](https://www.cs.cmu.edu/~adamchik/15-121/lectures/Linked%20Lists/linked%20lists.html) ([Lista concatenata](https://it.wikipedia.org/wiki/Lista_concatenata))
+* [Pila](https://it.wikipedia.org/wiki/Pila_(informatica)) (o [stack](https://en.wikipedia.org/wiki/Stack_(abstract_data_type)))
