@@ -440,3 +440,4 @@ Comando [objdump](https://en.wikipedia.org/wiki/Objdump): `$ objdump -d t1 -S t1
 Alcune [strutture dati](https://it.wikipedia.org/wiki/Struttura_dati):
 * [Linked list](https://www.cs.cmu.edu/~adamchik/15-121/lectures/Linked%20Lists/linked%20lists.html) ([Lista concatenata](https://it.wikipedia.org/wiki/Lista_concatenata))
 * [Pila](https://it.wikipedia.org/wiki/Pila_(informatica)) (o [stack](https://en.wikipedia.org/wiki/Stack_(abstract_data_type)))
+* [Coda](https://it.wikipedia.org/wiki/Coda_(informatica)) (o [queue](https://en.wikipedia.org/wiki/Queue_(abstract_data_type)))
