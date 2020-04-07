@@ -431,3 +431,9 @@ Per approfondire l'atomicità vd. [Linearizability](https://en.wikipedia.org/wik
 Strumenti pratici:  
 Opzione -g di GCC per il debugging (per approfondimenti vd. [GCC Debugging Options](https://gcc.gnu.org/onlinedocs/gcc/Debugging-Options.html))  
 Comando [objdump](https://en.wikipedia.org/wiki/Objdump): `$ objdump -d t1 -S t1.c | less`
+
+### 07/04/2020 con Marco Trognoni
+
+[O-grande](https://it.wikipedia.org/wiki/O-grande)
+
+[Linked list](https://www.cs.cmu.edu/~adamchik/15-121/lectures/Linked%20Lists/linked%20lists.html) ([Lista concatenata](https://it.wikipedia.org/wiki/Lista_concatenata))
