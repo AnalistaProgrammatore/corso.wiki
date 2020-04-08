@@ -446,7 +446,8 @@ Alcune [strutture dati](https://it.wikipedia.org/wiki/Struttura_dati):
 ### 08/04/2020 con Daniele Toti
 
 Sistemi operativi, i [thread](https://it.wikipedia.org/wiki/Thread_(informatica)):
-* [Cap. 28](): [Locks](https://it.wikipedia.org/wiki/Lockhttps://it.wikipedia.org/wiki/Lock)
+* [Cap. 28](http://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf) e [Cap. 29](http://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks-usage.pdf): [Locks](https://it.wikipedia.org/wiki/Lockhttps://it.wikipedia.org/wiki/Lock)
+* [Cap. 30](http://pages.cs.wisc.edu/~remzi/OSTEP/threads-c): [Variabili condizionali](https://it.wikipedia.org/wiki/Monitor_(sincronizzazione)#Variabili_condizionali)
 
 Argomenti incontrati:  
 [Futex](https://en.wikipedia.org/wiki/Futex)
