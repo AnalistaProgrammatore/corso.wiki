@@ -454,3 +454,5 @@ Argomenti incontrati:
 [Buffer](https://it.wikipedia.org/wiki/Buffer)
 
 Accenno al sistema operativo [Solaris](https://it.wikipedia.org/wiki/Oracle_Solaris)
+
+Per casa studiare i capitoli 28.14 e 28.15
