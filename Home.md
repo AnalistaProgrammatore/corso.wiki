@@ -447,3 +447,8 @@ Alcune [strutture dati](https://it.wikipedia.org/wiki/Struttura_dati):
 
 Sistemi operativi, i [thread](https://it.wikipedia.org/wiki/Thread_(informatica)):
 * [Cap. 28](): [Locks](https://it.wikipedia.org/wiki/Lockhttps://it.wikipedia.org/wiki/Lock)
+
+Argomenti incontrati:  
+[Futex](https://en.wikipedia.org/wiki/Futex)
+
+Accenno al sistema operativo [Solaris](https://it.wikipedia.org/wiki/Oracle_Solaris)
