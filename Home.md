@@ -451,5 +451,6 @@ Sistemi operativi, i [thread](https://it.wikipedia.org/wiki/Thread_(informatica)
 
 Argomenti incontrati:  
 [Futex](https://en.wikipedia.org/wiki/Futex)
+[Buffer](https://it.wikipedia.org/wiki/Buffer)
 
 Accenno al sistema operativo [Solaris](https://it.wikipedia.org/wiki/Oracle_Solaris)
