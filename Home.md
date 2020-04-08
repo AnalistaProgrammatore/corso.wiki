@@ -450,7 +450,7 @@ Sistemi operativi, i [thread](https://it.wikipedia.org/wiki/Thread_(informatica)
 * [Cap. 30](http://pages.cs.wisc.edu/~remzi/OSTEP/threads-c): [Variabili condizionali](https://it.wikipedia.org/wiki/Monitor_(sincronizzazione)#Variabili_condizionali)
 
 Argomenti incontrati:  
-[Futex](https://en.wikipedia.org/wiki/Futex)
+[Futex](https://en.wikipedia.org/wiki/Futex)  
 [Buffer](https://it.wikipedia.org/wiki/Buffer)
 
 Accenno al sistema operativo [Solaris](https://it.wikipedia.org/wiki/Oracle_Solaris)
