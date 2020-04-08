@@ -413,7 +413,7 @@ Comando [pmap](http://man7.org/linux/man-pages/man1/pmap.1.html)
 
 ### 06/04/2020 con Daniele Toti
 
-Sistemi operativi, i [threads](https://it.wikipedia.org/wiki/Thread_(informatica)):
+Sistemi operativi, i [thread](https://it.wikipedia.org/wiki/Thread_(informatica)):
 * [Cap. 26](http://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf) - [codice](https://github.com/remzi-arpacidusseau/ostep-code/tree/master/threads-intro)
 * [Cap. 27](http://pages.cs.wisc.edu/~remzi/OSTEP/threads-api.pdf)
 
@@ -442,3 +442,8 @@ Alcune [strutture dati](https://it.wikipedia.org/wiki/Struttura_dati):
 * [Pila](https://it.wikipedia.org/wiki/Pila_(informatica)) (o [stack](https://en.wikipedia.org/wiki/Stack_(abstract_data_type)))
 * [Coda](https://it.wikipedia.org/wiki/Coda_(informatica)) (o [queue](https://en.wikipedia.org/wiki/Queue_(abstract_data_type)))
   * [Coda di priorità](https://it.wikipedia.org/wiki/Coda_di_priorit%C3%A0)
+
+### 08/04/2020 con Daniele Toti
+
+Sistemi operativi, i [thread](https://it.wikipedia.org/wiki/Thread_(informatica)):
+* [Cap. 28](): [Locks](https://it.wikipedia.org/wiki/Lockhttps://it.wikipedia.org/wiki/Lock)
