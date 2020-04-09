@@ -461,6 +461,7 @@ Per casa studiare i capitoli 28.14 e 28.15
 
 Sistemi operativi:
 * [Cap. 33](http://pages.cs.wisc.edu/~remzi/OSTEP/threads-events.pdf): [Event loop](https://en.wikipedia.org/wiki/Event_loop)
+* [Cap. 36](http://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf): Dispositivi di [Input/Output](https://it.wikipedia.org/wiki/Input/output)
 
 Alcuni argomenti incontrati:  
 La chiamata di sistema [select()](https://en.wikipedia.org/wiki/Select_(Unix))  
