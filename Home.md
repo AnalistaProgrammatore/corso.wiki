@@ -456,3 +456,10 @@ Argomenti incontrati:
 Accenno al sistema operativo [Solaris](https://it.wikipedia.org/wiki/Oracle_Solaris)
 
 Per casa studiare i capitoli 28.14 e 28.15
+
+### 09/04/2020 con Daniele Toti
+
+Sistemi operativi:
+* [Cap. 33](http://pages.cs.wisc.edu/~remzi/OSTEP/threads-events.pdf): [Event loop](https://en.wikipedia.org/wiki/Event_loop)
+
+[select()](https://en.wikipedia.org/wiki/Select_(Unix))
