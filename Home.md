@@ -462,8 +462,16 @@ Per casa studiare i capitoli 28.14 e 28.15
 Sistemi operativi:
 * [Cap. 33](http://pages.cs.wisc.edu/~remzi/OSTEP/threads-events.pdf): [Event loop](https://en.wikipedia.org/wiki/Event_loop)
 * [Cap. 36](http://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf): Dispositivi di [Input/Output](https://it.wikipedia.org/wiki/Input/output)
+* [Cap. 37](http://pages.cs.wisc.edu/~remzi/OSTEP/file-disks.pdf): [Dischi rigidi](https://it.wikipedia.org/wiki/Disco_rigido)
 
 Alcuni argomenti incontrati:  
 La chiamata di sistema [select()](https://en.wikipedia.org/wiki/Select_(Unix))  
 [Asynchronous I/O](https://en.wikipedia.org/wiki/Asynchronous_I/O)  
 [Segnale](https://it.wikipedia.org/wiki/Segnale_(informatica))
+[Interrupt](https://it.wikipedia.org/wiki/Interrupt) e accenno al [Direct Memory Access](https://it.wikipedia.org/wiki/Direct_Memory_Access)
+
+Accenni ai [bus](https://it.wikipedia.org/wiki/Bus_(informatica)):
+* [PCI](https://it.wikipedia.org/wiki/Peripheral_Component_Interconnect) e [PCI Express](https://it.wikipedia.org/wiki/PCI_Express)
+* [SCSI](https://it.wikipedia.org/wiki/Small_Computer_System_Interface)
+* [ATA](https://it.wikipedia.org/wiki/Advanced_Technology_Attachment) (chiamato anche IDE, EIDE o P-ATA) e [SATA](https://it.wikipedia.org/wiki/Serial_ATA)
+* [USB](https://it.wikipedia.org/wiki/USB)
