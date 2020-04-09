@@ -468,7 +468,7 @@ Alcuni argomenti incontrati:
 La chiamata di sistema [select()](https://en.wikipedia.org/wiki/Select_(Unix))  
 [Asynchronous I/O](https://en.wikipedia.org/wiki/Asynchronous_I/O)  
 [Segnale](https://it.wikipedia.org/wiki/Segnale_(informatica))  
-[Interrupt](https://it.wikipedia.org/wiki/Interrupt) e accenno al [Direct Memory Access] (https://it.wikipedia.org/wiki/Direct_Memory_Access)
+[Interrupt](https://it.wikipedia.org/wiki/Interrupt) e accenno al [Direct Memory Access](https://it.wikipedia.org/wiki/Direct_Memory_Access)
 
 Accenni ai [bus](https://it.wikipedia.org/wiki/Bus_(informatica)):
 * [PCI](https://it.wikipedia.org/wiki/Peripheral_Component_Interconnect) e [PCI Express](https://it.wikipedia.org/wiki/PCI_Express)
