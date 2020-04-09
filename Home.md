@@ -462,7 +462,7 @@ Per casa studiare i capitoli 28.14 e 28.15
 Sistemi operativi:
 * [Cap. 33](http://pages.cs.wisc.edu/~remzi/OSTEP/threads-events.pdf): [Event loop](https://en.wikipedia.org/wiki/Event_loop)
 * [Cap. 36](http://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf): Dispositivi di [Input/Output](https://it.wikipedia.org/wiki/Input/output)
-* [Cap. 37](http://pages.cs.wisc.edu/~remzi/OSTEP/file-disks.pdf): [Dischi rigidi](https://it.wikipedia.org/wiki/Disco_rigido) ([Video dell'interno di un HD durante comuni operazioni](https://www.youtube.com/watch?v=9eMWG3fwiEU))
+* [Cap. 37](http://pages.cs.wisc.edu/~remzi/OSTEP/file-disks.pdf): [Dischi rigidi](https://it.wikipedia.org/wiki/Disco_rigido)
 
 Argomenti incontrati:  
 La chiamata di sistema [select()](https://en.wikipedia.org/wiki/Select_(Unix))  
@@ -476,3 +476,5 @@ Accenni ai [bus](https://it.wikipedia.org/wiki/Bus_(informatica)):
 * [SCSI](https://it.wikipedia.org/wiki/Small_Computer_System_Interface)
 * [ATA](https://it.wikipedia.org/wiki/Advanced_Technology_Attachment) (chiamato anche IDE, EIDE o P-ATA) e [SATA](https://it.wikipedia.org/wiki/Serial_ATA)
 * [USB](https://it.wikipedia.org/wiki/USB)
+
+[Video dell'interno di un HD durante comuni operazioni](https://www.youtube.com/watch?v=9eMWG3fwiEU)
