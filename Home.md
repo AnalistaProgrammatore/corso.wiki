@@ -464,11 +464,12 @@ Sistemi operativi:
 * [Cap. 36](http://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf): Dispositivi di [Input/Output](https://it.wikipedia.org/wiki/Input/output)
 * [Cap. 37](http://pages.cs.wisc.edu/~remzi/OSTEP/file-disks.pdf): [Dischi rigidi](https://it.wikipedia.org/wiki/Disco_rigido)
 
-Alcuni argomenti incontrati:  
+Argomenti incontrati:  
 La chiamata di sistema [select()](https://en.wikipedia.org/wiki/Select_(Unix))  
 [Asynchronous I/O](https://en.wikipedia.org/wiki/Asynchronous_I/O)  
-[Segnale](https://it.wikipedia.org/wiki/Segnale_(informatica))  
-[Interrupt](https://it.wikipedia.org/wiki/Interrupt) e accenno al [Direct Memory Access](https://it.wikipedia.org/wiki/Direct_Memory_Access)
+[Segnale](https://it.wikipedia.org/wiki/Segnale_(informatica))
+
+Accenni a [PIO](https://it.wikipedia.org/wiki/Programmed_input/output), [interrupt](https://it.wikipedia.org/wiki/Interrupt) e [Direct Memory Access](https://it.wikipedia.org/wiki/Direct_Memory_Access)
 
 Accenni ai [bus](https://it.wikipedia.org/wiki/Bus_(informatica)):
 * [PCI](https://it.wikipedia.org/wiki/Peripheral_Component_Interconnect) e [PCI Express](https://it.wikipedia.org/wiki/PCI_Express)
