@@ -486,3 +486,6 @@ Gli [alberi](https://it.wikipedia.org/wiki/Albero_(informatica)):
 * [Binary expression tree](https://en.wikipedia.org/wiki/Binary_expression_tree)
 
 Accenno alla [classe](https://it.wikipedia.org/wiki/Classe_di_complessit%C3%A0) di problemi [NP](https://it.wikipedia.org/wiki/NP_(complessit%C3%A0))
+
+Esercizio per casa:
+scrivere getMin() e getMax() come funzioni ricorsive
