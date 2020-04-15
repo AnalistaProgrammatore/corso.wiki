@@ -482,3 +482,5 @@ Accenni ai [bus](https://it.wikipedia.org/wiki/Bus_(informatica)):
 ### 15/04/2020 con Marco Trognoni
 
 Gli [alberi](https://it.wikipedia.org/wiki/Albero_(informatica))
+
+Accenno alla [classe](https://it.wikipedia.org/wiki/Classe_di_complessit%C3%A0) di problemi [NP](https://it.wikipedia.org/wiki/NP_(complessit%C3%A0))
