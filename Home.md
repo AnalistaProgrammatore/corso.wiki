@@ -478,3 +478,7 @@ Accenni ai [bus](https://it.wikipedia.org/wiki/Bus_(informatica)):
 * [USB](https://it.wikipedia.org/wiki/USB)
 
 [Video dell'interno di un HD durante comuni operazioni](https://www.youtube.com/watch?v=9eMWG3fwiEU)
+
+### 15/04/2020 con Marco Trognoni
+
+Gli [alberi](https://it.wikipedia.org/wiki/Albero_(informatica))
