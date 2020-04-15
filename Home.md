@@ -487,5 +487,8 @@ Gli [alberi](https://it.wikipedia.org/wiki/Albero_(informatica)):
 
 Accenno alla [classe](https://it.wikipedia.org/wiki/Classe_di_complessit%C3%A0) di problemi [NP](https://it.wikipedia.org/wiki/NP_(complessit%C3%A0))
 
-Esercizio per casa:
-scrivere getMin() e getMax() come funzioni ricorsive
+Esercizi per casa:
+* scrivere getMin() e getMax() come funzioni ricorsive
+* testare tutti i metodi dell'albero (es.: la rimozione di un nodo)
+* trasformare tutte le funzioni che utilizzano comparazione dei nodi (insert, remove, find, etc) utilizzando una funzione di comparazione esterna
+* trasformare inorder, preorder, postorder in modo che accettino una callback
