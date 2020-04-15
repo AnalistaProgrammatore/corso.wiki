@@ -488,7 +488,8 @@ Gli [alberi](https://it.wikipedia.org/wiki/Albero_(informatica)):
 Accenno alla [classe](https://it.wikipedia.org/wiki/Classe_di_complessit%C3%A0) di problemi [NP](https://it.wikipedia.org/wiki/NP_(complessit%C3%A0))
 
 Esercizi per casa:
-* scrivere getMin() e getMax() come funzioni ricorsive
-* testare tutti i metodi dell'albero (es.: la rimozione di un nodo)
-* trasformare tutte le funzioni che utilizzano comparazione dei nodi (insert, remove, find, etc) utilizzando una funzione di comparazione esterna
-* trasformare inorder, preorder, postorder in modo che accettino una callback
+1. Scrivere i metodi `getMax()` e `getMin()` della classe `BinarySearchTree` in versione ricorsiva anziché iterativa
+2. Aggiungere a tutti i metodi della classe `BinarySearchTree` che fanno delle comparazioni sui dati del nodo la possibilità di utilizzare una funzione `compare` come fatto per la classe `LinkedLists`
+3. Fare il test e eventuale debug del metodo `remove` in tutti e tre i casi: cioè eliminando un nodo foglia, eliminando un nodo con un solo figlio (provate uno destro e uno sinistro) e eliminando un nodo con due figli (provate anche a eliminare la radice)
+4. Svolgere gli esercizi del capitolo del libro sugli alberi ad eccezione dei due dove vi viene chiesto di implementare il metodo `min() -> getMin()` e il metodo `max() -> getMax()`
+5. Trasformare `inorder()`, `preorder()` e `postorder()` in modo che possano usare una funzione di callback in alternativa al `console.log()`
