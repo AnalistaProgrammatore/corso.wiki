@@ -500,3 +500,5 @@ I [grafi](https://it.wikipedia.org/wiki/Grafo):
 * [Alberi minimi di copertura](https://it.wikipedia.org/wiki/Albero_ricoprente_minimo) (accenno)
 * [Ricerca in ampiezza](https://it.wikipedia.org/wiki/Ricerca_in_ampiezza)
 * [Ricerca in profondità](https://it.wikipedia.org/wiki/Ricerca_in_profondit%C3%A0)
+* [Matrice delle adiacenze](https://it.wikipedia.org/wiki/Matrice_delle_adiacenze)
+* [Lista di adiacenza](https://it.wikipedia.org/wiki/Lista_di_adiacenza)
