@@ -498,8 +498,8 @@ Esercizi per casa:
 
 I [grafi](https://it.wikipedia.org/wiki/Grafo):
 * [Alberi minimi di copertura](https://it.wikipedia.org/wiki/Albero_ricoprente_minimo) (accenno)
-* [Ricerca in ampiezza](https://it.wikipedia.org/wiki/Ricerca_in_ampiezza)
-* [Ricerca in profondità](https://it.wikipedia.org/wiki/Ricerca_in_profondit%C3%A0)
+* [Ricerca in ampiezza](https://it.wikipedia.org/wiki/Ricerca_in_ampiezza) ([diagrammi esplicativi](https://www.tutorialspoint.com/data_structures_algorithms/breadth_first_traversal.htm))
+* [Ricerca in profondità](https://it.wikipedia.org/wiki/Ricerca_in_profondit%C3%A0) ([diagrammi esplicativi](https://www.tutorialspoint.com/data_structures_algorithms/depth_first_traversal.htm)
 * [Matrice delle adiacenze](https://it.wikipedia.org/wiki/Matrice_delle_adiacenze)
 * [Lista di adiacenza](https://it.wikipedia.org/wiki/Lista_di_adiacenza)
 
