@@ -496,6 +496,8 @@ Esercizi per casa:
 
 ### 17/04/2020 con Marco Trognoni
 
+#### Algoritmi
+
 I [grafi](https://it.wikipedia.org/wiki/Grafo):
 * [Alberi minimi di copertura](https://it.wikipedia.org/wiki/Albero_ricoprente_minimo) (accenno)
 * [Ricerca in ampiezza](https://it.wikipedia.org/wiki/Ricerca_in_ampiezza) ([diagrammi esplicativi](https://www.tutorialspoint.com/data_structures_algorithms/breadth_first_traversal.htm))
@@ -503,8 +505,18 @@ I [grafi](https://it.wikipedia.org/wiki/Grafo):
 * [Matrice delle adiacenze](https://it.wikipedia.org/wiki/Matrice_delle_adiacenze)
 * [Lista di adiacenza](https://it.wikipedia.org/wiki/Lista_di_adiacenza)
 
-Modularizzazione del codice in NodeJS con [exports](https://nodejs.org/docs/latest-v12.x/api/modules.html#modules_exports) e [require()](https://nodejs.org/docs/latest-v12.x/api/modules.html#modules_require_id)  
-Metodo [join()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join) degli Array  
+#### JavaScript
+
+Modularizzazione del codice in NodeJS con [exports](https://nodejs.org/docs/latest-v12.x/api/modules.html#modules_exports) e [require()](https://nodejs.org/docs/latest-v12.x/api/modules.html#modules_require_id)
+
+Funzione [isNaN()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/isNaN)  
+Il valore [Infinity](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Infinity)
+
+Metodi degli Array:
+* [join](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)
+* [shift](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
+* [splice](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
+
 Oggetto [Set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set) e i suoi metodi:
 * [add](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set/add)
 * [has](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set/has)
