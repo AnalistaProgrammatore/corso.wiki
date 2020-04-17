@@ -493,3 +493,7 @@ Esercizi per casa:
 3. Fare il test e eventuale debug del metodo `remove` in tutti e tre i casi: cioè eliminando un nodo foglia, eliminando un nodo con un solo figlio (provate uno destro e uno sinistro) e eliminando un nodo con due figli (provate anche a eliminare la radice)
 4. Svolgere gli esercizi del capitolo del libro sugli alberi ad eccezione dei due dove vi viene chiesto di implementare il metodo `min() -> getMin()` e il metodo `max() -> getMax()`
 5. Trasformare `inorder()`, `preorder()` e `postorder()` in modo che possano usare una funzione di callback in alternativa al `console.log()`
+
+### 17/04/2020 con Marco Trognoni
+
+I [grafi](https://it.wikipedia.org/wiki/Grafo)
