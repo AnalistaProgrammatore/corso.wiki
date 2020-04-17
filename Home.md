@@ -496,4 +496,7 @@ Esercizi per casa:
 
 ### 17/04/2020 con Marco Trognoni
 
-I [grafi](https://it.wikipedia.org/wiki/Grafo)
+I [grafi](https://it.wikipedia.org/wiki/Grafo):
+* [Alberi minimi di copertura](https://it.wikipedia.org/wiki/Albero_ricoprente_minimo) (accenno)
+* [Ricerca in ampiezza](https://it.wikipedia.org/wiki/Ricerca_in_ampiezza)
+* [Ricerca in profondità](https://it.wikipedia.org/wiki/Ricerca_in_profondit%C3%A0)
