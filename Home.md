@@ -503,4 +503,5 @@ I [grafi](https://it.wikipedia.org/wiki/Grafo):
 * [Matrice delle adiacenze](https://it.wikipedia.org/wiki/Matrice_delle_adiacenze)
 * [Lista di adiacenza](https://it.wikipedia.org/wiki/Lista_di_adiacenza)
 
-Modularizzazione del codice in NodeJS con [exports](https://nodejs.org/docs/latest-v12.x/api/modules.html#modules_exports) e [require](https://nodejs.org/docs/latest-v12.x/api/modules.html#modules_require_id)
+Modularizzazione del codice in NodeJS con [exports](https://nodejs.org/docs/latest-v12.x/api/modules.html#modules_exports) e [require](https://nodejs.org/docs/latest-v12.x/api/modules.html#modules_require_id)  
+Metodo [join()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)
