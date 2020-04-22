@@ -525,3 +525,10 @@ Oggetto [Set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/
 
 ### 22/04/2020 con Marco Trognoni
 
+#### Algoritmi
+
+[Ordinamento topologico](https://it.wikipedia.org/wiki/Ordinamento_topologico)
+
+#### JavaScript
+
+Metodo [delete()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set/delete) dell'oggetto [Set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
