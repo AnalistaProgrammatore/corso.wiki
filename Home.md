@@ -522,3 +522,6 @@ Oggetto [Set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/
 * [has](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set/has)
 
 [Algoritmo di Dijkstra](https://it.wikipedia.org/wiki/Algoritmo_di_Dijkstra)
+
+### 22/04/2020 con Marco Trognoni
+
