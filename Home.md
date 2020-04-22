@@ -527,9 +527,10 @@ Oggetto [Set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/
 
 #### Algoritmi
 
-[Ordinamento topologico](https://it.wikipedia.org/wiki/Ordinamento_topologico)
+[Ordinamento topologico](https://it.wikipedia.org/wiki/Ordinamento_topologico)  
+[Algoritmo di Prim](https://it.wikipedia.org/wiki/Algoritmo_di_Prim) ([tutorial](https://www.tutorialspoint.com/Prim-s-algorithm-in-Javascript) con i grafici visti a lezione)
 
-Accenno all'[algoritmo di Bellman-Ford](https://it.wikipedia.org/wiki/Algoritmo_di_Bellman-Ford) e all'[algoritmo di Prim](https://it.wikipedia.org/wiki/Algoritmo_di_Prim)
+Accenno all'[algoritmo di Bellman-Ford](https://it.wikipedia.org/wiki/Algoritmo_di_Bellman-Ford)
 
 #### JavaScript
 
