@@ -535,6 +535,7 @@ Accenno all'[algoritmo di Bellman-Ford](https://it.wikipedia.org/wiki/Algoritmo_
 
 #### JavaScript
 
-Metodo [delete()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set/delete) dell'oggetto [Set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
+Metodo [delete()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set/delete) dell'oggetto [Set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)  
+Oggetto [RegExp](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp)
 
 Online regex tester: https://regex101.com/
