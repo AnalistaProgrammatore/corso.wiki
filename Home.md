@@ -529,6 +529,8 @@ Oggetto [Set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/
 
 [Ordinamento topologico](https://it.wikipedia.org/wiki/Ordinamento_topologico)
 
+Accenno all'[algoritmo di Bellman-Ford](https://it.wikipedia.org/wiki/Algoritmo_di_Bellman-Ford) e all'[algoritmo di Prim](https://it.wikipedia.org/wiki/Algoritmo_di_Prim)
+
 #### JavaScript
 
 Metodo [delete()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set/delete) dell'oggetto [Set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
