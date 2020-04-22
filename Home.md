@@ -538,9 +538,9 @@ Accenno all'[algoritmo di Bellman-Ford](https://it.wikipedia.org/wiki/Algoritmo_
 
 Metodo [delete()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set/delete) dell'oggetto [Set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)  
 Oggetto [RegExp](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp)  
+Oggetto [SyntaxError](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SyntaxError)  
 [Costrutti di gestione delle eccezioni](https://developer.mozilla.org/it/docs/Web/JavaScript/Guida/Controllo_del_flusso_e_gestione_degli_errori#Costrutti_di_gestione_delle_Eccezioni):
 * [try...catch](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch)
 * [throw](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/throw)
-* l'oggetto [SyntaxError](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SyntaxError)
 
 Online regex tester: https://regex101.com/
