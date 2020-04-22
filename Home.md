@@ -354,7 +354,10 @@ Comandi:
 
 Operatore [new](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/new) e confronto tra l'assegnazione con valori letterali di tipi primitivi e con i rispettivi costruttori  
 [Ereditarietà e catena dei prototype](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain) ([guida](https://dev.to/lydiahallie/javascript-visualized-prototypal-inheritance-47co) con le slide usate a lezione)  
-Le [classi](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes), le [class declaration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class) e la keyword [static](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/static)  
+Le [classi](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes), le [class declaration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class) e le keyword:
+* [static](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/static)
+* [super](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/super)
+
 Uso di [Object.create()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/create) per estendere un prototipo  
 Approfondimento sulla tecnica del [mixin](https://en.wikipedia.org/wiki/Mixin#In_JavaScript)  
 Operatore [instanceof](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/instanceof)
