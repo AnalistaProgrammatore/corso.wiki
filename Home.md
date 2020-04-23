@@ -572,3 +572,4 @@ Comandi:
 * [mkdir](https://it.wikipedia.org/wiki/Mkdir)
 * [rmdir](https://it.wikipedia.org/wiki/Rmdir)
 * [ln](https://it.wikipedia.org/wiki/Ln_(Unix))
+* [stat](https://it.wikipedia.org/wiki/Stat_(Unix))
