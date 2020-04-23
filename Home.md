@@ -555,12 +555,17 @@ Panoramica sulle principali [RAM](https://it.wikipedia.org/wiki/RAM):
 ![Flip-flop SR](https://upload.wikimedia.org/wikipedia/commons/a/a5/Transistor_Bistable_interactive_animated-en.svg)
 * Accenno alle Dynamic Random Access Memory ([DRAM](https://it.wikipedia.org/wiki/DRAM))
 
+Introduzione ai [filesystem](https://it.wikipedia.org/wiki/File_system)  
+[inode](https://it.wikipedia.org/wiki/Inode)
+
 Comandi:
 * [strace](https://it.wikipedia.org/wiki/Strace)
+* [ls](https://it.wikipedia.org/wiki/Ls_(Unix))
 * [echo](https://it.wikipedia.org/wiki/Echo_(Unix))
 * [cat](https://it.wikipedia.org/wiki/Cat_(Unix))
 * [dd](https://it.wikipedia.org/wiki/Dd_(Unix))
 * [mv](https://it.wikipedia.org/wiki/Mv_(Unix))
 * [rm](https://it.wikipedia.org/wiki/Rm_(Unix))
 * [mkdir](https://it.wikipedia.org/wiki/Mkdir)
-* [ls](https://it.wikipedia.org/wiki/Ls_(Unix))
+* [rmdir](https://it.wikipedia.org/wiki/Rmdir)
+* [ln](https://it.wikipedia.org/wiki/Ln_(Unix))
