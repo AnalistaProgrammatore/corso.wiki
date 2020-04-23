@@ -551,8 +551,7 @@ Online regex tester: https://regex101.com/
 ### 23/04/2020 con Daniele Toti
 
 Panoramica sulle principali [RAM](https://it.wikipedia.org/wiki/RAM):
-* Static Random Access Memory ([SRAM](https://it.wikipedia.org/wiki/SRAM)) e accenno ai circuiti [flip-flop](https://it.wikipedia.org/wiki/Flip-flop) (nell'immagine sottostante un flip-flop SR)  
-![Flip-flop SR](https://upload.wikimedia.org/wikipedia/commons/a/a5/Transistor_Bistable_interactive_animated-en.svg)
+* Static Random Access Memory ([SRAM](https://it.wikipedia.org/wiki/SRAM)) e accenno ai circuiti [flip-flop](https://it.wikipedia.org/wiki/Flip-flop) ([animazione di un flip-flop SR](https://upload.wikimedia.org/wikipedia/commons/a/a5/Transistor_Bistable_interactive_animated-en.svg))
 * Accenno alle Dynamic Random Access Memory ([DRAM](https://it.wikipedia.org/wiki/DRAM))
 
 Introduzione ai [filesystem](https://it.wikipedia.org/wiki/File_system)  
