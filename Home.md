@@ -555,7 +555,8 @@ Panoramica sulle principali [RAM](https://it.wikipedia.org/wiki/RAM):
 * Accenno alle Dynamic Random Access Memory ([DRAM](https://it.wikipedia.org/wiki/DRAM))
 
 Introduzione ai [filesystem](https://it.wikipedia.org/wiki/File_system)  
-[inode](https://it.wikipedia.org/wiki/Inode)
+Gli [inode](https://it.wikipedia.org/wiki/Inode)  
+I [collegamenti simbolici](https://it.wikipedia.org/wiki/Collegamento_simbolico)
 
 Comandi:
 * [strace](https://it.wikipedia.org/wiki/Strace)
