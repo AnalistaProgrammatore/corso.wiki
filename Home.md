@@ -557,9 +557,11 @@ Panoramica sulle principali [RAM](https://it.wikipedia.org/wiki/RAM):
 Introduzione ai [filesystem](https://it.wikipedia.org/wiki/File_system):
 * [Cap. 39](http://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf)
 * [Cap. 40](http://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf)
+* [Cap. 41](http://pages.cs.wisc.edu/~remzi/OSTEP/file-ffs.pdf)
 
 Gli [inode](https://it.wikipedia.org/wiki/Inode)  
-I [collegamenti simbolici](https://it.wikipedia.org/wiki/Collegamento_simbolico)
+I [collegamenti simbolici](https://it.wikipedia.org/wiki/Collegamento_simbolico)  
+I [blocchi](https://en.wikipedia.org/wiki/Block_(data_storage))
 
 Comandi:
 * [strace](https://it.wikipedia.org/wiki/Strace)
@@ -573,3 +575,4 @@ Comandi:
 * [rmdir](https://it.wikipedia.org/wiki/Rmdir)
 * [ln](https://it.wikipedia.org/wiki/Ln_(Unix))
 * [stat](https://it.wikipedia.org/wiki/Stat_(Unix))
+* [mkfs](https://it.wikipedia.org/wiki/Mkfs)
