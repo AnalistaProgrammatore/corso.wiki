@@ -561,3 +561,6 @@ Comandi:
 * [cat](https://it.wikipedia.org/wiki/Cat_(Unix))
 * [dd](https://it.wikipedia.org/wiki/Dd_(Unix))
 * [mv](https://it.wikipedia.org/wiki/Mv_(Unix))
+* [rm](https://it.wikipedia.org/wiki/Rm_(Unix))
+* [mkdir](https://it.wikipedia.org/wiki/Mkdir)
+* [ls](https://it.wikipedia.org/wiki/Ls_(Unix))
