@@ -547,3 +547,8 @@ Oggetto [SyntaxError](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Re
 * [throw](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/throw)
 
 Online regex tester: https://regex101.com/
+
+### 23/04/2020 con Daniele Toti
+
+Accenno ai circuiti [flip-flop](https://it.wikipedia.org/wiki/Flip-flop)  
+![Flip-flop SR](https://upload.wikimedia.org/wikipedia/commons/a/a5/Transistor_Bistable_interactive_animated-en.svg)
