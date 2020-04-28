@@ -583,6 +583,8 @@ Introduzione all'[asynchronous I/O](https://en.wikipedia.org/wiki/Asynchronous_I
 * [Busy waiting](https://it.wikipedia.org/wiki/Busy_waiting)
 * [Event loop](https://en.wikipedia.org/wiki/Event_loop) e [reactor pattern](https://it.wikipedia.org/wiki/Reactor_pattern)
 
+[Event Loop and the Big Picture](https://blog.insiderattack.net/event-loop-and-the-big-picture-nodejs-event-loop-part-1-1cb67a182810) (2017, fonte di slide usate a lezione)
+
 Metodi di Node.js v12.x LTS:
 * [setTimeout](https://nodejs.org/dist/latest-v12.x/docs/api/timers.html#timers_settimeout_callback_delay_args)
 * [setImmediate](https://nodejs.org/dist/latest-v12.x/docs/api/timers.html#timers_setimmediate_callback_args)
