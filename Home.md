@@ -583,4 +583,12 @@ Introduzione all'[asynchronous I/O](https://en.wikipedia.org/wiki/Asynchronous_I
 * [Busy waiting](https://it.wikipedia.org/wiki/Busy_waiting)
 * [Event loop](https://en.wikipedia.org/wiki/Event_loop) e [reactor pattern](https://it.wikipedia.org/wiki/Reactor_pattern)
 
+Metodi di Node.js v12.x LTS:
+* [setTimeout](https://nodejs.org/dist/latest-v12.x/docs/api/timers.html#timers_settimeout_callback_delay_args)
+* [setImmediate](https://nodejs.org/dist/latest-v12.x/docs/api/timers.html#timers_setimmediate_callback_args)
+* [nextTick](https://nodejs.org/dist/latest-v12.x/docs/api/process.html#process_process_nexttick_callback_args)
+
 Accenno ai [design pattern](https://it.wikipedia.org/wiki/Design_pattern)
+
+Per approfondimenti:  
+[The Node.js Event Loop, Timers, and process.nextTick()](https://nodejs.org/en/docs/guides/event-loop-timers-and-nexttick/)
