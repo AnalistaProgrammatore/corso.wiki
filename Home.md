@@ -211,7 +211,7 @@ Gli oggetti ([introduzione all'uso](https://developer.mozilla.org/en-US/docs/Lea
 [Spread syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax)  
 [Operatore ternario](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
 
-Funzione di [callback](https://developer.mozilla.org/en-US/docs/Glossary/Callback_function)
+Funzione di [callback](https://developer.mozilla.org/en-US/docs/Glossary/Callback_function)  
 [Funzione ricorsiva](https://it.wikipedia.org/wiki/Funzione_ricorsiva), il [fattoriale](https://it.wikipedia.org/wiki/Fattoriale)  
 [Composizione di funzioni](https://it.wikipedia.org/wiki/Composizione_di_funzioni)
 
