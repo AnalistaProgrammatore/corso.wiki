@@ -579,3 +579,8 @@ Comandi:
 
 ### 28/04/2020 con Marco Trognoni
 
+Introduzione all'[asynchronous I/O](https://en.wikipedia.org/wiki/Asynchronous_I/O):
+* [Busy waiting](https://it.wikipedia.org/wiki/Busy_waiting)
+* [Event loop](https://en.wikipedia.org/wiki/Event_loop) e [reactor pattern](https://it.wikipedia.org/wiki/Reactor_pattern)
+
+Accenno ai [design pattern](https://it.wikipedia.org/wiki/Design_pattern)
