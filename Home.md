@@ -576,3 +576,6 @@ Comandi:
 * [ln](https://it.wikipedia.org/wiki/Ln_(Unix))
 * [stat](https://it.wikipedia.org/wiki/Stat_(Unix))
 * [mkfs](https://it.wikipedia.org/wiki/Mkfs)
+
+### 28/04/2020 con Marco Trognoni
+
