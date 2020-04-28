@@ -589,6 +589,8 @@ Metodi di Node.js v12.x LTS:
 * [setTimeout](https://nodejs.org/dist/latest-v12.x/docs/api/timers.html#timers_settimeout_callback_delay_args)
 * [setImmediate](https://nodejs.org/dist/latest-v12.x/docs/api/timers.html#timers_setimmediate_callback_args)
 * [nextTick](https://nodejs.org/dist/latest-v12.x/docs/api/process.html#process_process_nexttick_callback_args)
+* [fs.readFile](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_readfile_path_options_callback)
+* [fs.readFileSync](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_readfilesync_path_options)
 
 Accenno ai [design pattern](https://it.wikipedia.org/wiki/Design_pattern)  
 [Continuation-passing style](https://en.wikipedia.org/wiki/Continuation-passing_style)
