@@ -590,7 +590,8 @@ Metodi di Node.js v12.x LTS:
 * [setImmediate](https://nodejs.org/dist/latest-v12.x/docs/api/timers.html#timers_setimmediate_callback_args)
 * [nextTick](https://nodejs.org/dist/latest-v12.x/docs/api/process.html#process_process_nexttick_callback_args)
 
-Accenno ai [design pattern](https://it.wikipedia.org/wiki/Design_pattern)
+Accenno ai [design pattern](https://it.wikipedia.org/wiki/Design_pattern)  
+[Continuation-passing style](https://en.wikipedia.org/wiki/Continuation-passing_style)
 
 Per approfondimenti:  
 [The Node.js Event Loop, Timers, and process.nextTick()](https://nodejs.org/en/docs/guides/event-loop-timers-and-nexttick/)
