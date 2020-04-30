@@ -604,6 +604,9 @@ Sistemi operativi, introduzione ai filesystem (seconda parte):
 * [Cap. 41](http://pages.cs.wisc.edu/~remzi/OSTEP/file-ffs.pdf): Performance e [struttura fisica dei dischi rigidi](https://it.wikipedia.org/wiki/Disco_rigido#Organizzazione_fisica_dei_dati)
 * [Cap. 42](http://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf): [Journaling](https://it.wikipedia.org/wiki/Journaling)
 * [Cap. 44](http://pages.cs.wisc.edu/~remzi/OSTEP/file-ssd.pdf): [Memorie flash](https://it.wikipedia.org/wiki/Memoria_flash) e [Solid-State Drive](https://it.wikipedia.org/wiki/Unit%C3%A0_di_memoria_a_stato_solido)
+* [Cap. 45](http://pages.cs.wisc.edu/~remzi/OSTEP/file-integrity.pdf): Integrità dei dati e [checksum](https://it.wikipedia.org/wiki/Checksum)
 
-Accenno al comando [fsck](https://it.wikipedia.org/wiki/Fsck) per il controllo e la riparazione del filesystem  
-Accenno al [copy-on-write](https://it.wikipedia.org/wiki/Copy-on-write)
+Accenni a:
+* comando [fsck](https://it.wikipedia.org/wiki/Fsck) per il controllo e la riparazione del filesystem  
+* [copy-on-write](https://it.wikipedia.org/wiki/Copy-on-write)
+* [bit di parità](https://it.wikipedia.org/wiki/Bit_di_parit%C3%A0) e [CRC](https://it.wikipedia.org/wiki/Cyclic_redundancy_check)
