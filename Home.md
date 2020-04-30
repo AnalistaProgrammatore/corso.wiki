@@ -608,4 +608,5 @@ Sistemi operativi, introduzione ai filesystem (seconda parte):
 Struttura fisica dei [dischi rigidi](https://it.wikipedia.org/wiki/Disco_rigido#Organizzazione_fisica_dei_dati)  
 Accenno al comando [fsck](https://it.wikipedia.org/wiki/Fsck) per il controllo e la riparazione del filesystem  
 [Journaling](https://it.wikipedia.org/wiki/Journaling)  
-Accenno al [copy-on-write](https://it.wikipedia.org/wiki/Copy-on-write)
+Accenno al [copy-on-write](https://it.wikipedia.org/wiki/Copy-on-write)  
+[Solid-State Drive](https://it.wikipedia.org/wiki/Unit%C3%A0_di_memoria_a_stato_solido)
