@@ -597,3 +597,13 @@ Accenno ai [design pattern](https://it.wikipedia.org/wiki/Design_pattern)
 
 Per approfondimenti:  
 [The Node.js Event Loop, Timers, and process.nextTick()](https://nodejs.org/en/docs/guides/event-loop-timers-and-nexttick/)
+
+### 30/04/2020 con Daniele Toti
+
+Sistemi operativi, introduzione ai filesystem:
+* [Cap. 41](http://pages.cs.wisc.edu/~remzi/OSTEP/file-ffs.pdf)
+* [Cap. 42](http://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf)
+
+Struttura fisica dei [dischi rigidi](https://it.wikipedia.org/wiki/Disco_rigido#Organizzazione_fisica_dei_dati)  
+Accenno al comando [fsck](https://it.wikipedia.org/wiki/Fsck) per il controllo e la riparazione del filesystem  
+[Journaling](https://it.wikipedia.org/wiki/Journaling)  
