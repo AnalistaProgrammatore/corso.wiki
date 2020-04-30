@@ -609,4 +609,4 @@ Sistemi operativi, introduzione ai filesystem (seconda parte):
 Accenni a:
 * comando [fsck](https://it.wikipedia.org/wiki/Fsck) per il controllo e la riparazione del filesystem  
 * [copy-on-write](https://it.wikipedia.org/wiki/Copy-on-write)
-* [bit di parità](https://it.wikipedia.org/wiki/Bit_di_parit%C3%A0) e [CRC](https://it.wikipedia.org/wiki/Cyclic_redundancy_check)
+* [bit di parità](https://it.wikipedia.org/wiki/Bit_di_parit%C3%A0), [CRC](https://it.wikipedia.org/wiki/Cyclic_redundancy_check) e [rainbow table](https://it.wikipedia.org/wiki/Tabella_arcobaleno)
