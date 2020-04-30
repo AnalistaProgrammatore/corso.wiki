@@ -601,12 +601,9 @@ Per approfondimenti:
 ### 30/04/2020 con Daniele Toti
 
 Sistemi operativi, introduzione ai filesystem (seconda parte):
-* [Cap. 41](http://pages.cs.wisc.edu/~remzi/OSTEP/file-ffs.pdf)
-* [Cap. 42](http://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf)
-* [Cap. 44](http://pages.cs.wisc.edu/~remzi/OSTEP/file-ssd.pdf)
+* [Cap. 41](http://pages.cs.wisc.edu/~remzi/OSTEP/file-ffs.pdf): Performance e [struttura fisica dei dischi rigidi](https://it.wikipedia.org/wiki/Disco_rigido#Organizzazione_fisica_dei_dati)
+* [Cap. 42](http://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf): [Journaling](https://it.wikipedia.org/wiki/Journaling)
+* [Cap. 44](http://pages.cs.wisc.edu/~remzi/OSTEP/file-ssd.pdf): [Solid-State Drive](https://it.wikipedia.org/wiki/Unit%C3%A0_di_memoria_a_stato_solido)
 
-Struttura fisica dei [dischi rigidi](https://it.wikipedia.org/wiki/Disco_rigido#Organizzazione_fisica_dei_dati)  
 Accenno al comando [fsck](https://it.wikipedia.org/wiki/Fsck) per il controllo e la riparazione del filesystem  
-[Journaling](https://it.wikipedia.org/wiki/Journaling)  
-Accenno al [copy-on-write](https://it.wikipedia.org/wiki/Copy-on-write)  
-[Solid-State Drive](https://it.wikipedia.org/wiki/Unit%C3%A0_di_memoria_a_stato_solido)
+Accenno al [copy-on-write](https://it.wikipedia.org/wiki/Copy-on-write)
