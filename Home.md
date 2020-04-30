@@ -603,7 +603,7 @@ Per approfondimenti:
 Sistemi operativi, introduzione ai filesystem (seconda parte):
 * [Cap. 41](http://pages.cs.wisc.edu/~remzi/OSTEP/file-ffs.pdf): Performance e [struttura fisica dei dischi rigidi](https://it.wikipedia.org/wiki/Disco_rigido#Organizzazione_fisica_dei_dati)
 * [Cap. 42](http://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf): [Journaling](https://it.wikipedia.org/wiki/Journaling)
-* [Cap. 44](http://pages.cs.wisc.edu/~remzi/OSTEP/file-ssd.pdf): [Solid-State Drive](https://it.wikipedia.org/wiki/Unit%C3%A0_di_memoria_a_stato_solido)
+* [Cap. 44](http://pages.cs.wisc.edu/~remzi/OSTEP/file-ssd.pdf): [Memorie flash](https://it.wikipedia.org/wiki/Memoria_flash) e [Solid-State Drive](https://it.wikipedia.org/wiki/Unit%C3%A0_di_memoria_a_stato_solido)
 
 Accenno al comando [fsck](https://it.wikipedia.org/wiki/Fsck) per il controllo e la riparazione del filesystem  
 Accenno al [copy-on-write](https://it.wikipedia.org/wiki/Copy-on-write)
