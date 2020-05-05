@@ -613,14 +613,22 @@ Accenni a:
 
 ### 30/05/2020 con Marco Trognoni
 
+#### Algoritmi
+
+[Observer pattern](https://it.wikipedia.org/wiki/Observer_pattern)
+
+#### JavaScript
+
+Metodo [match](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/match)
+
+#### Node.js
+
 Alcuni comandi base di [npm](https://it.wikipedia.org/wiki/Npm_(software)):
 * [init](https://docs.npmjs.com/cli/init.html)
 * [install](https://docs.npmjs.com/cli/install.html)
 * [uninstall](https://docs.npmjs.com/cli/uninstall.html)
 
 Accenno ad una gestione generale delle eccezioni non catturate con [process.on('uncaughtException', callback)](https://nodejs.org/docs/latest-v12.x/api/process.html#process_event_uncaughtexception)
-
-[Observer pattern](https://it.wikipedia.org/wiki/Observer_pattern)
 
 Classe [EventEmitter](https://nodejs.org/docs/latest-v12.x/api/events.html#events_class_eventemitter) e metodi:
 * [on](https://nodejs.org/docs/latest-v12.x/api/events.html#events_emitter_on_eventname_listener)
