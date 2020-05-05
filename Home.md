@@ -617,3 +617,5 @@ Alcuni comandi base di [npm](https://it.wikipedia.org/wiki/Npm_(software)):
 * [init](https://docs.npmjs.com/cli/init.html)
 * [install](https://docs.npmjs.com/cli/install.html)
 * [uninstall](https://docs.npmjs.com/cli/uninstall.html)
+
+Accenno ad una gestione generale delle eccezioni non catturate con [process.on('uncaughtException', callback)](https://nodejs.org/docs/latest-v12.x/api/process.html#process_event_uncaughtexception)
