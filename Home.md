@@ -621,3 +621,8 @@ Alcuni comandi base di [npm](https://it.wikipedia.org/wiki/Npm_(software)):
 Accenno ad una gestione generale delle eccezioni non catturate con [process.on('uncaughtException', callback)](https://nodejs.org/docs/latest-v12.x/api/process.html#process_event_uncaughtexception)
 
 [Observer pattern](https://it.wikipedia.org/wiki/Observer_pattern)
+
+Classe [EventEmitter](https://nodejs.org/docs/latest-v12.x/api/events.html#events_class_eventemitter) e metodi:
+* [on](https://nodejs.org/docs/latest-v12.x/api/events.html#events_emitter_on_eventname_listener)
+* [once](https://nodejs.org/docs/latest-v12.x/api/events.html#events_emitter_once_eventname_listener)
+* [emit](https://nodejs.org/docs/latest-v12.x/api/events.html#events_emitter_emit_eventname_args)
