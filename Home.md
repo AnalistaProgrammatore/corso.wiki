@@ -634,3 +634,5 @@ Classe [EventEmitter](https://nodejs.org/docs/latest-v12.x/api/events.html#event
 * [on](https://nodejs.org/docs/latest-v12.x/api/events.html#events_emitter_on_eventname_listener)
 * [once](https://nodejs.org/docs/latest-v12.x/api/events.html#events_emitter_once_eventname_listener)
 * [emit](https://nodejs.org/docs/latest-v12.x/api/events.html#events_emitter_emit_eventname_args)
+
+Libreria [glob](https://www.npmjs.com/package/glob)
