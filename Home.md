@@ -637,4 +637,4 @@ Classe [EventEmitter](https://nodejs.org/docs/latest-v12.x/api/events.html#event
 
 Libreria [glob](https://www.npmjs.com/package/glob)
 
-Documentazione sui [moduli](https://nodejs.org/docs/latest-v12.x/api/modules.html) per approfondire
+Documentazione sui [moduli](https://nodejs.org/docs/latest-v12.x/api/modules.html) (per approfondire)
