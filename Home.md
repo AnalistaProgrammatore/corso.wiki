@@ -652,7 +652,9 @@ Documentazione sui [moduli](https://nodejs.org/docs/latest-v12.x/api/modules.htm
 
 #### API Node.js
 
-[url.parse()](https://nodejs.org/dist/latest-v12.x/docs/api/url.html#url_url_parse_urlstring_parsequerystring_slashesdenotehost)
+[url.](https://nodejs.org/dist/latest-v12.x/docs/api/url.html)
+* [parse()](https://nodejs.org/dist/latest-v12.x/docs/api/url.html#url_url_parse_urlstring_parsequerystring_slashesdenotehost)
+* [resolve()](https://nodejs.org/dist/latest-v12.x/docs/api/url.html#url_url_resolve_from_to)
 
 [fs.](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html)
 * [access()](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_access_path_mode_callback)
