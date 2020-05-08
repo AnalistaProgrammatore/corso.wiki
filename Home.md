@@ -671,3 +671,4 @@ Pacchetti:
 * [mkdirp](https://www.npmjs.com/package/mkdirp)
 * [request](https://www.npmjs.com/package/request) (deprecato)
 * [slug](https://www.npmjs.com/package/slug)
+* [cheerio](https://www.npmjs.com/package/cheerio)
