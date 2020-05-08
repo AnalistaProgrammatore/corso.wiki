@@ -647,14 +647,15 @@ Documentazione sui [moduli](https://nodejs.org/docs/latest-v12.x/api/modules.htm
 #### API Node.js
 
 [fs.](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html)
-* [access](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_access_path_mode_callback)
-* [statSync](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_statsync_path_options)
-* [mkdir](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_mkdir_path_options_callback)
-* [writeFile](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_writefile_file_data_options_callback)
+* [access()](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_access_path_mode_callback)
+* [constants](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_constants_1)
+* [statSync()](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_statsync_path_options)
+* [mkdir()](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_mkdir_path_options_callback)
+* [writeFile()](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_writefile_file_data_options_callback)
 
 [process.argv](https://nodejs.org/dist/latest-v12.x/docs/api/process.html#process_process_argv)
 
-[path.dirname](https://nodejs.org/dist/latest-v12.x/docs/api/path.html#path_path_dirname_path)
+[path.dirname()](https://nodejs.org/dist/latest-v12.x/docs/api/path.html#path_path_dirname_path)
 
 Pacchetti:
 * [mkdirp](https://www.npmjs.com/package/mkdirp)
