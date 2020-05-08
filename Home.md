@@ -650,6 +650,9 @@ Documentazione sui [moduli](https://nodejs.org/docs/latest-v12.x/api/modules.htm
 * [access](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_access_path_mode_callback)
 * [statSync](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_statsync_path_options)
 * [mkdir](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_mkdir_path_options_callback)
+* [writeFile](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_writefile_file_data_options_callback)
+
+[process.argv](https://nodejs.org/dist/latest-v12.x/docs/api/process.html#process_process_argv)
 
 Pacchetti:
 * [mkdirp](https://www.npmjs.com/package/mkdirp)
