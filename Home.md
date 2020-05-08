@@ -638,3 +638,20 @@ Classe [EventEmitter](https://nodejs.org/docs/latest-v12.x/api/events.html#event
 Libreria [glob](https://www.npmjs.com/package/glob)
 
 Documentazione sui [moduli](https://nodejs.org/docs/latest-v12.x/api/modules.html) (per approfondire)
+
+### 08/05/2020 con Marco Trognoni
+
+[Bitmask](https://en.wikipedia.org/wiki/Mask_(computing))  
+[Bitwise OR](https://en.wikipedia.org/wiki/Bitwise_operation#OR)
+
+#### API Node.js
+
+[fs.](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html)
+* [access](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_access_path_mode_callback)
+* [statSync](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_statsync_path_options)
+* [mkdir](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_mkdir_path_options_callback)
+
+Pacchetti:
+* [mkdirp](https://www.npmjs.com/package/mkdirp)
+* [request](https://www.npmjs.com/package/request) (deprecato)
+* [slug](https://www.npmjs.com/package/slug)
