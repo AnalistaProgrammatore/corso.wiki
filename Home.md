@@ -642,9 +642,16 @@ Documentazione sui [moduli](https://nodejs.org/docs/latest-v12.x/api/modules.htm
 ### 08/05/2020 con Marco Trognoni
 
 [Bitmask](https://en.wikipedia.org/wiki/Mask_(computing))  
-[Bitwise OR](https://en.wikipedia.org/wiki/Bitwise_operation#OR)
+[Bitwise OR](https://en.wikipedia.org/wiki/Bitwise_operation#OR)  
+[File system permissions](https://en.wikipedia.org/wiki/File_system_permissions)
+
+#### JavaScript
+
+[Bitwise operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Bitwise_Operators)
 
 #### API Node.js
+
+[url.parse()](https://nodejs.org/dist/latest-v12.x/docs/api/url.html#url_url_parse_urlstring_parsequerystring_slashesdenotehost)
 
 [fs.](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html)
 * [access()](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_access_path_mode_callback)
@@ -655,7 +662,10 @@ Documentazione sui [moduli](https://nodejs.org/docs/latest-v12.x/api/modules.htm
 
 [process.argv](https://nodejs.org/dist/latest-v12.x/docs/api/process.html#process_process_argv)
 
-[path.dirname()](https://nodejs.org/dist/latest-v12.x/docs/api/path.html#path_path_dirname_path)
+[path.](https://nodejs.org/dist/latest-v12.x/docs/api/path.html)
+* [dirname()](https://nodejs.org/dist/latest-v12.x/docs/api/path.html#path_path_dirname_path)
+* [extname()](https://nodejs.org/dist/latest-v12.x/docs/api/path.html#path_path_extname_path)
+* [join()](https://nodejs.org/dist/latest-v12.x/docs/api/path.html#path_path_join_paths)
 
 Pacchetti:
 * [mkdirp](https://www.npmjs.com/package/mkdirp)
