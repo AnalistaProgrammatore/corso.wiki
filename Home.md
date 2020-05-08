@@ -643,7 +643,8 @@ Documentazione sui [moduli](https://nodejs.org/docs/latest-v12.x/api/modules.htm
 
 [Bitmask](https://en.wikipedia.org/wiki/Mask_(computing))  
 [Bitwise OR](https://en.wikipedia.org/wiki/Bitwise_operation#OR)  
-[File system permissions](https://en.wikipedia.org/wiki/File_system_permissions)
+[File system permissions](https://en.wikipedia.org/wiki/File_system_permissions)  
+[Document Object Model](https://it.wikipedia.org/wiki/Document_Object_Model) (DOM)
 
 #### JavaScript
 
