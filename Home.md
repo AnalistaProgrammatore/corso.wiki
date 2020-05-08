@@ -654,6 +654,8 @@ Documentazione sui [moduli](https://nodejs.org/docs/latest-v12.x/api/modules.htm
 
 [process.argv](https://nodejs.org/dist/latest-v12.x/docs/api/process.html#process_process_argv)
 
+[path.dirname](https://nodejs.org/dist/latest-v12.x/docs/api/path.html#path_path_dirname_path)
+
 Pacchetti:
 * [mkdirp](https://www.npmjs.com/package/mkdirp)
 * [request](https://www.npmjs.com/package/request) (deprecato)
