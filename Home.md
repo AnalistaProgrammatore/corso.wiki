@@ -641,6 +641,8 @@ Documentazione sui [moduli](https://nodejs.org/docs/latest-v12.x/api/modules.htm
 
 ### 08/05/2020 con Marco Trognoni
 
+Inizio della scrittura di uno [spider web](https://it.wikipedia.org/wiki/Crawler)
+
 [Bitmask](https://en.wikipedia.org/wiki/Mask_(computing))  
 [Bitwise OR](https://en.wikipedia.org/wiki/Bitwise_operation#OR)  
 [File system permissions](https://en.wikipedia.org/wiki/File_system_permissions)  
@@ -676,3 +678,8 @@ Pacchetti:
 * [request](https://www.npmjs.com/package/request) (deprecato)
 * [slug](https://www.npmjs.com/package/slug)
 * [cheerio](https://www.npmjs.com/package/cheerio)
+
+### 12/05/2020 con Marco Trognoni
+
+Proseguimento sviluppo dello spider
+
