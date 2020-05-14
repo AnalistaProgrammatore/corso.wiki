@@ -691,4 +691,4 @@ Oggetto [Map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/
 
 [Sistemi distribuiti](https://it.wikipedia.org/wiki/Sistema_distribuito):
 * [Cap. 48]: [UDP](https://it.wikipedia.org/wiki/User_Datagram_Protocol), [TCP](https://it.wikipedia.org/wiki/Transmission_Control_Protocol) e [RPC](https://it.wikipedia.org/wiki/Chiamata_di_procedura_remota)
-* [Cap. 49]: [Network File System]
+* [Cap. 49]: [Network File System](https://it.wikipedia.org/wiki/Network_File_System)
