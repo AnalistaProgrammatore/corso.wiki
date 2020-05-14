@@ -690,5 +690,5 @@ Oggetto [Map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/
 ### 14/05/2020 con Daniele Toti
 
 [Sistemi distribuiti](https://it.wikipedia.org/wiki/Sistema_distribuito):
-* [Cap. 48]: [UDP](https://it.wikipedia.org/wiki/User_Datagram_Protocol), [TCP](https://it.wikipedia.org/wiki/Transmission_Control_Protocol) e [RPC](https://it.wikipedia.org/wiki/Chiamata_di_procedura_remota)
-* [Cap. 49]: [Network File System](https://it.wikipedia.org/wiki/Network_File_System)
+* [Cap. 48](http://pages.cs.wisc.edu/~remzi/OSTEP/dist-intro.pdf): [UDP](https://it.wikipedia.org/wiki/User_Datagram_Protocol), [TCP](https://it.wikipedia.org/wiki/Transmission_Control_Protocol) e [RPC](https://it.wikipedia.org/wiki/Chiamata_di_procedura_remota)
+* [Cap. 49](http://pages.cs.wisc.edu/~remzi/OSTEP/dist-nfs.pdf): [Network File System](https://it.wikipedia.org/wiki/Network_File_System)
