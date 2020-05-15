@@ -713,3 +713,5 @@ Introduzione al framework [Express](https://expressjs.com/it/)
 [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises)  
 * .[then()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/then)
 * .[catch()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/catch)
+
+[fs.promises](https://nodejs.org/docs/latest-v12.x/api/fs.html#fs_fs_promises_api)
