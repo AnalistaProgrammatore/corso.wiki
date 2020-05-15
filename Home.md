@@ -703,3 +703,7 @@ Introduzione al progetto
 Pattern [Model-View-Controller](https://it.wikipedia.org/wiki/Model-view-controller)
 
 [KISS](https://it.wikipedia.org/wiki/KISS_(principio))
+
+[Web dinamico](https://it.wikipedia.org/wiki/Web_dinamico)
+
+[CRUD](https://it.wikipedia.org/wiki/Tavola_CRUD)
