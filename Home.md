@@ -710,4 +710,5 @@ Pattern [Model-View-Controller](https://it.wikipedia.org/wiki/Model-view-control
 
 Introduzione al framework [Express](https://expressjs.com/it/)
 
-[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises)
+[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises)  
+.[then()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/then)
