@@ -717,4 +717,4 @@ Introduzione al framework [Express](https://expressjs.com/it/)
 * .[all()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all)
 * .[race()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/race)
 
-[fs.promises](https://nodejs.org/docs/latest-v12.x/api/fs.html#fs_fs_promises_api)
+Lettura di file utilizzando le promise con [fs.promises](https://nodejs.org/docs/latest-v12.x/api/fs.html#fs_fs_promises_api)
