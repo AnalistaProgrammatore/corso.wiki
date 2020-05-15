@@ -695,3 +695,11 @@ Oggetto [Map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/
 * [Cap. 50](http://pages.cs.wisc.edu/~remzi/OSTEP/dist-afs.pdf): [Andrew File System](https://it.wikipedia.org/wiki/Andrew_file_system)
 
 [Virtual Machine Monitors](http://pages.cs.wisc.edu/~remzi/OSTEP/vmm-intro.pdf)
+
+### 15/05/2020 con Marco Trognoni
+
+Introduzione al progetto
+
+Pattern [Model-View-Controller](https://it.wikipedia.org/wiki/Model-view-controller)
+
+[KISS](https://it.wikipedia.org/wiki/KISS_(principio))
