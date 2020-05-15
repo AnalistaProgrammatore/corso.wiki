@@ -709,3 +709,5 @@ Pattern [Model-View-Controller](https://it.wikipedia.org/wiki/Model-view-control
 [CRUD](https://it.wikipedia.org/wiki/Tavola_CRUD)
 
 Introduzione al framework [Express](https://expressjs.com/it/)
+
+[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises)
