@@ -718,3 +718,5 @@ Introduzione al framework [Express](https://expressjs.com/it/)
 * .[race()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/race)
 
 Lettura di file utilizzando le promise con [fs.promises](https://nodejs.org/docs/latest-v12.x/api/fs.html#fs_fs_promises_api)
+
+Passare dallo "stile callback" allo "stile promise" con [util.promisify()](https://nodejs.org/docs/latest-v12.x/api/util.html#util_util_promisify_original)
