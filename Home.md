@@ -723,6 +723,8 @@ Passare dallo "stile callback" allo "stile promise" con [util.promisify()](https
 
 ### 19/05/2020 con Marco Trognoni
 
-Approfondimenti sulle promise: creare una funzione *promisify()* per trasformare una callback in una promise
+Approfondimenti sulle promise:
+* creare una funzione *promisify()* per trasformare una callback in una promise
+* ulteriore sviluppo dello spider
 
 [Promise.reject()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/reject)
