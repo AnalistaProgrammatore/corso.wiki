@@ -728,3 +728,18 @@ Approfondimenti sulle promise:
 * ulteriore sviluppo dello spider con approfondimenti sui possibili pattern di risoluzione
 
 [Promise.reject()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/reject)
+
+### 21/05/2020 con Daniele Toti
+
+[Basi di dati](https://it.wikipedia.org/wiki/Base_di_dati)
+
+[SQL](https://it.wikipedia.org/wiki/Structured_Query_Language) e/o [NoSQL](https://it.wikipedia.org/wiki/NoSQL)
+
+Carrellata sui più diffusi [DBMS](https://it.wikipedia.org/wiki/Database_management_system): [MySQL](https://it.wikipedia.org/wiki/MySQL), [MariaDB](https://it.wikipedia.org/wiki/MariaDB), [PostgreSQL](https://it.wikipedia.org/wiki/PostgreSQL), [MongoDB](https://it.wikipedia.org/wiki/MongoDB), [Oracle Database](https://it.wikipedia.org/wiki/Oracle_Database), [MS SQL Server](https://it.wikipedia.org/wiki/Microsoft_SQL_Server), [IBM DB2](https://it.wikipedia.org/wiki/IBM_DB2)
+
+Accenni ai principali modelli delle basi di dati (per approfondimenti):
+* [gerarchico](https://it.wikipedia.org/wiki/Modello_gerarchico)
+* [reticolare](https://it.wikipedia.org/wiki/Modello_reticolare)
+* [a oggetti](https://en.wikipedia.org/wiki/Object_database)
+
+Il [modello E-R](https://it.wikipedia.org/wiki/Modello_E-R)
