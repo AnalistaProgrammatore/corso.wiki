@@ -747,7 +747,7 @@ Accenni ai principali modelli delle basi di dati (per approfondimenti):
 
 Il [modello E-R](https://it.wikipedia.org/wiki/Modello_E-R)
 
-22/05/2020 con Marco Trognoni
+### 22/05/2020 con Marco Trognoni
 
 [Iteratori](https://it.wikipedia.org/wiki/Iteratore) e [generatori](https://it.wikipedia.org/wiki/Generatore_(informatica))
 
