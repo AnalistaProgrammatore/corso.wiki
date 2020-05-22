@@ -759,4 +759,4 @@ Il [modello E-R](https://it.wikipedia.org/wiki/Modello_E-R)
 
 Dichiarazione di una *generator function* con [function *](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function*)  
 Keyword [yield](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/yield)  
-Metodo [next()] dell'oggetto [Generator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Generator)
+Metodo [next()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Generator/next) dell'oggetto [Generator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Generator)
