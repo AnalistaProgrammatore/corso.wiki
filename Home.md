@@ -746,3 +746,12 @@ Accenni ai principali modelli delle basi di dati (per approfondimenti):
 * [relazionale a oggetti](https://it.wikipedia.org/wiki/Base_di_dati_relazionale_a_oggetti)
 
 Il [modello E-R](https://it.wikipedia.org/wiki/Modello_E-R)
+
+22/05/2020 con Marco Trognoni
+
+[Iteratore](https://it.wikipedia.org/wiki/Iteratore)
+
+#### JavaScript
+
+[Iterators and generators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_Generators)  
+[Symbol.iterator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol/iterator)
