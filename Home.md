@@ -749,9 +749,14 @@ Il [modello E-R](https://it.wikipedia.org/wiki/Modello_E-R)
 
 22/05/2020 con Marco Trognoni
 
-[Iteratore](https://it.wikipedia.org/wiki/Iteratore)
+[Iteratori](https://it.wikipedia.org/wiki/Iteratore) e [generatori](https://it.wikipedia.org/wiki/Generatore_(informatica))
 
 #### JavaScript
 
-[Iterators and generators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_Generators)  
+[Iterators and generators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_Generators)
+ 
 [Symbol.iterator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol/iterator)
+
+Dichiarazione di una *generator function* con [function *](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function*)  
+Keyword [yield](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/yield)  
+Metodo [next()] dell'oggetto [Generator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Generator)
