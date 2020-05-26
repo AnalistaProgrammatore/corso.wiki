@@ -769,6 +769,7 @@ Metodo [next()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Referenc
 
 #### JavaScript
 
+[async function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)  
 [await](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/await)
 
 #### Node.js
