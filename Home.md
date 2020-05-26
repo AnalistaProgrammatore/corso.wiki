@@ -765,8 +765,11 @@ Metodo [next()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Referenc
 
 #### Programmazione
 
-[Thunk](https://en.wikipedia.org/wiki/Thunk)  
+[Thunk](https://en.wikipedia.org/wiki/Thunk)
+
 Codifica [Base64](https://it.wikipedia.org/wiki/Base64)
+
+[Endianess](https://it.wikipedia.org/wiki/Ordine_dei_byte)
 
 #### JavaScript
 
@@ -774,6 +777,8 @@ Codifica [Base64](https://it.wikipedia.org/wiki/Base64)
 [await](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/await)
 
 Oggetto [Math](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math)
+
+[TypedArray](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypedArray)
 
 #### Node.js
 
