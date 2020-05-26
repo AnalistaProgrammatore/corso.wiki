@@ -765,7 +765,8 @@ Metodo [next()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Referenc
 
 #### Programmazione
 
-[Thunk](https://en.wikipedia.org/wiki/Thunk)
+[Thunk](https://en.wikipedia.org/wiki/Thunk)  
+Codifica [Base64](https://it.wikipedia.org/wiki/Base64)
 
 #### JavaScript
 
