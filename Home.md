@@ -767,6 +767,10 @@ Metodo [next()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Referenc
 
 [Thunk](https://en.wikipedia.org/wiki/Thunk)
 
+#### JavaScript
+
+[await](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/await)
+
 #### Node.js
 
 [__filename](https://nodejs.org/docs/latest-v12.x/api/modules.html#modules_filename)
