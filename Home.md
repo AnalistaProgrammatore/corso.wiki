@@ -769,7 +769,7 @@ Metodo [next()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Referenc
 
 Codifica [Base64](https://it.wikipedia.org/wiki/Base64)
 
-[Endianess](https://it.wikipedia.org/wiki/Ordine_dei_byte)
+[Endianness](https://it.wikipedia.org/wiki/Ordine_dei_byte)
 
 #### JavaScript
 
