@@ -659,7 +659,7 @@ Inizio della scrittura di uno [spider web](https://it.wikipedia.org/wiki/Crawler
 * [parse()](https://nodejs.org/dist/latest-v12.x/docs/api/url.html#url_url_parse_urlstring_parsequerystring_slashesdenotehost)
 * [resolve()](https://nodejs.org/dist/latest-v12.x/docs/api/url.html#url_url_resolve_from_to)
 
-[fs.](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html)
+[fs.](https://nodejs.org/docs/latest-v12.x/api/fs.html#fs_file_system)
 * [access()](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_access_path_mode_callback)
 * [constants](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_constants_1)
 * [statSync()](https://nodejs.org/dist/latest-v12.x/docs/api/fs.html#fs_fs_statsync_path_options)
@@ -772,9 +772,20 @@ Metodo [next()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Referenc
 [async function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)  
 [await](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/await)
 
+Oggetto [Math](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math)
+
 #### Node.js
 
-[__filename](https://nodejs.org/docs/latest-v12.x/api/modules.html#modules_filename)
+Variabile [__filename](https://nodejs.org/docs/latest-v12.x/api/modules.html#modules_filename)
+
+Funzioni del modulo fs.
+* [open()](https://nodejs.org/docs/latest-v12.x/api/fs.html#fs_fs_open_path_flags_mode_callback)
+* [fstatSync()](https://nodejs.org/docs/latest-v12.x/api/fs.html#fs_fs_fstatsync_fd_options)
+* [read()](https://nodejs.org/docs/latest-v12.x/api/fs.html#fs_fs_read_fd_buffer_offset_length_position_callback)
+* [close()](https://nodejs.org/docs/latest-v12.x/api/fs.html#fs_fs_close_fd_callback)
+
+Funzioni dell'oggetto [Buffer](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_buffer).
+* [alloc](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_class_method_buffer_alloc_size_fill_encoding)
 
 Librerie (codice principale):
 * [thunkify](https://github.com/tj/node-thunkify/blob/master/index.js)
