@@ -771,6 +771,8 @@ Codifica [Base64](https://it.wikipedia.org/wiki/Base64)
 
 [Endianness](https://it.wikipedia.org/wiki/Ordine_dei_byte)
 
+[Stream](https://en.wikipedia.org/wiki/Stream_(computing))
+
 #### JavaScript
 
 [async function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)  
@@ -794,8 +796,8 @@ Funzioni del modulo fs.
 * [close()](https://nodejs.org/docs/latest-v12.x/api/fs.html#fs_fs_close_fd_callback)
 
 Funzioni dell'oggetto [Buffer](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_buffer).
-* [alloc](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_class_method_buffer_alloc_size_fill_encoding)
-* [from](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_class_method_buffer_from_array)
+* [alloc()](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_class_method_buffer_alloc_size_fill_encoding)
+* [from()](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_class_method_buffer_from_array)
 
 Librerie (codice principale):
 * [thunkify](https://github.com/tj/node-thunkify/blob/master/index.js)
