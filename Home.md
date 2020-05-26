@@ -781,6 +781,8 @@ Oggetto [Math](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference
 [TypedArray](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypedArray)  
 [ArrayBuffer](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/ArrayBuffer)
 
+[Symbol.toPrimitive](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol/toPrimitive)
+
 #### Node.js
 
 Variabile [__filename](https://nodejs.org/docs/latest-v12.x/api/modules.html#modules_filename)
@@ -793,6 +795,7 @@ Funzioni del modulo fs.
 
 Funzioni dell'oggetto [Buffer](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_buffer).
 * [alloc](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_class_method_buffer_alloc_size_fill_encoding)
+* [from](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_class_method_buffer_from_array)
 
 Librerie (codice principale):
 * [thunkify](https://github.com/tj/node-thunkify/blob/master/index.js)
