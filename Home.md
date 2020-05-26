@@ -769,5 +769,8 @@ Metodo [next()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Referenc
 
 #### Node.js
 
-[__filename](https://nodejs.org/docs/latest-v12.x/api/modules.html#modules_filename)  
-[thunkify](https://github.com/tj/node-thunkify/blob/master/index.js)
+[__filename](https://nodejs.org/docs/latest-v12.x/api/modules.html#modules_filename)
+
+Librerie (codice principale):
+* [thunkify](https://github.com/tj/node-thunkify/blob/master/index.js)
+* [co](https://github.com/tj/co/blob/master/index.js)
