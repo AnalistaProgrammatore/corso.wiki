@@ -802,3 +802,9 @@ Funzioni dell'oggetto [Buffer](https://nodejs.org/docs/latest-v12.x/api/buffer.h
 Librerie (codice principale):
 * [thunkify](https://github.com/tj/node-thunkify/blob/master/index.js)
 * [co](https://github.com/tj/co/blob/master/index.js)
+
+### 28/05/2020 con Daniele Toti
+
+Consolidamento comprensione del [modello E-R](https://it.wikipedia.org/wiki/Modello_E-R)
+
+Accenno a https://app.diagrams.net/
