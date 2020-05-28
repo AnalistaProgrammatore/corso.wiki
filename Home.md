@@ -805,6 +805,6 @@ Librerie (codice principale):
 
 ### 28/05/2020 con Daniele Toti
 
-Consolidamento comprensione del [modello E-R](https://it.wikipedia.org/wiki/Modello_E-R)
+Consolidamento comprensione del [modello E-R](https://it.wikipedia.org/wiki/Modello_E-R) con l'analisi di alcuni esempi
 
 Accenno a https://app.diagrams.net/
