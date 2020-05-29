@@ -819,6 +819,8 @@ Le [porte](https://it.wikipedia.org/wiki/Porta_(reti)) di rete
 
 [UUID](https://it.wikipedia.org/wiki/Universally_unique_identifier)
 
+Il [modello OSI](https://it.wikipedia.org/wiki/Modello_OSI)
+
 #### Node.js
 
 [Tipi di stream](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_types_of_streams)
