@@ -813,6 +813,8 @@ Accenno a https://app.diagrams.net/
 
 Le [pipeline](https://it.wikipedia.org/wiki/Pipeline_software) (con ripasso dei comandi [cat](https://it.wikipedia.org/wiki/Cat_(Unix)) e [grep](https://it.wikipedia.org/wiki/Grep)) e i [canali standard](https://it.wikipedia.org/wiki/Canali_standard) (stdin, stdout, stderr)
 
+Le [porte di rete](https://it.wikipedia.org/wiki/Porta_(reti))
+
 #### Node.js
 
 [Tipi di stream](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_types_of_streams)
