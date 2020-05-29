@@ -817,6 +817,8 @@ Le [porte](https://it.wikipedia.org/wiki/Porta_(reti)) di rete
 
 [Telnet](https://it.wikipedia.org/wiki/Telnet)
 
+[UUID](https://it.wikipedia.org/wiki/Universally_unique_identifier)
+
 #### Node.js
 
 [Tipi di stream](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_types_of_streams)
@@ -846,4 +848,6 @@ Il modulo [net](https://nodejs.org/docs/latest-v12.x/api/net.html#net_net)
   * .[connect](https://nodejs.org/docs/latest-v12.x/api/net.html#net_socket_connect_port_host_connectlistener)
   * .[write](https://nodejs.org/docs/latest-v12.x/api/net.html#net_socket_write_data_encoding_callback)
 
-Libreria [chance](https://www.npmjs.com/package/chance)
+Librerie:
+* [chance](https://www.npmjs.com/package/chance)
+* [uuid](https://www.npmjs.com/package/uuid)
