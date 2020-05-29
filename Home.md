@@ -817,7 +817,7 @@ Le [pipeline](https://it.wikipedia.org/wiki/Pipeline_software) (con ripasso dei 
 
 [Tipi di stream](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_types_of_streams)
 
-Stream di tipo [readable](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_class_stream_readable):
+Stream di tipo [Readable](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_class_stream_readable):
 * metodo [read()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_readable_read_size)
 * evento [readable](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_event_readable)
 * evento [data](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_event_data)
