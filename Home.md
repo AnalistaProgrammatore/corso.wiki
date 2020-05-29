@@ -822,5 +822,6 @@ Stream di tipo [readable](https://nodejs.org/docs/latest-v12.x/api/stream.html#s
 * evento [readable](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_event_readable)
 * evento [data](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_event_data)
 * [process.stdin](https://nodejs.org/docs/latest-v12.x/api/process.html#process_process_stdin)
+* metodo interno [_read()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_readable_read_size_1)
 
 Libreria [chance](https://www.npmjs.com/package/chance)
