@@ -813,3 +813,14 @@ Accenno a https://app.diagrams.net/
 
 Le [pipeline](https://it.wikipedia.org/wiki/Pipeline_software) (con ripasso dei comandi [cat](https://it.wikipedia.org/wiki/Cat_(Unix)) e [grep](https://it.wikipedia.org/wiki/Grep)) e i [canali standard](https://it.wikipedia.org/wiki/Canali_standard) (stdin, stdout, stderr)
 
+#### Node.js
+
+[Tipi di stream](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_types_of_streams)
+
+Stream di tipo [readable](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_class_stream_readable):
+* metodo [read()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_readable_read_size)
+* evento [readable](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_event_readable)
+* evento [data](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_event_data)
+* [process.stdin](https://nodejs.org/docs/latest-v12.x/api/process.html#process_process_stdin)
+
+Libreria [chance](https://www.npmjs.com/package/chance)
