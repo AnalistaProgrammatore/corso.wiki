@@ -831,7 +831,7 @@ Stream di tipo [Readable](https://nodejs.org/docs/latest-v12.x/api/stream.html#s
 * metodo interno [_read()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_readable_read_size_1)
 * metodo [pipe()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_readable_pipe_destination_options)
 
-Regolare la dimensione del buffer con l'opzione [highWaterMark](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_buffering)
+Regolare la dimensione del buffer interno allo stream con l'opzione [highWaterMark](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_buffering)
 
 Stream di tipo [Writable](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_class_stream_writable):
 * metodo [write()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_writable_write_chunk_encoding_callback)
