@@ -848,6 +848,8 @@ Il modulo [net](https://nodejs.org/docs/latest-v12.x/api/net.html#net_net)
   * .[connect](https://nodejs.org/docs/latest-v12.x/api/net.html#net_socket_connect_port_host_connectlistener)
   * .[write](https://nodejs.org/docs/latest-v12.x/api/net.html#net_socket_write_data_encoding_callback)
 
+Sviluppo di un rudimentale sistema di chat online
+
 Librerie:
 * [chance](https://www.npmjs.com/package/chance)
 * [uuid](https://www.npmjs.com/package/uuid)
