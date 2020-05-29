@@ -839,8 +839,10 @@ Stream di tipo [Writable](https://nodejs.org/docs/latest-v12.x/api/stream.html#s
 Stream di tipo [Duplex](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_class_stream_duplex):  
 
 Il modulo [net](https://nodejs.org/docs/latest-v12.x/api/net.html#net_net)
-* [.createServer()](https://nodejs.org/docs/latest-v12.x/api/net.html#net_net_createserver_options_connectionlistener)
-  * [.listen()](https://nodejs.org/docs/latest-v12.x/api/net.html#net_server_listen)
+* .[createServer()](https://nodejs.org/docs/latest-v12.x/api/net.html#net_net_createserver_options_connectionlistener)
+  * .[listen()](https://nodejs.org/docs/latest-v12.x/api/net.html#net_server_listen)
 * classe [Socket](https://nodejs.org/docs/latest-v12.x/api/net.html#net_class_net_socket) (estende [stream.Duplex](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_class_stream_duplex))
+  * .[connect](https://nodejs.org/docs/latest-v12.x/api/net.html#net_socket_connect)
+  * .[write](https://nodejs.org/docs/latest-v12.x/api/net.html#net_socket_write_data_encoding_callback)
 
 Libreria [chance](https://www.npmjs.com/package/chance)
