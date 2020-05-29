@@ -827,6 +827,7 @@ Stream di tipo [Readable](https://nodejs.org/docs/latest-v12.x/api/stream.html#s
 * evento [data](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_event_data)
 * [process.stdin](https://nodejs.org/docs/latest-v12.x/api/process.html#process_process_stdin)
 * metodo interno [_read()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_readable_read_size_1)
+* metodo [pipe()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_readable_pipe_destination_options)
 
 Regolare la dimensione del buffer con l'opzione [highWaterMark](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_buffering)
 
