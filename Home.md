@@ -808,3 +808,8 @@ Librerie (codice principale):
 Consolidamento comprensione del [modello E-R](https://it.wikipedia.org/wiki/Modello_E-R) con l'analisi di alcuni esempi
 
 Accenno a https://app.diagrams.net/
+
+### 29/05/2020 con Marco Trognoni
+
+Le [pipeline](https://it.wikipedia.org/wiki/Pipeline_software) (con ripasso dei comandi [cat](https://it.wikipedia.org/wiki/Cat_(Unix)) e [grep](https://it.wikipedia.org/wiki/Grep)) e i [canali standard](https://it.wikipedia.org/wiki/Canali_standard) (stdin, stdout, stderr)
+
