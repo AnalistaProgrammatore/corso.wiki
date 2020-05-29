@@ -611,7 +611,7 @@ Accenni a:
 * [copy-on-write](https://it.wikipedia.org/wiki/Copy-on-write)
 * [bit di parità](https://it.wikipedia.org/wiki/Bit_di_parit%C3%A0), [CRC](https://it.wikipedia.org/wiki/Cyclic_redundancy_check) e [rainbow table](https://it.wikipedia.org/wiki/Tabella_arcobaleno)
 
-### 30/05/2020 con Marco Trognoni
+### 05/05/2020 con Marco Trognoni
 
 #### Algoritmi
 
