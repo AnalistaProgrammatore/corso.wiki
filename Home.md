@@ -833,5 +833,7 @@ Stream di tipo [Writable](https://nodejs.org/docs/latest-v12.x/api/stream.html#s
 [Object Mode](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_object_mode)
 
 Il modulo [net](https://nodejs.org/docs/latest-v12.x/api/net.html#net_net)
+* [.createServer()](https://nodejs.org/docs/latest-v12.x/api/net.html#net_net_createserver_options_connectionlistener)
+  * [.listen()](https://nodejs.org/docs/latest-v12.x/api/net.html#net_server_listen)
 
 Libreria [chance](https://www.npmjs.com/package/chance)
