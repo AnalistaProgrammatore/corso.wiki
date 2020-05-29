@@ -826,6 +826,10 @@ Stream di tipo [Readable](https://nodejs.org/docs/latest-v12.x/api/stream.html#s
 
 Regolare la dimensione del buffer con l'opzione [highWaterMark](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_buffering)
 
+Stream di tipo [Writable](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_class_stream_writable):
+* metodo [write()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_writable_write_chunk_encoding_callback)
+* metodo interno [_write()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_writable_write_chunk_encoding_callback_1)
+
 [Object Mode](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_object_mode)
 
 Libreria [chance](https://www.npmjs.com/package/chance)
