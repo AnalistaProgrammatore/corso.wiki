@@ -824,4 +824,8 @@ Stream di tipo [Readable](https://nodejs.org/docs/latest-v12.x/api/stream.html#s
 * [process.stdin](https://nodejs.org/docs/latest-v12.x/api/process.html#process_process_stdin)
 * metodo interno [_read()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_readable_read_size_1)
 
+Regolare la dimensione del buffer con l'opzione [highWaterMark](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_buffering)
+
+[Object Mode](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_object_mode)
+
 Libreria [chance](https://www.npmjs.com/package/chance)
