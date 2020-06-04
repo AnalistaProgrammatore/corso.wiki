@@ -855,3 +855,7 @@ Sviluppo di un rudimentale sistema di chat online
 Librerie:
 * [chance](https://www.npmjs.com/package/chance)
 * [uuid](https://www.npmjs.com/package/uuid)
+
+### 04/06/2020 con Daniele Toti
+
+Analisi dettagliata di uno schema E-R
