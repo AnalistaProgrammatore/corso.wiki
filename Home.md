@@ -907,3 +907,7 @@ socket.[destroy()](https://nodejs.org/docs/latest-v12.x/api/net.html#net_socket_
 [Object Mode](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_object_mode) degli Stream
 
 [Crypto](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_crypto).[createHash()](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_crypto_createhash_algorithm_options)
+
+#### JavaScript
+
+[Date.now()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/now)
