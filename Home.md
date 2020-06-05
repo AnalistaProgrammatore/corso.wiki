@@ -872,4 +872,6 @@ Analisi dettagliata di uno schema E-R
   * [Hypertext Transfer Protocol](https://it.wikipedia.org/wiki/Hypertext_Transfer_Protocol) (HTTP)
   * [Dynamic Host Configuration Protocol](https://it.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol) (DHCP)
 
+[Back pressure](https://en.wikipedia.org/wiki/Back_pressure#Networking)
+
 Presentazione della [funzione crittografica di hash](https://it.wikipedia.org/wiki/Funzione_crittografica_di_hash) [MD5](https://it.wikipedia.org/wiki/MD5) per l'utilizzo come [checksum](https://it.wikipedia.org/wiki/Checksum)
