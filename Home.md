@@ -893,6 +893,7 @@ Eventi dei Socket:
 [Buffer](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_buffer)
 * .[byteLength()](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_class_method_buffer_bytelength_string_encoding)
 * .[writeUInt32BE()](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_buf_writeuint32be_value_offset)
+* .[readUInt32BE()](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_buf_readuint32be_offset)
 
 readable.[setEncoding()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_readable_setencoding_encoding)
 
