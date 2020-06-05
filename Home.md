@@ -896,12 +896,14 @@ Eventi dei Socket:
 * .[readUInt32BE()](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_buf_readuint32be_offset)
 * .[concat()](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_class_method_buffer_concat_list_totallength)
 
-readable.[setEncoding()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_readable_setencoding_encoding)  
-readable.[unshift()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_readable_unshift_chunk_encoding)
+readable:
+* .[setEncoding()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_readable_setencoding_encoding)  
+* .[unshift()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_readable_unshift_chunk_encoding)
 
 writable.[end()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_writable_end_chunk_encoding_callback)
 
 socket.[destroy()](https://nodejs.org/docs/latest-v12.x/api/net.html#net_socket_destroy_error)
 
-[Crypto](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_crypto)
-* .[createHash()](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_crypto_createhash_algorithm_options)
+[Object Mode](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_object_mode) degli Stream
+
+[Crypto](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_crypto).[createHash()](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_crypto_createhash_algorithm_options)
