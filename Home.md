@@ -889,6 +889,7 @@ Eventi dei Socket:
 * [ready](https://nodejs.org/docs/latest-v12.x/api/net.html#net_event_ready)
 * [timeout](https://nodejs.org/docs/latest-v12.x/api/net.html#net_event_timeout)
 * [readable](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_event_readable) (in quanto stream [Duplex](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_class_stream_duplex))
+* [data](https://nodejs.org/docs/latest-v12.x/api/net.html#net_event_data)
 
 [Buffer](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_buffer)
 * .[byteLength()](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_class_method_buffer_bytelength_string_encoding)
