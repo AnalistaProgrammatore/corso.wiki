@@ -899,5 +899,7 @@ readable.[setEncoding()](https://nodejs.org/docs/latest-v12.x/api/stream.html#st
 
 writable.[end()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_writable_end_chunk_encoding_callback)
 
+socket.[destroy()](https://nodejs.org/docs/latest-v12.x/api/net.html#net_socket_destroy_error)
+
 [Crypto](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_crypto)
 * .[createHash()](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_crypto_createhash_algorithm_options)
