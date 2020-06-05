@@ -838,6 +838,7 @@ Regolare la dimensione del buffer interno allo stream con l'opzione [highWaterMa
 Stream di tipo [Writable](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_class_stream_writable):
 * metodo [write()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_writable_write_chunk_encoding_callback)
 * metodo interno [_write()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_writable_write_chunk_encoding_callback_1)
+* metodo [end()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_writable_end_chunk_encoding_callback)
 
 [Object Mode](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_object_mode)
 
@@ -892,6 +893,8 @@ Eventi dei Socket:
 [Buffer](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_buffer)
 * .[byteLength()](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_crypto)
 * .[writeUInt32BE()](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_buf_writeuint32be_value_offset)
+
+Writable.[end()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_implementing_a_writable_stream)
 
 [Crypto](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_crypto)
 * .[createHash()](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_crypto_createhash_algorithm_options)
