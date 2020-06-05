@@ -859,3 +859,17 @@ Librerie:
 ### 04/06/2020 con Daniele Toti
 
 Analisi dettagliata di uno schema E-R
+
+### 05/06/2020 con Marco Trognoni
+
+#### [Protocolli di rete](https://it.wikipedia.org/wiki/Protocollo_di_rete)
+* [livello di collegamento dati](https://it.wikipedia.org/wiki/Livello_di_collegamento_dati):
+  * [Maximum Transmission Unit](https://it.wikipedia.org/wiki/Maximum_Transmission_Unit) (MTU)
+* [livello di trasporto](https://it.wikipedia.org/wiki/Livello_di_trasporto):
+  * [Transmission Control Protocol](https://it.wikipedia.org/wiki/Transmission_Control_Protocol) (TCP)
+  * [User Datagram Protocol](https://it.wikipedia.org/wiki/User_Datagram_Protocol) (UDP)
+* [livello di applicazione](https://it.wikipedia.org/wiki/Livello_di_applicazione):
+  * [Hypertext Transfer Protocol](https://it.wikipedia.org/wiki/Hypertext_Transfer_Protocol) (HTTP)
+  * [Dynamic Host Configuration Protocol](https://it.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol) (DHCP)
+
+Presentazione della [funzione crittografica di hash](https://it.wikipedia.org/wiki/Funzione_crittografica_di_hash) [MD5](https://it.wikipedia.org/wiki/MD5) per l'utilizzo come [checksum](https://it.wikipedia.org/wiki/Checksum)
