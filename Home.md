@@ -872,6 +872,19 @@ Analisi dettagliata di uno schema E-R
   * [Hypertext Transfer Protocol](https://it.wikipedia.org/wiki/Hypertext_Transfer_Protocol) (HTTP)
   * [Dynamic Host Configuration Protocol](https://it.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol) (DHCP)
 
+Presentazione della [funzione crittografica di hash](https://it.wikipedia.org/wiki/Funzione_crittografica_di_hash) [MD5](https://it.wikipedia.org/wiki/MD5) per l'utilizzo come [checksum](https://it.wikipedia.org/wiki/Checksum)
+
 [Back pressure](https://en.wikipedia.org/wiki/Back_pressure#Networking)
 
-Presentazione della [funzione crittografica di hash](https://it.wikipedia.org/wiki/Funzione_crittografica_di_hash) [MD5](https://it.wikipedia.org/wiki/MD5) per l'utilizzo come [checksum](https://it.wikipedia.org/wiki/Checksum)
+#### Node.js
+
+Eventi dei Socket:
+* [close](https://nodejs.org/docs/latest-v12.x/api/net.html#net_event_close_1)
+* [connect](https://nodejs.org/docs/latest-v12.x/api/net.html#net_event_connect)
+* [drain](https://nodejs.org/docs/latest-v12.x/api/net.html#net_event_drain)
+* [end](https://nodejs.org/docs/latest-v12.x/api/net.html#net_event_end)
+* [error](https://nodejs.org/docs/latest-v12.x/api/net.html#net_event_error_1)
+* [lookup](https://nodejs.org/docs/latest-v12.x/api/net.html#net_event_lookup)
+* [ready](https://nodejs.org/docs/latest-v12.x/api/net.html#net_event_ready)
+* [timeout](https://nodejs.org/docs/latest-v12.x/api/net.html#net_event_timeout)
+* [readable](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_event_readable) (in quanto stream [Duplex](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_class_stream_duplex))
