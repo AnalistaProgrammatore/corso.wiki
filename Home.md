@@ -891,7 +891,7 @@ Eventi dei Socket:
 * [readable](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_event_readable) (in quanto stream [Duplex](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_class_stream_duplex))
 
 [Buffer](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_buffer)
-* .[byteLength()](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_crypto)
+* .[byteLength()](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_class_method_buffer_bytelength_string_encoding)
 * .[writeUInt32BE()](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_buf_writeuint32be_value_offset)
 
 Writable.[end()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_writable_end_chunk_encoding_callback)
