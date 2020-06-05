@@ -635,7 +635,7 @@ Classe [EventEmitter](https://nodejs.org/docs/latest-v12.x/api/events.html#event
 * [once](https://nodejs.org/docs/latest-v12.x/api/events.html#events_emitter_once_eventname_listener)
 * [emit](https://nodejs.org/docs/latest-v12.x/api/events.html#events_emitter_emit_eventname_args)
 
-Libreria [glob](https://www.npmjs.com/package/glob)
+Libreria esterna [glob](https://www.npmjs.com/package/glob)
 
 Documentazione sui [moduli](https://nodejs.org/docs/latest-v12.x/api/modules.html) (per approfondire)
 
@@ -799,7 +799,7 @@ Funzioni dell'oggetto [Buffer](https://nodejs.org/docs/latest-v12.x/api/buffer.h
 * [alloc()](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_class_method_buffer_alloc_size_fill_encoding)
 * [from()](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_class_method_buffer_from_array)
 
-Librerie (codice principale):
+Librerie esterne (codice principale):
 * [thunkify](https://github.com/tj/node-thunkify/blob/master/index.js)
 * [co](https://github.com/tj/co/blob/master/index.js)
 
@@ -852,7 +852,7 @@ Il modulo [net](https://nodejs.org/docs/latest-v12.x/api/net.html#net_net)
 
 Sviluppo di un rudimentale sistema di chat online
 
-Librerie:
+Librerie esterne:
 * [chance](https://www.npmjs.com/package/chance)
 * [uuid](https://www.npmjs.com/package/uuid)
 
@@ -888,3 +888,10 @@ Eventi dei Socket:
 * [ready](https://nodejs.org/docs/latest-v12.x/api/net.html#net_event_ready)
 * [timeout](https://nodejs.org/docs/latest-v12.x/api/net.html#net_event_timeout)
 * [readable](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_event_readable) (in quanto stream [Duplex](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_class_stream_duplex))
+
+[Buffer](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_buffer)
+* .[byteLength()](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_crypto)
+* .[writeUInt32BE()](https://nodejs.org/docs/latest-v12.x/api/buffer.html#buffer_buf_writeuint32be_value_offset)
+
+[Crypto](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_crypto)
+* .[createHash()](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_crypto_createhash_algorithm_options)
