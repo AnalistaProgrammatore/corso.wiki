@@ -923,6 +923,8 @@ socket.[destroy()](https://nodejs.org/docs/latest-v12.x/api/net.html#net_socket_
 
 [Crittografia asimmetrica](https://it.wikipedia.org/wiki/Crittografia_asimmetrica)
 
+[Attacco man in the middle](https://it.wikipedia.org/wiki/Attacco_man_in_the_middle)
+
 #### Node.js
 
 Modulo [readline](https://nodejs.org/docs/latest-v12.x/api/readline.html)
