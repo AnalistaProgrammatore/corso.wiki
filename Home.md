@@ -921,9 +921,11 @@ socket.[destroy()](https://nodejs.org/docs/latest-v12.x/api/net.html#net_socket_
 
 [Cifrario di Cesare](https://it.wikipedia.org/wiki/Cifrario_di_Cesare)
 
-[Crittografia asimmetrica](https://it.wikipedia.org/wiki/Crittografia_asimmetrica)
-
+[Crittografia asimmetrica](https://it.wikipedia.org/wiki/Crittografia_asimmetrica)  
 [Attacco man in the middle](https://it.wikipedia.org/wiki/Attacco_man_in_the_middle)
+
+[Crittografia simmetrica](https://it.wikipedia.org/wiki/Crittografia_simmetrica)  
+[Advanced Encryption Standard](https://it.wikipedia.org/wiki/Advanced_Encryption_Standard) (AES)
 
 #### Node.js
 
