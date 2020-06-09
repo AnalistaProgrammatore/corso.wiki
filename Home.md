@@ -934,11 +934,19 @@ socket.[destroy()](https://nodejs.org/docs/latest-v12.x/api/net.html#net_socket_
 
 Stream [Transform](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_class_stream_transform)
 
+Metodo [pipe()](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_readable_pipe_destination_options) (stream Readable)
+
+fs.
+* [createReadStream()](https://nodejs.org/docs/latest-v12.x/api/fs.html#fs_fs_createreadstream_path_options)
+* [createWriteStream()](https://nodejs.org/docs/latest-v12.x/api/fs.html#fs_fs_createwritestream_path_options)
+
 Moduli:
 * [readline](https://nodejs.org/docs/latest-v12.x/api/readline.html#readline_readline)
 * [tls](https://nodejs.org/docs/latest-v12.x/api/tls.html#tls_tls_ssl)
 * [crypto](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_crypto)
 * [zlib](https://nodejs.org/docs/latest-v12.x/api/zlib.html#zlib_zlib)
+  * .[createGzip()](https://nodejs.org/docs/latest-v12.x/api/zlib.html#zlib_zlib_creategzip_options)
+  * .[createGunzip()](https://nodejs.org/docs/latest-v12.x/api/zlib.html#zlib_zlib_creategunzip_options)
 
 Librerie esterne:
 * [moment](https://www.npmjs.com/package/moment) per la gestione di date e orari
