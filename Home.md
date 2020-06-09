@@ -912,3 +912,17 @@ socket.[destroy()](https://nodejs.org/docs/latest-v12.x/api/net.html#net_socket_
 #### JavaScript
 
 [Date.now()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/now)
+
+### 09/06/2020 con Marco Trognoni
+
+#### Programmazione
+
+[Refactoring](https://it.wikipedia.org/wiki/Refactoring)
+
+#### Node.js
+
+Modulo [readline](https://nodejs.org/docs/latest-v12.x/api/readline.html)
+
+Librerie esterne:
+* [moment](https://www.npmjs.com/package/moment) per la gestione di date e orari
+* [chalk](https://www.npmjs.com/package/chalk) per gestire colore e stile del testo su terminale 
