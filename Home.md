@@ -921,6 +921,8 @@ socket.[destroy()](https://nodejs.org/docs/latest-v12.x/api/net.html#net_socket_
 
 [Cifrario di Cesare](https://it.wikipedia.org/wiki/Cifrario_di_Cesare)
 
+[Crittografia asimmetrica](https://it.wikipedia.org/wiki/Crittografia_asimmetrica)
+
 #### Node.js
 
 Modulo [readline](https://nodejs.org/docs/latest-v12.x/api/readline.html)
