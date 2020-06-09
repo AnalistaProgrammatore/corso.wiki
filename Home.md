@@ -934,7 +934,7 @@ socket.[destroy()](https://nodejs.org/docs/latest-v12.x/api/net.html#net_socket_
 
 Moduli:
 * [readline](https://nodejs.org/docs/latest-v12.x/api/readline.html)
-* [TLS](https://nodejs.org/docs/latest-v12.x/api/tls.html#tls_tls_ssl)
+* [tls](https://nodejs.org/docs/latest-v12.x/api/tls.html#tls_tls_ssl)
 
 Librerie esterne:
 * [moment](https://www.npmjs.com/package/moment) per la gestione di date e orari
