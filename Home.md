@@ -915,9 +915,11 @@ socket.[destroy()](https://nodejs.org/docs/latest-v12.x/api/net.html#net_socket_
 
 ### 09/06/2020 con Marco Trognoni
 
-#### Programmazione
-
 [Refactoring](https://it.wikipedia.org/wiki/Refactoring)
+
+[tcpdump](https://it.wikipedia.org/wiki/Tcpdump) - strumento per l'analisi del traffico TCP
+
+[Cifrario di Cesare](https://it.wikipedia.org/wiki/Cifrario_di_Cesare)
 
 #### Node.js
 
