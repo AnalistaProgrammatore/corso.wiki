@@ -932,9 +932,13 @@ socket.[destroy()](https://nodejs.org/docs/latest-v12.x/api/net.html#net_socket_
 
 #### Node.js
 
+Stream [Transform](https://nodejs.org/docs/latest-v12.x/api/stream.html#stream_class_stream_transform)
+
 Moduli:
-* [readline](https://nodejs.org/docs/latest-v12.x/api/readline.html)
+* [readline](https://nodejs.org/docs/latest-v12.x/api/readline.html#readline_readline)
 * [tls](https://nodejs.org/docs/latest-v12.x/api/tls.html#tls_tls_ssl)
+* [crypto](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_crypto)
+* [zlib](https://nodejs.org/docs/latest-v12.x/api/zlib.html#zlib_zlib)
 
 Librerie esterne:
 * [moment](https://www.npmjs.com/package/moment) per la gestione di date e orari
