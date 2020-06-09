@@ -942,4 +942,5 @@ Moduli:
 
 Librerie esterne:
 * [moment](https://www.npmjs.com/package/moment) per la gestione di date e orari
-* [chalk](https://www.npmjs.com/package/chalk) per gestire colore e stile del testo su terminale 
+* [chalk](https://www.npmjs.com/package/chalk) per gestire colore e stile del testo su terminale
+* [base64-stream](https://www.npmjs.com/package/base64-stream)
