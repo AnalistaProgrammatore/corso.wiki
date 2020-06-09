@@ -919,13 +919,16 @@ socket.[destroy()](https://nodejs.org/docs/latest-v12.x/api/net.html#net_socket_
 
 [tcpdump](https://it.wikipedia.org/wiki/Tcpdump) - strumento per l'analisi del traffico TCP
 
-[Cifrario di Cesare](https://it.wikipedia.org/wiki/Cifrario_di_Cesare)
+#### Crittografia
 
 [Crittografia asimmetrica](https://it.wikipedia.org/wiki/Crittografia_asimmetrica)  
 [Attacco man in the middle](https://it.wikipedia.org/wiki/Attacco_man_in_the_middle)
 
 [Crittografia simmetrica](https://it.wikipedia.org/wiki/Crittografia_simmetrica)  
+[Cifrario di Cesare](https://it.wikipedia.org/wiki/Cifrario_di_Cesare)  
 [Advanced Encryption Standard](https://it.wikipedia.org/wiki/Advanced_Encryption_Standard) (AES)
+
+[Transport Layer Security](https://it.wikipedia.org/wiki/Transport_Layer_Security) (TLS, successore di SSL)
 
 #### Node.js
 
