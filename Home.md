@@ -959,4 +959,4 @@ Librerie esterne:
 
 [Vincolo di integrità](https://it.wikipedia.org/wiki/Vincolo_di_integrit%C3%A0)
 
-Conversione fra il modello E-R e il modello relazionale
+Riportare il modello E-R al modello relazionale
