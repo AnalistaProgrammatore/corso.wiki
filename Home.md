@@ -957,6 +957,7 @@ Librerie esterne:
 
 **Il [modello relazionale](https://en.wikipedia.org/wiki/Relational_model)**
 
-[Vincolo di integrità](https://it.wikipedia.org/wiki/Vincolo_di_integrit%C3%A0)
+[Vincolo di integrità](https://it.wikipedia.org/wiki/Vincolo_di_integrit%C3%A0)  
+[Chiave esterna](https://it.wikipedia.org/wiki/Chiave_esterna)
 
 Riportare il modello E-R al modello relazionale
