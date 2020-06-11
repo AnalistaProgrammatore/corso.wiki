@@ -952,3 +952,7 @@ Librerie esterne:
 * [moment](https://www.npmjs.com/package/moment) per la gestione di date e orari
 * [chalk](https://www.npmjs.com/package/chalk) per gestire colore e stile del testo su terminale
 * [base64-stream](https://www.npmjs.com/package/base64-stream)
+
+### 11/06/2020 con Daniele Toti
+
+**Il [modello relazionale](https://en.wikipedia.org/wiki/Relational_model)**
