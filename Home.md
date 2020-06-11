@@ -961,3 +961,5 @@ Librerie esterne:
 [Chiave esterna](https://it.wikipedia.org/wiki/Chiave_esterna)
 
 Riportare il modello E-R al modello relazionale
+
+Introduzione al linguaggio [SQL](https://it.wikipedia.org/wiki/Structured_Query_Language)
