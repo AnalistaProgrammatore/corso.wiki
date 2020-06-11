@@ -956,3 +956,5 @@ Librerie esterne:
 ### 11/06/2020 con Daniele Toti
 
 **Il [modello relazionale](https://en.wikipedia.org/wiki/Relational_model)**
+
+[Vincolo di integrità](https://it.wikipedia.org/wiki/Vincolo_di_integrit%C3%A0)
