@@ -962,4 +962,4 @@ Librerie esterne:
 
 Riportare il modello E-R al modello relazionale
 
-Introduzione al linguaggio [SQL](https://it.wikipedia.org/wiki/Structured_Query_Language)
+Introduzione concettuale al linguaggio [SQL](https://it.wikipedia.org/wiki/Structured_Query_Language)
