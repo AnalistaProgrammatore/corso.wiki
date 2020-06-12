@@ -979,3 +979,10 @@ Introduzione concettuale al linguaggio [SQL](https://it.wikipedia.org/wiki/Struc
 [Public-key cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography)
 
 [Scambio di chiavi Diffie-Hellman](https://it.wikipedia.org/wiki/Scambio_di_chiavi_Diffie-Hellman)
+
+[Certificato digitale](https://it.wikipedia.org/wiki/Certificato_digitale)  
+[Certificate authority](https://it.wikipedia.org/wiki/Certificate_authority)
+
+#### Node.js
+
+Classe [DiffieHelman](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_class_diffiehellman)
