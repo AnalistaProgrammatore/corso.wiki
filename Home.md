@@ -968,6 +968,8 @@ Introduzione concettuale al linguaggio [SQL](https://it.wikipedia.org/wiki/Struc
 
 [Strategy pattern](https://en.wikipedia.org/wiki/Strategy_pattern)
 
+[TCP three way handshake](https://it.wikipedia.org/wiki/Transmission_Control_Protocol#Apertura_di_una_connessione_-_Three-way_handshake)
+
 #### Crittografia
 
 [Cifrari a blocchi](https://it.wikipedia.org/wiki/Modalit%C3%A0_di_funzionamento_dei_cifrari_a_blocchi)
