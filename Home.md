@@ -963,3 +963,13 @@ Librerie esterne:
 Riportare il modello E-R al modello relazionale
 
 Introduzione concettuale al linguaggio [SQL](https://it.wikipedia.org/wiki/Structured_Query_Language)
+
+### 12/06/2020 con Marco Trognoni
+
+[Strategy pattern](https://en.wikipedia.org/wiki/Strategy_pattern)
+
+#### Crittografia
+
+[Cifrari a blocchi](https://it.wikipedia.org/wiki/Modalit%C3%A0_di_funzionamento_dei_cifrari_a_blocchi)
+
+[Sale](https://it.wikipedia.org/wiki/Sale_(crittografia))
