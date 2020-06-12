@@ -975,3 +975,7 @@ Introduzione concettuale al linguaggio [SQL](https://it.wikipedia.org/wiki/Struc
 [Cifrari a blocchi](https://it.wikipedia.org/wiki/Modalit%C3%A0_di_funzionamento_dei_cifrari_a_blocchi)
 
 [Sale](https://it.wikipedia.org/wiki/Sale_(crittografia))
+
+[Public-key cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography)
+
+[Scambio di chiavi Diffie-Hellman](https://it.wikipedia.org/wiki/Scambio_di_chiavi_Diffie-Hellman)
