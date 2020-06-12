@@ -985,6 +985,8 @@ Introduzione concettuale al linguaggio [SQL](https://it.wikipedia.org/wiki/Struc
 
 [Pretty Good Privacy](https://it.wikipedia.org/wiki/Pretty_Good_Privacy) e [OpenPGP](https://it.wikipedia.org/wiki/OpenPGP)
 
+Implementazione TLS [OpenSSL](https://it.wikipedia.org/wiki/OpenSSL)
+
 #### Node.js
 
 Classe [DiffieHelman](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_class_diffiehellman)
