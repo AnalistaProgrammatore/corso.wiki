@@ -990,3 +990,5 @@ Implementazione TLS [OpenSSL](https://it.wikipedia.org/wiki/OpenSSL)
 #### Node.js
 
 Classe [DiffieHelman](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_class_diffiehellman)
+
+[TLS](https://nodejs.org/docs/latest-v12.x/api/tls.html#tls_tls_ssl)
