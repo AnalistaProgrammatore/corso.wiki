@@ -1006,6 +1006,7 @@ Classe [DiffieHelman](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypt
   * [Strategy](https://it.wikipedia.org/wiki/Strategy_pattern) e [State](https://it.wikipedia.org/wiki/State_pattern)
   * [Command](https://it.wikipedia.org/wiki/Command_pattern)
   * [Chain of responsibility](https://it.wikipedia.org/wiki/Chain-of-responsibility_pattern) e [middleware](https://dzone.com/articles/understanding-middleware-pattern-in-expressjs)
+  * [Template method](https://it.wikipedia.org/wiki/Template_method)
 
 [Martin Fowler](https://it.wikipedia.org/wiki/Martin_Fowler): [Software Architecture Guide](https://martinfowler.com/architecture/)
 
