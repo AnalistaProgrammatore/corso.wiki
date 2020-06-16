@@ -1004,5 +1004,6 @@ Classe [DiffieHelman](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypt
   * [Adapter](https://it.wikipedia.org/wiki/Adapter_pattern)
 * Pattern comportamentali:
   * [Strategy](https://it.wikipedia.org/wiki/Strategy_pattern) e [State](https://it.wikipedia.org/wiki/State_pattern)
+  * [Command](https://it.wikipedia.org/wiki/Command_pattern)
 
 [Martin Fowler](https://it.wikipedia.org/wiki/Martin_Fowler): [Software Architecture Guide](https://martinfowler.com/architecture/)
