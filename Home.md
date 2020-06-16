@@ -1005,5 +1005,8 @@ Classe [DiffieHelman](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypt
 * Pattern comportamentali:
   * [Strategy](https://it.wikipedia.org/wiki/Strategy_pattern) e [State](https://it.wikipedia.org/wiki/State_pattern)
   * [Command](https://it.wikipedia.org/wiki/Command_pattern)
-
+  * [Chain of responsibility](https://it.wikipedia.org/wiki/Chain-of-responsibility_pattern) e middleware
 [Martin Fowler](https://it.wikipedia.org/wiki/Martin_Fowler): [Software Architecture Guide](https://martinfowler.com/architecture/)
+
+I parametri `req` e `res` delle funzioni passate come parametri alle funzioni di [Express](https://it.wikipedia.org/wiki/Express.js) come istanze di rispettivamente [http.ClientRequest](https://nodejs.org/docs/latest-v12.x/api/http.html#http_class_http_clientrequest) e [http.ServerResponse](https://nodejs.org/docs/latest-v12.x/api/http.html#http_class_http_serverresponse)  
+L'oggetto restituito da `express()` come adapter per il _requestListener_ di [http.createServer()](https://nodejs.org/docs/latest-v12.x/api/http.html#http_http_createserver_options_requestlistener)
