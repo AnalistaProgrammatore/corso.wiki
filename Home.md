@@ -992,3 +992,12 @@ Implementazione TLS [OpenSSL](https://it.wikipedia.org/wiki/OpenSSL)
 Classe [DiffieHelman](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypto_class_diffiehellman)
 
 [TLS](https://nodejs.org/docs/latest-v12.x/api/tls.html#tls_tls_ssl)
+
+### 16/06/2020 con Marco Trognoni
+
+#### [Design pattern](https://it.wikipedia.org/wiki/Design_pattern)
+* [Gang of Four](https://it.wikipedia.org/wiki/Gang_of_Four_(scrittori))
+* [Factory method](https://it.wikipedia.org/wiki/Factory_method) e accenno ad [abstract factory](https://it.wikipedia.org/wiki/Abstract_factory)
+* [Proxy](https://it.wikipedia.org/wiki/Proxy_pattern) e [decorator](https://it.wikipedia.org/wiki/Decorator)
+
+[Martin Fowler](https://it.wikipedia.org/wiki/Martin_Fowler): https://martinfowler.com/
