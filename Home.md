@@ -997,7 +997,10 @@ Classe [DiffieHelman](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypt
 
 #### [Design pattern](https://it.wikipedia.org/wiki/Design_pattern)
 * [Gang of Four](https://it.wikipedia.org/wiki/Gang_of_Four_(scrittori))
-* [Factory method](https://it.wikipedia.org/wiki/Factory_method) e accenno ad [abstract factory](https://it.wikipedia.org/wiki/Abstract_factory)
-* [Proxy](https://it.wikipedia.org/wiki/Proxy_pattern) e [decorator](https://it.wikipedia.org/wiki/Decorator)
+* Pattern creazionali:
+  * [Factory method](https://it.wikipedia.org/wiki/Factory_method) e accenno ad [abstract factory](https://it.wikipedia.org/wiki/Abstract_factory)
+* Pattern strutturali:
+  * [Proxy](https://it.wikipedia.org/wiki/Proxy_pattern) e [decorator](https://it.wikipedia.org/wiki/Decorator)
+  * [Adapter](https://it.wikipedia.org/wiki/Adapter_pattern)
 
 [Martin Fowler](https://it.wikipedia.org/wiki/Martin_Fowler): https://martinfowler.com/
