@@ -1002,5 +1002,7 @@ Classe [DiffieHelman](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypt
 * Pattern strutturali:
   * [Proxy](https://it.wikipedia.org/wiki/Proxy_pattern) e [decorator](https://it.wikipedia.org/wiki/Decorator)
   * [Adapter](https://it.wikipedia.org/wiki/Adapter_pattern)
+* Pattern comportamentali:
+  * [Strategy](https://it.wikipedia.org/wiki/Strategy_pattern)
 
 [Martin Fowler](https://it.wikipedia.org/wiki/Martin_Fowler): [Software Architecture Guide](https://martinfowler.com/architecture/)
