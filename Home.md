@@ -1005,10 +1005,15 @@ Classe [DiffieHelman](https://nodejs.org/docs/latest-v12.x/api/crypto.html#crypt
 * Pattern comportamentali:
   * [Strategy](https://it.wikipedia.org/wiki/Strategy_pattern) e [State](https://it.wikipedia.org/wiki/State_pattern)
   * [Command](https://it.wikipedia.org/wiki/Command_pattern)
-  * [Chain of responsibility](https://it.wikipedia.org/wiki/Chain-of-responsibility_pattern) e middleware
+  * [Chain of responsibility](https://it.wikipedia.org/wiki/Chain-of-responsibility_pattern) e [middleware](https://dzone.com/articles/understanding-middleware-pattern-in-expressjs)
 
 [Martin Fowler](https://it.wikipedia.org/wiki/Martin_Fowler): [Software Architecture Guide](https://martinfowler.com/architecture/)
 
 `req` e `res` come istanze rispettivamente di [http.ClientRequest](https://nodejs.org/docs/latest-v12.x/api/http.html#http_class_http_clientrequest) e [http.ServerResponse](https://nodejs.org/docs/latest-v12.x/api/http.html#http_class_http_serverresponse) e gli oggetti [req](https://expressjs.com/en/4x/api.html#req) e [res](https://expressjs.com/en/4x/api.html#res) di Express  
 `express()` come adapter per il _requestListener_ di [http.createServer()](https://nodejs.org/docs/latest-v12.x/api/http.html#http_http_createserver_options_requestlistener)  
 [Usare middleware in Express](https://expressjs.com/en/guide/using-middleware.html)
+
+Librerie esterne:
+* [body-parser](https://www.npmjs.com/package/body-parser) (deprecato)
+* [cookie-parser](https://www.npmjs.com/package/cookie-parser)
+* [express-session](https://www.npmjs.com/package/express-session)
