@@ -1018,3 +1018,18 @@ Librerie esterne:
 * [body-parser](https://www.npmjs.com/package/body-parser) (deprecato)
 * [cookie-parser](https://www.npmjs.com/package/cookie-parser)
 * [express-session](https://www.npmjs.com/package/express-session)
+
+### 18/06/2020 con Daniele Toti
+
+#### Modello E-R
+
+[Entità associativa](https://en.wikipedia.org/wiki/Associative_entity)
+
+Panoramica sulle notazioni per i diagrammi:
+* Chen ([Peter Chen](https://en.wikipedia.org/wiki/Peter_Chen) è stato il padre del modello E-R)
+* [Crow's foot](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model#Crow's_foot_notation)
+* [Bachman](https://en.wikipedia.org/wiki/Data_structure_diagram#Bachman_diagram)
+* [IDEF1X](https://en.wikipedia.org/wiki/IDEF1X)
+* [Barker](https://en.wikipedia.org/wiki/Barker%27s_notation)
+
+Test di valutazione
