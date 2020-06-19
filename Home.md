@@ -1039,3 +1039,8 @@ Test di valutazione
 Cercare alta [coesione](https://it.wikipedia.org/wiki/Coesione_(informatica)) e basso [accoppiamento](https://it.wikipedia.org/wiki/Accoppiamento_(informatica))
 
 Pattern [singleton](https://it.wikipedia.org/wiki/Singleton_(informatica))
+
+Librerie esterne:
+* [jwt-simple](https://www.npmjs.com/package/jwt-simple)
+* [level](https://www.npmjs.com/package/level)
+* [level-sublevel](https://www.npmjs.com/package/level-sublevel)
