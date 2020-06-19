@@ -1033,3 +1033,9 @@ Panoramica sulle notazioni per i diagrammi:
 * [Barker](https://en.wikipedia.org/wiki/Barker%27s_notation)
 
 Test di valutazione
+
+### 19/06/2020 con Marco Trognoni
+
+Cercare alta [coesione](https://it.wikipedia.org/wiki/Coesione_(informatica)) e basso [accoppiamento](https://it.wikipedia.org/wiki/Accoppiamento_(informatica))
+
+Pattern [singleton](https://it.wikipedia.org/wiki/Singleton_(informatica))
