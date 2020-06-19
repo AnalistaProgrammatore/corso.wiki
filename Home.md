@@ -1042,6 +1042,8 @@ Pattern [singleton](https://it.wikipedia.org/wiki/Singleton_(informatica))
 
 [Query string](https://it.wikipedia.org/wiki/Query_string)
 
+Comando da terminale [curl](https://en.wikipedia.org/wiki/CURL)
+
 Librerie esterne:
 * [jwt-simple](https://www.npmjs.com/package/jwt-simple)
 * [level](https://www.npmjs.com/package/level)
