@@ -1038,7 +1038,10 @@ Test di valutazione
 
 Cercare alta [coesione](https://it.wikipedia.org/wiki/Coesione_(informatica)) e basso [accoppiamento](https://it.wikipedia.org/wiki/Accoppiamento_(informatica))
 
-Pattern [singleton](https://it.wikipedia.org/wiki/Singleton_(informatica))
+Design pattern:
+* [singleton](https://it.wikipedia.org/wiki/Singleton_(informatica))
+* [dependency injection](https://it.wikipedia.org/wiki/Dependency_injection)
+* [service locator](https://en.wikipedia.org/wiki/Service_locator_pattern)
 
 [Query string](https://it.wikipedia.org/wiki/Query_string)
 
