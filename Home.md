@@ -1040,6 +1040,8 @@ Cercare alta [coesione](https://it.wikipedia.org/wiki/Coesione_(informatica)) e 
 
 Pattern [singleton](https://it.wikipedia.org/wiki/Singleton_(informatica))
 
+[Query string](https://it.wikipedia.org/wiki/Query_string)
+
 Librerie esterne:
 * [jwt-simple](https://www.npmjs.com/package/jwt-simple)
 * [level](https://www.npmjs.com/package/level)
