@@ -1043,6 +1043,8 @@ Design pattern:
 * [dependency injection](https://it.wikipedia.org/wiki/Dependency_injection)
 * [service locator](https://en.wikipedia.org/wiki/Service_locator_pattern)
 
+[Inversione del controllo](https://it.wikipedia.org/wiki/Inversione_del_controllo)
+
 [Query string](https://it.wikipedia.org/wiki/Query_string)
 
 Comando da terminale [curl](https://en.wikipedia.org/wiki/CURL)
