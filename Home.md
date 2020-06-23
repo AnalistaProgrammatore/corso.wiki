@@ -1065,3 +1065,5 @@ Gestire le dipendenze da installare con NPM usando il file [package.json](https:
 Accenno alla tecnica degli [hook](https://en.wikipedia.org/wiki/Hooking) usata da [Wordpress](https://it.wikipedia.org/wiki/WordPress) (per approfondimenti: [Hooks|Wordpress Developer Resources](https://developer.wordpress.org/plugins/hooks/))
 
 Sviluppo di un [plugin](https://it.wikipedia.org/wiki/Plugin_(informatica)) e gestione del controllo
+
+Node.js [module.parent](https://nodejs.org/docs/latest-v12.x/api/modules.html#modules_module_parent)
