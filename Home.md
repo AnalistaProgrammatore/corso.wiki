@@ -1058,7 +1058,7 @@ Librerie esterne:
 
 ### 23/06/2020 con Marco Trognoni
 
-Dependency Injector Container
+Dependency Injection Container
 
 Gestire le dipendenze da installare con NPM usando il file [package.json](https://docs.npmjs.com/creating-a-package-json-file)
 
