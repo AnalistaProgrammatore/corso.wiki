@@ -1055,3 +1055,13 @@ Librerie esterne:
 * [jwt-simple](https://www.npmjs.com/package/jwt-simple)
 * [level](https://www.npmjs.com/package/level)
 * [level-sublevel](https://www.npmjs.com/package/level-sublevel)
+
+### 23/06/2020 con Marco Trognoni
+
+Dependency Injector Container
+
+Gestire le dipendenze da installare con NPM usando il file [package.json](https://docs.npmjs.com/creating-a-package-json-file)
+
+Accenno alla tecnica degli [hook](https://en.wikipedia.org/wiki/Hooking) usata da [Wordpress](https://it.wikipedia.org/wiki/WordPress) (per approfondimenti: [Hooks|Wordpress Developer Resources](https://developer.wordpress.org/plugins/hooks/))
+
+Sviluppo di un [plugin](https://it.wikipedia.org/wiki/Plugin_(informatica)) e gestione del controllo
